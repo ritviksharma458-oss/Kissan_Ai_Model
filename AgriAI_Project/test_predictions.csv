@@ -1,0 +1,3939 @@
+state,crop,year,actual_yield,predicted_yield,abs_error
+Tamil Nadu,Sannhamp,1998,0.755,0.7093,0.0457
+Uttarakhand,Ragi,2018,1.364545455,0.5101,0.8544
+Odisha,Ragi,2008,0.573,1.9665,1.3935
+Karnataka,Safflower,2002,0.585714286,57.8183,57.2326
+Jammu And Kashmir,Other Kharif Pulses,2019,1.08,25.2865,24.2065
+Mizoram,Potato,2009,7.766666667,1.3861,6.3805
+Tripura,Soyabean,2019,0.78125,0.7046,0.0767
+Sikkim,Maize,2008,1.8,0.6217,1.1783
+Chhattisgarh,Moong(Green Gram),2007,0.255714286,8.0393,7.7836
+Nagaland,Rapeseed &Mustard,2002,1.13,0.9612,0.1688
+Uttar Pradesh,Cotton(Lint),2013,0.22125,5.7508,5.5295
+Andhra Pradesh,Banana,2016,41.42769231,1.9311,39.4966
+Tamil Nadu,Arecanut,2008,1.708333333,1.1543,0.554
+Haryana,Rapeseed &Mustard,2019,1.796818182,1.4265,0.3703
+Haryana,Sunflower,2013,1.926666667,1.0799,0.8468
+Uttar Pradesh,Arhar/Tur,2003,0.988285714,1.0203,0.032
+Bihar,Sannhamp,1998,0.535833333,0.9947,0.4588
+Madhya Pradesh,Urad,2019,0.696571429,0.4105,0.2861
+West Bengal,Small Millets,2011,1.0,1.6186,0.6186
+Bihar,Sunflower,2013,1.416818182,0.9682,0.4486
+Sikkim,Maize,2006,1.605,0.513,1.092
+Tamil Nadu,Urad,2013,0.824827586,1.6092,0.7844
+Sikkim,Rice,2004,4.7875,0.3552,4.4323
+Arunachal Pradesh,Sugarcane,2017,22.44230769,11.275,11.1673
+West Bengal,Maize,2013,2.767777778,1.6433,1.1245
+Puducherry,Coconut,2008,12012.7625,0.6631,12012.0994
+Tamil Nadu,Small Millets,2014,1.928,1.2873,0.6407
+Bihar,Masoor,2017,0.889473684,0.4757,0.4138
+Madhya Pradesh,Jowar,2003,1.225833333,0.253,0.9728
+Tamil Nadu,Tapioca,2000,36.006,0.3962,35.6098
+Telangana,Castor Seed,2013,0.60625,8.9948,8.3885
+West Bengal,Sesamum,2016,0.863809524,0.2885,0.5753
+Manipur,Cowpea(Lobia),2014,1.075555556,0.6611,0.4144
+Himachal Pradesh,Potato,2018,5.96875,0.937,5.0317
+Kerala,Banana,2005,8.060714286,3.1033,4.9574
+Chhattisgarh,Peas & Beans (Pulses),2016,0.3864,1.5306,1.1442
+Madhya Pradesh,Banana,2007,43.1125,0.8651,42.2474
+Uttarakhand,Onion,2002,10.32,1.0632,9.2568
+West Bengal,Rice,2011,2.475555556,0.2743,2.2013
+Tamil Nadu,Cotton(Lint),2005,1.643703704,2.0639,0.4202
+Kerala,Jowar,2013,0.846666667,1.1017,0.255
+Puducherry,Dry Chillies,2000,2.6775,0.487,2.1905
+Sikkim,Other  Rabi Pulses,1998,1.06,0.3559,0.7041
+Andhra Pradesh,Mesta,2008,7.881666667,2.2865,5.5951
+Himachal Pradesh,Sugarcane,2015,16.19714286,3.0112,13.1859
+Uttar Pradesh,Moong(Green Gram),2012,0.554642857,1.4409,0.8862
+Gujarat,Other  Rabi Pulses,2013,0.7475,1.4011,0.6536
+Puducherry,Turmeric,2014,2.0,0.7388,1.2612
+Chhattisgarh,Ragi,2000,0.213333333,0.2254,0.0121
+Puducherry,Sweet Potato,2019,9.0,1.0124,7.9876
+Tripura,Mesta,2008,7.905,0.2449,7.6601
+Meghalaya,Sesamum,2011,0.598333333,1.034,0.4357
+Tripura,Rapeseed &Mustard,2011,0.785,16.8361,16.0511
+Kerala,Tapioca,2002,24.47785714,0.2461,24.2318
+Odisha,Rapeseed &Mustard,2004,0.159,7.1176,6.9586
+Kerala,Cotton(Lint),2009,1.3,0.3703,0.9297
+Gujarat,Bajra,2003,1.421363636,52.6601,51.2387
+Haryana,Onion,2012,25.96909091,20.5316,5.4375
+Meghalaya,Linseed,2000,0.44,0.9483,0.5083
+Karnataka,Arhar/Tur,2000,0.492083333,0.8966,0.4045
+Delhi,Wheat,2018,4.31,0.3522,3.9578
+Karnataka,Cardamom,2014,0.07875,0.2582,0.1794
+Gujarat,Bajra,1999,1.933333333,4995.8681,4993.9348
+Gujarat,Garlic,2018,6.822857143,0.7012,6.1217
+Mizoram,Cowpea(Lobia),2015,0.996666667,1.0334,0.0367
+Madhya Pradesh,Maize,1997,1.143023256,22.3602,21.2172
+Karnataka,Coconut,2006,4164.715926,1.4905,4163.2254
+Assam,Masoor,2015,0.6864,0.5932,0.0932
+Kerala,Coconut,2012,6706.261429,0.6871,6705.5743
+Haryana,Rapeseed &Mustard,2011,1.538095238,0.4389,1.0992
+Goa,Sugarcane,2017,45.41,10.2083,35.2017
+Bihar,Coriander,2002,0.661333333,28.8745,28.2132
+West Bengal,Groundnut,2012,1.03,0.9723,0.0577
+Arunachal Pradesh,Wheat,1999,1.374166667,0.5422,0.832
+Mizoram,Maize,2001,2.076666667,1.7187,0.358
+Uttarakhand,Other Kharif Pulses,2010,0.893636364,2.0707,1.1771
+Puducherry,Sesamum,1998,0.806666667,0.3334,0.4732
+Manipur,Dry Chillies,2007,0.608888889,0.5093,0.0996
+Karnataka,Niger Seed,2003,0.213043478,0.8417,0.6286
+Chhattisgarh,Horse-Gram,2013,0.322727273,2.3229,2.0001
+Maharashtra,Maize,1999,1.3428,0.7468,0.596
+Odisha,Moong(Green Gram),2007,0.199375,0.4718,0.2724
+Andhra Pradesh,Onion,2013,18.40181818,18.8659,0.4641
+Kerala,Groundnut,2006,0.74,7.6932,6.9532
+Kerala,Sugarcane,2014,45.05384615,0.6409,44.4129
+Mizoram,Tobacco,2014,0.68,5.3615,4.6815
+Tripura,Wheat,2002,2.0025,0.6197,1.3828
+Nagaland,Gram,2004,0.788571429,0.3343,0.4543
+Odisha,Sesamum,1998,0.182941176,0.2093,0.0263
+Nagaland,Peas & Beans (Pulses),2006,1.18625,6.2696,5.0833
+Karnataka,Coconut,2000,4673.661111,2.6256,4671.0355
+Uttarakhand,Moong(Green Gram),2002,0.37,1.4345,1.0645
+Himachal Pradesh,Moong(Green Gram),2001,0.498571429,0.6195,0.1209
+Bihar,Rice,2006,0.962413793,37.4447,36.4823
+Karnataka,Onion,2018,10.361,0.567,9.794
+Uttar Pradesh,Ginger,2012,4.8875,1.3987,3.4888
+Tamil Nadu,Moong(Green Gram),2008,0.336333333,1.0411,0.7047
+Nagaland,Jute,2010,1.8,0.8044,0.9956
+West Bengal,Wheat,1997,1.886666667,0.6407,1.246
+Kerala,Sesamum,2002,0.277272727,0.2639,0.0134
+Tamil Nadu,Small Millets,2017,1.445909091,2.7801,1.3342
+Bihar,Peas & Beans (Pulses),2004,0.891388889,1.8285,0.9371
+Meghalaya,Peas & Beans (Pulses),2018,1.800909091,0.6957,1.1052
+West Bengal,Jowar,2016,0.38,0.9957,0.6157
+Bihar,Rapeseed &Mustard,2011,1.254736842,0.7232,0.5315
+Tamil Nadu,Ragi,2011,2.879090909,0.7309,2.1482
+West Bengal,Maize,2013,3.530833333,1.977,1.5539
+Jammu And Kashmir,Ginger,2012,0.9,0.5165,0.3835
+Odisha,Ragi,2010,0.6125,27.3708,26.7583
+Karnataka,Castor Seed,2005,1.086666667,1.223,0.1364
+West Bengal,Ragi,2012,0.706,0.9668,0.2608
+Tripura,Rice,2016,3.05375,1.3222,1.7316
+Uttar Pradesh,Banana,2016,55.18416667,11.4394,43.7448
+Uttar Pradesh,Gram,2015,0.708461538,0.7828,0.0743
+Meghalaya,Gram,2008,0.616666667,0.488,0.1286
+Madhya Pradesh,Horse-Gram,2009,0.3325,0.9401,0.6076
+West Bengal,Moong(Green Gram),2015,0.762727273,1.2035,0.4408
+Odisha,Rice,2012,0.077333333,0.6932,0.6158
+Mizoram,Sugarcane,2019,30.28571429,16.9828,13.3029
+West Bengal,Arhar/Tur,2005,0.885,0.9111,0.0261
+Uttar Pradesh,Jowar,1999,0.864090909,0.776,0.0881
+West Bengal,Groundnut,2018,1.654375,0.4639,1.1905
+Assam,Urad,2009,0.565925926,1.9676,1.4017
+Jammu And Kashmir,Wheat,2001,1.418333333,0.711,0.7074
+Puducherry,Sesamum,2013,0.75,1.3702,0.6202
+Gujarat,Groundnut,2005,1.609090909,0.9629,0.6462
+Maharashtra,Rice,2008,2.421111111,0.8539,1.5672
+Manipur,Groundnut,2011,0.853333333,3.4198,2.5664
+Sikkim,Wheat,2017,1.03,0.7863,0.2437
+Kerala,Black Pepper,2005,0.239285714,0.4986,0.2593
+Maharashtra,Castor Seed,1998,0.277,0.3652,0.0882
+Andhra Pradesh,Black Pepper,2019,1.0,0.9695,0.0305
+West Bengal,Moong(Green Gram),2001,0.569,6.6503,6.0813
+Maharashtra,Soyabean,1998,1.3276,3.4011,2.0735
+Telangana,Tobacco,2016,3.896923077,1.1811,2.7159
+Nagaland,Small Millets,2004,0.9975,2.7543,1.7568
+Meghalaya,Cotton(Lint),2016,1.156,0.8483,0.3077
+Puducherry,Sugarcane,2007,86.75,0.7047,86.0453
+West Bengal,Gram,2014,1.147142857,1.0332,0.1139
+Himachal Pradesh,Peas & Beans (Pulses),2010,2.026363636,1.8905,0.1358
+Haryana,Jowar,1998,0.101666667,0.4063,0.3046
+Gujarat,Dry Chillies,2012,0.993571429,0.6265,0.3671
+Assam,Rapeseed &Mustard,2013,0.576296296,0.4138,0.1625
+West Bengal,Urad,2015,0.9,1.5092,0.6092
+Gujarat,Ragi,2012,0.976,0.2275,0.7485
+Bihar,Maize,1997,2.803555556,3.4366,0.633
+Uttarakhand,Other  Rabi Pulses,2018,0.666666667,3.4873,2.8206
+Haryana,Other Kharif Pulses,1997,0.756315789,0.6567,0.0996
+Karnataka,Ragi,2006,1.002631579,0.8701,0.1326
+Assam,Peas & Beans (Pulses),2019,1.035185185,0.9501,0.0851
+Madhya Pradesh,Ginger,2017,16.20208333,0.7805,15.4216
+Puducherry,Ragi,2002,1.61,0.3227,1.2873
+Karnataka,Jowar,2007,1.0625,0.7695,0.293
+Karnataka,Coconut,2015,8706.411724,0.7569,8705.6549
+Punjab,Maize,2011,4.359090909,0.5329,3.8262
+Chhattisgarh,Niger Seed,2016,0.20625,0.6852,0.4789
+West Bengal,Coconut,1999,13592.12778,0.8378,13591.29
+West Bengal,Peas & Beans (Pulses),2014,1.175,0.8383,0.3367
+West Bengal,Maize,2011,2.037272727,2.63,0.5927
+Jammu And Kashmir,Other  Rabi Pulses,2009,0.505,0.7741,0.2691
+Gujarat,Urad,2007,0.6992,94.2467,93.5475
+Maharashtra,Bajra,2013,0.846315789,1.7615,0.9152
+Assam,Gram,2015,0.649615385,4747.9195,4747.2698
+Mizoram,Groundnut,2004,0.926,0.8904,0.0356
+Gujarat,Other  Rabi Pulses,2014,0.693888889,2.2632,1.5694
+Jammu And Kashmir,Rapeseed &Mustard,2019,0.880526316,0.4953,0.3852
+Gujarat,Maize,2012,1.858,2.2374,0.3794
+Punjab,Masoor,2017,0.75,1.7353,0.9853
+Gujarat,Castor Seed,2005,2.059545455,7.6059,5.5464
+Odisha,Groundnut,2000,0.885666667,0.6437,0.242
+Haryana,Rice,2002,2.495,13.7773,11.2823
+Uttar Pradesh,Rapeseed &Mustard,2013,0.939466667,2.4595,1.5201
+Andhra Pradesh,Coconut,2000,9101.813684,1.0261,9100.7876
+Nagaland,Sugarcane,2010,43.52909091,1.0947,42.4344
+Karnataka,Groundnut,2015,0.750434783,0.2293,0.5211
+Puducherry,Sesamum,2007,0.825,0.8917,0.0667
+Uttar Pradesh,Tobacco,2010,5.069,0.6175,4.4515
+Uttarakhand,Jowar,2005,0.67,0.3164,0.3536
+Odisha,Potato,2012,11.66964286,6.7319,4.9378
+Manipur,Other Kharif Pulses,2018,1.038888889,1.675,0.6361
+Kerala,Rice,2014,2.215384615,1.317,0.8984
+Karnataka,Rice,2001,2.4368,1.0154,1.4214
+Madhya Pradesh,Jowar,2018,1.665490196,0.2059,1.4596
+Himachal Pradesh,Soyabean,2016,1.522857143,1.0728,0.45
+Assam,Mesta,2006,4.6988,3.3737,1.3251
+Meghalaya,Wheat,2012,1.356666667,0.5239,0.8328
+Uttarakhand,Bajra,2006,1.11,1.8916,0.7816
+Puducherry,Dry Chillies,2018,13.67,0.5542,13.1158
+Punjab,Guar Seed,2014,0.93875,1.5205,0.5817
+Tamil Nadu,Tobacco,2011,2.648333333,0.0949,2.5534
+West Bengal,Bajra,2002,0.756666667,1.3826,0.6259
+Sikkim,Soyabean,2018,0.9525,0.7393,0.2132
+Andhra Pradesh,Mesta,2000,8.745384615,2.7676,5.9778
+Manipur,Sugarcane,2010,59.03444444,1.8124,57.2221
+Sikkim,Maize,2013,1.685,5.4153,3.7303
+Tripura,Groundnut,2013,1.21125,0.9267,0.2845
+Punjab,Sesamum,2002,0.250714286,0.6671,0.4164
+Andhra Pradesh,Ginger,2000,3.14875,19.3811,16.2324
+Chhattisgarh,Sugarcane,2007,3.015,8761.0362,8758.0212
+Karnataka,Rapeseed &Mustard,2007,0.341875,3.8735,3.5317
+Assam,Sesamum,2009,0.493333333,0.6362,0.1429
+West Bengal,Moong(Green Gram),1998,0.312857143,0.9671,0.6543
+Arunachal Pradesh,Turmeric,2019,4.297692308,0.8697,3.428
+Manipur,Maize,2003,2.76,1.4407,1.3193
+Madhya Pradesh,Bajra,2015,1.330714286,0.8328,0.4979
+Karnataka,Linseed,2018,0.187857143,1.3837,1.1959
+Telangana,Small Millets,2019,1.692,4.1572,2.4652
+Jammu And Kashmir,Other Cereals,2011,0.6875,1.3388,0.6513
+Karnataka,Cowpea(Lobia),2014,0.342272727,0.561,0.2187
+Mizoram,Urad,2005,1.31,0.9948,0.3152
+Nagaland,Turmeric,2007,4.5625,0.3442,4.2183
+Goa,Arecanut,2017,1.92,0.9797,0.9403
+Odisha,Arhar/Tur,2001,0.696666667,0.4286,0.2681
+Assam,Wheat,2007,1.225185185,1.2205,0.0047
+Punjab,Guar Seed,2011,0.833333333,0.2986,0.5348
+Puducherry,Sugarcane,2011,147.66,1.1679,146.4921
+Bihar,Peas & Beans (Pulses),2000,0.95,0.8734,0.0766
+Bihar,Coriander,2001,0.574516129,11.357,10.7825
+Haryana,Sweet Potato,2006,12.6975,1.0316,11.6659
+Nagaland,Maize,2002,2.02875,0.9657,1.063
+Assam,Niger Seed,2012,0.572608696,0.2459,0.3267
+Madhya Pradesh,Groundnut,2000,1.030222222,0.1475,0.8828
+Bihar,Gram,2017,1.131935484,5.3252,4.1933
+Andhra Pradesh,Oilseeds Total,2015,5.453076923,1.4398,4.0133
+Puducherry,Tapioca,2007,40.83,0.2564,40.5736
+Maharashtra,Safflower,2006,0.5795,0.9947,0.4152
+Andhra Pradesh,Groundnut,2010,1.996818182,11.263,9.2662
+Gujarat,Sugarcane,2011,58.77166667,0.1386,58.6331
+Chhattisgarh,Groundnut,2011,1.29,1.0013,0.2887
+Andhra Pradesh,Jowar,2016,2.297,1.153,1.144
+Tripura,Other Kharif Pulses,2010,0.7275,0.5769,0.1506
+Assam,Sweet Potato,2006,3.406666667,0.3672,3.0394
+Jharkhand,Moong(Green Gram),2017,0.79125,0.5674,0.2238
+West Bengal,Ginger,2005,1.726111111,0.7271,0.999
+Karnataka,Linseed,2011,0.29,3.9682,3.6782
+Jammu And Kashmir,Gram,2012,0.55,8.6353,8.0853
+Himachal Pradesh,Coriander,2010,0.531,0.7714,0.2404
+Maharashtra,Urad,2003,0.595757576,1.0645,0.4688
+Haryana,Moth,2003,0.031428571,1.0892,1.0578
+Puducherry,Bajra,2000,2.76,2.8711,0.1111
+Sikkim,Small Millets,2011,0.96,11.2584,10.2984
+Maharashtra,Castor Seed,2007,0.3196,1.9301,1.6105
+West Bengal,Cardamom,2006,0.24,1.1873,0.9473
+Odisha,Sesamum,2005,0.171176471,0.9768,0.8056
+Andhra Pradesh,Dry Chillies,2004,2.911363636,0.605,2.3064
+Uttar Pradesh,Sweet Potato,2007,13.46731343,1.8335,11.6339
+Bihar,Turmeric,2008,1.153,0.6042,0.5488
+Himachal Pradesh,Gram,2000,0.553333333,0.8576,0.3043
+West Bengal,Other Kharif Pulses,2016,0.562857143,4.6059,4.0431
+Uttar Pradesh,Small Millets,1999,0.843818182,1.939,1.0952
+Jharkhand,Potato,2011,7.600909091,0.7288,6.8722
+Uttar Pradesh,Peas & Beans (Pulses),2014,0.801216216,0.3795,0.4217
+Chhattisgarh,Urad,2013,0.281578947,1.5072,1.2256
+Odisha,Ragi,1998,0.539047619,1.0169,0.4779
+Tamil Nadu,Turmeric,2005,5.547037037,6.8581,1.3111
+Puducherry,Urad,2010,0.77,0.7269,0.0431
+Chhattisgarh,Khesari,2006,0.537333333,13.8747,13.3374
+Himachal Pradesh,Urad,2001,0.476363636,1.203,0.7266
+Assam,Tobacco,2019,0.590909091,2.1962,1.6053
+Andhra Pradesh,Cowpea(Lobia),2016,0.491428571,2.0113,1.5199
+Goa,Rice,2003,3.27,2.2152,1.0548
+Maharashtra,Safflower,2000,0.454285714,0.9951,0.5408
+Uttar Pradesh,Rapeseed &Mustard,2002,0.788823529,0.4868,0.302
+Uttarakhand,Groundnut,2012,1.106666667,0.5731,0.5335
+Chhattisgarh,Jowar,2019,1.22,8.8147,7.5947
+Bihar,Maize,2013,4.180294118,1.2724,2.9079
+Mizoram,Arhar/Tur,2000,1.025,1.7032,0.6782
+Nagaland,Horse-Gram,2017,1.064545455,2.4241,1.3596
+Karnataka,Sugarcane,2003,72.1276,2.1992,69.9284
+Jammu And Kashmir,Gram,2017,0.21,0.1097,0.1003
+Assam,Rice,2004,1.764347826,8.7376,6.9732
+Tamil Nadu,Sweet Potato,1998,17.78736842,0.8603,16.927
+Jammu And Kashmir,Tobacco,2006,0.35,1.5265,1.1765
+Delhi,Barley,2012,2.82,1.3138,1.5062
+Tamil Nadu,Onion,2016,5.267407407,0.6402,4.6272
+West Bengal,Turmeric,2005,2.017777778,0.4048,1.613
+Gujarat,Arhar/Tur,2004,0.955,8.2074,7.2524
+Bihar,Rice,2012,2.396086957,1.6375,0.7586
+Assam,Coconut,1998,6045.886957,1.0176,6044.8693
+Gujarat,Guar Seed,2011,0.628461538,2.9776,2.3491
+Uttarakhand,Ragi,2013,1.480909091,1.9104,0.4295
+Madhya Pradesh,Gram,2017,1.420196078,0.2272,1.193
+Maharashtra,Other Oilseeds,2019,0.379666667,0.9727,0.593
+Uttarakhand,Rapeseed &Mustard,2012,0.65,0.4611,0.1889
+Nagaland,Small Millets,2011,0.888888889,2.7224,1.8335
+Odisha,Potato,2002,8.908214286,0.3257,8.5825
+Assam,Rapeseed &Mustard,2015,0.647777778,1.4812,0.8334
+Telangana,Rice,2014,3.332222222,0.2649,3.0673
+Chhattisgarh,Rapeseed &Mustard,2008,0.354444444,9.236,8.8815
+Jharkhand,Sunflower,2018,0.674285714,0.9739,0.2996
+Gujarat,Onion,2007,28.88190476,0.8793,28.0026
+Odisha,Ragi,2013,0.598,0.5516,0.0464
+Nagaland,Other  Rabi Pulses,2007,1.147142857,12.7853,11.6382
+Nagaland,Moong(Green Gram),2017,1.048888889,1.0489,0.0
+Meghalaya,Castor Seed,1997,0.49,0.3484,0.1416
+Assam,Jute,2003,10.2626087,0.6221,9.6405
+Andhra Pradesh,Other  Rabi Pulses,2010,0.64,0.5352,0.1048
+Tamil Nadu,Black Pepper,2000,0.184285714,0.8982,0.7139
+Goa,Sugarcane,1998,48.48,0.5565,47.9235
+Karnataka,Tapioca,2003,9.595714286,1.7469,7.8488
+Assam,Sesamum,2002,0.49,0.183,0.307
+Haryana,Bajra,2011,1.835714286,4.081,2.2453
+Karnataka,Niger Seed,2010,0.300769231,0.196,0.1048
+West Bengal,Mesta,2002,10.04,1.0152,9.0248
+Tamil Nadu,Urad,2008,0.666666667,0.4771,0.1895
+West Bengal,Khesari,2014,1.166428571,2.1502,0.9838
+Punjab,Wheat,2012,4.677272727,1.3682,3.309
+Assam,Urad,2017,0.650740741,0.474,0.1768
+Uttarakhand,Tobacco,2013,3.67,33.1044,29.4344
+Odisha,Wheat,2001,1.1288,2.2385,1.1097
+Chhattisgarh,Gram,2010,0.959411765,2.1722,1.2128
+Madhya Pradesh,Linseed,1999,0.425689655,0.7006,0.275
+Telangana,Sunflower,2016,0.862,2.6608,1.7988
+Gujarat,Other  Rabi Pulses,2012,0.72,34.8707,34.1507
+Jammu And Kashmir,Ginger,2014,1.353333333,0.2206,1.1328
+Bihar,Small Millets,1998,0.6296,1.5642,0.9346
+Andhra Pradesh,Rice,2003,2.729090909,7.6804,4.9513
+Telangana,Ragi,2014,1.38,1.075,0.305
+Haryana,Wheat,2016,4.744761905,0.8652,3.8796
+Assam,Niger Seed,1997,0.482352941,0.0797,0.4026
+Nagaland,Other Cereals,2018,1.041111111,6.3393,5.2982
+Puducherry,Sugarcane,2006,112.3,19.949,92.351
+Madhya Pradesh,Sugarcane,1999,32.28931034,0.3245,31.9648
+Himachal Pradesh,Wheat,2010,1.539166667,1.2342,0.305
+Haryana,Wheat,1998,3.825789474,1.1707,2.6551
+Karnataka,Linseed,2002,0.342857143,0.5789,0.236
+Maharashtra,Sesamum,2011,0.217142857,0.7683,0.5511
+Bihar,Barley,2000,1.188378378,15.9377,14.7493
+Tripura,Other  Rabi Pulses,2019,0.925,11.5241,10.5991
+Tamil Nadu,Sunflower,2004,1.002962963,12.2595,11.2566
+Madhya Pradesh,Safflower,2016,0.666666667,0.1888,0.4779
+Bihar,Peas & Beans (Pulses),2005,0.925526316,1.5781,0.6526
+West Bengal,Bajra,2017,0.4,1.3579,0.9579
+Punjab,Bajra,2004,1.0,85.5976,84.5976
+West Bengal,Wheat,2019,2.647619048,0.2655,2.3821
+Puducherry,Urad,2016,1.4,1.3975,0.0025
+Karnataka,Gram,2006,0.164285714,1.038,0.8737
+Uttar Pradesh,Urad,1997,0.466567164,0.9713,0.5048
+Chhattisgarh,Arhar/Tur,2013,0.56,6.2481,5.6881
+Andhra Pradesh,Arhar/Tur,2011,0.455294118,0.5033,0.048
+Chhattisgarh,Urad,2005,0.29875,2.0816,1.7829
+Andhra Pradesh,Small Millets,2018,0.56,1.447,0.887
+Madhya Pradesh,Ragi,2002,0.185454545,0.6016,0.4162
+Gujarat,Moth,2010,0.651875,0.2501,0.4018
+Madhya Pradesh,Soyabean,2019,0.678431373,0.2512,0.4273
+Uttar Pradesh,Moong(Green Gram),2015,0.245,0.3667,0.1217
+Punjab,Arhar/Tur,2006,0.973571429,0.8924,0.0812
+West Bengal,Other Kharif Pulses,2005,0.5375,19.7326,19.1951
+Andhra Pradesh,Mesta,2002,7.506363636,1.3185,6.1879
+West Bengal,Soyabean,2008,0.5775,1.7916,1.2141
+Kerala,Sesamum,2001,0.325,0.4557,0.1307
+Meghalaya,Sugarcane,2013,2.675,0.5203,2.1547
+Madhya Pradesh,Rapeseed &Mustard,1998,0.688703704,0.4449,0.2438
+Assam,Gram,1999,0.470454545,37.3656,36.8952
+Odisha,Maize,2018,2.231,1.1095,1.1215
+Tripura,Gram,2016,0.60375,9.0256,8.4218
+Uttar Pradesh,Arhar/Tur,2016,1.052222222,0.8252,0.227
+Odisha,Ragi,2006,0.522666667,0.7813,0.2586
+Manipur,Soyabean,1998,1.265,0.967,0.298
+Puducherry,Tapioca,2010,15.8,21.4267,5.6267
+Mizoram,Cotton(Lint),2001,2.625,0.2498,2.3752
+Mizoram,Other  Rabi Pulses,2018,1.6025,1.1632,0.4393
+Jharkhand,Sugarcane,2014,42.421,0.6272,41.7938
+Andhra Pradesh,Sugarcane,2018,84.04769231,0.642,83.4057
+Nagaland,Wheat,2003,1.86625,0.7709,1.0954
+Nagaland,Small Millets,2019,1.169,0.5523,0.6167
+Tamil Nadu,Turmeric,2018,3.892857143,1.1809,2.7119
+Chhattisgarh,Rice,2012,1.91962963,31.2022,29.2826
+Odisha,Sugarcane,2017,56.588,43.7778,12.8102
+West Bengal,Sesamum,2017,0.952857143,2.9392,1.9863
+Uttarakhand,Sugarcane,2019,75.7,2.5746,73.1254
+Maharashtra,Maize,2016,2.637857143,0.9853,1.6525
+Jharkhand,Urad,2018,0.77125,1.1458,0.3745
+Tamil Nadu,Masoor,2014,1.206333333,1.1684,0.038
+Kerala,Tapioca,2016,36.88928571,0.3664,36.5229
+Manipur,Peas & Beans (Pulses),2011,0.935555556,0.7567,0.1788
+Uttar Pradesh,Tobacco,2009,4.23,2.023,2.207
+Andhra Pradesh,Other  Rabi Pulses,2018,2.346666667,0.8366,1.5101
+Madhya Pradesh,Linseed,2005,0.592826087,1.5004,0.9076
+Nagaland,Cotton(Lint),2016,0.615,0.6828,0.0678
+West Bengal,Groundnut,2002,1.360588235,1.019,0.3416
+Karnataka,Coconut,2005,4165.660741,0.9997,4164.661
+Goa,Coconut,2014,4955.305,4.2892,4951.0158
+Himachal Pradesh,Maize,2013,2.336666667,2.0929,0.2437
+Bihar,Rice,2000,1.310645161,7.0288,5.7182
+Tripura,Sugarcane,2000,52.375,0.9137,51.4613
+Karnataka,Onion,2013,8.033333333,0.7395,7.2938
+Manipur,Rice,2000,2.26,3.074,0.814
+Nagaland,Arhar/Tur,2018,0.907272727,1.3109,0.4036
+West Bengal,Moong(Green Gram),2008,0.628181818,1.1492,0.521
+Meghalaya,Arhar/Tur,2013,1.08,0.5348,0.5452
+Jammu And Kashmir,Sugarcane,2014,1.5,0.9076,0.5924
+Gujarat,Arhar/Tur,1997,0.778421053,9.4153,8.6369
+Punjab,Masoor,2006,0.495,1.1412,0.6462
+Assam,Rice,2017,2.063703704,0.9431,1.1206
+Odisha,Maize,2006,1.662857143,0.5263,1.1366
+Andhra Pradesh,Maize,2019,6.698461538,1.8286,4.8698
+Karnataka,Cardamom,2006,0.0575,0.3344,0.2769
+Odisha,Sunflower,1999,0.476666667,8.495,8.0183
+Karnataka,Urad,2006,0.520714286,0.8032,0.2825
+Jammu And Kashmir,Groundnut,2010,0.65,1.1943,0.5443
+Punjab,Barley,2011,3.875,2.1701,1.7049
+Andhra Pradesh,Cowpea(Lobia),2019,0.630909091,1.4032,0.7723
+Puducherry,Dry Chillies,2009,1.0,0.013,0.987
+Puducherry,Other  Rabi Pulses,2003,0.99,0.4331,0.5569
+Gujarat,Groundnut,1999,0.505789474,1.2271,0.7213
+Karnataka,Sugarcane,2016,75.5836,0.8205,74.7631
+Mizoram,Other  Rabi Pulses,2006,1.14375,0.6607,0.4831
+Delhi,Rice,2017,2.88,0.2034,2.6766
+Madhya Pradesh,Niger Seed,2015,0.317272727,0.7129,0.3956
+Bihar,Ragi,1999,0.9724,0.6995,0.2729
+Jharkhand,Rice,2006,1.208181818,1.043,0.1652
+Karnataka,Maize,1997,1.98,0.2696,1.7104
+Odisha,Rapeseed &Mustard,2016,0.293214286,0.2411,0.0521
+Mizoram,Masoor,2001,1.023333333,0.6462,0.3771
+West Bengal,Sugarcane,2013,104.2206667,2.3387,101.882
+Puducherry,Moong(Green Gram),2001,0.236666667,4.3322,4.0955
+Telangana,Jowar,2015,0.96,2.2307,1.2707
+Uttarakhand,Tobacco,2000,7.142,0.8057,6.3363
+Manipur,Potato,2009,8.286666667,0.6809,7.6058
+Kerala,Coconut,2018,6426.82,0.3356,6426.4844
+Odisha,Maize,1998,0.717142857,59.989,59.2718
+Uttar Pradesh,Gram,2013,0.641911765,0.8247,0.1828
+Bihar,Ragi,2004,0.655357143,5.3164,4.661
+Karnataka,Ragi,1997,1.312222222,1.0025,0.3097
+Maharashtra,Sesamum,2012,0.33,1.0774,0.7474
+Uttar Pradesh,Soyabean,2009,1.046666667,0.8417,0.2049
+Maharashtra,Other  Rabi Pulses,2000,0.351923077,12.1703,11.8184
+Jammu And Kashmir,Bajra,2004,0.605,0.6858,0.0808
+Gujarat,Groundnut,1997,1.22,2.8789,1.6589
+Manipur,Urad,2015,1.135555556,70.1644,69.0289
+Chhattisgarh,Safflower,2010,0.287142857,0.5799,0.2927
+Delhi,Wheat,2015,4.38,8.1602,3.7802
+Goa,Groundnut,2018,2.32,0.4397,1.8803
+Andhra Pradesh,Banana,2009,30.9435,0.8224,30.1211
+Assam,Arecanut,2016,0.77037037,0.1342,0.6362
+Uttarakhand,Urad,2005,0.550769231,1.1671,0.6163
+Jharkhand,Rapeseed &Mustard,2015,0.920454545,2.7519,1.8315
+Karnataka,Jowar,2008,1.2655,16.8043,15.5388
+West Bengal,Peas & Beans (Pulses),2013,1.246666667,0.6618,0.5849
+Meghalaya,Potato,2015,6.711818182,0.5696,6.1422
+West Bengal,Small Millets,2010,0.576666667,0.2849,0.2918
+Kerala,Arecanut,2013,0.805,0.4163,0.3887
+Madhya Pradesh,Masoor,2008,0.46787234,0.3368,0.1311
+Manipur,Rapeseed &Mustard,2003,0.5,0.5614,0.0614
+Kerala,Cotton(Lint),1998,1.61,0.5275,1.0825
+Maharashtra,Groundnut,2001,1.387096774,0.865,0.5221
+Telangana,Soyabean,2013,1.65,0.8749,0.7751
+Assam,Tobacco,2006,0.5928,0.5778,0.015
+Uttar Pradesh,Jowar,2000,0.995909091,3.7715,2.7756
+Jammu And Kashmir,Peas & Beans (Pulses),2010,0.712,0.4363,0.2757
+West Bengal,Gram,2001,0.819285714,0.7499,0.0694
+Odisha,Potato,2007,9.788,9.4863,0.3017
+Jammu And Kashmir,Turmeric,2019,1.0,1.2793,0.2793
+Andhra Pradesh,Arecanut,2001,1.71,1.5714,0.1386
+Telangana,Other Oilseeds,2015,21.38,1.2399,20.1401
+Chhattisgarh,Arhar/Tur,2001,0.388125,2.6106,2.2225
+Madhya Pradesh,Mesta,2012,0.343076923,0.7608,0.4177
+Maharashtra,Maize,2002,1.386315789,35.3145,33.9282
+Andhra Pradesh,Horse-Gram,2013,0.4925,1.2926,0.8001
+Gujarat,Bajra,2006,2.365,0.8281,1.5369
+Karnataka,Niger Seed,2014,0.2636,0.5911,0.3275
+Karnataka,Urad,2009,0.372307692,0.8524,0.4801
+Bihar,Rapeseed &Mustard,2013,1.293421053,0.9562,0.3372
+Manipur,Soyabean,2014,0.842222222,0.8165,0.0258
+Jharkhand,Potato,2004,7.2175,1.7322,5.4853
+West Bengal,Safflower,2009,0.763333333,0.2161,0.5472
+Karnataka,Horse-Gram,2016,0.131153846,0.1711,0.0399
+West Bengal,Rice,2007,1.956111111,1.5279,0.4282
+Maharashtra,Maize,2007,1.413684211,0.3884,1.0253
+Chhattisgarh,Dry Chillies,2008,0.508333333,2.4363,1.9279
+Gujarat,Guar Seed,2000,0.213076923,2.2229,2.0098
+Kerala,Arecanut,2004,0.854285714,0.2338,0.6205
+Karnataka,Maize,2006,2.7448,5.6471,2.9023
+Madhya Pradesh,Niger Seed,2008,0.239230769,1.1195,0.8803
+Chhattisgarh,Sweet Potato,2012,5.426296296,0.5101,4.9162
+West Bengal,Sannhamp,1997,4.598571429,1.0307,3.5679
+Meghalaya,Ginger,2010,7.162857143,1.9425,5.2204
+Meghalaya,Tobacco,2014,1.035,1.53,0.495
+Assam,Castor Seed,1998,0.411428571,0.3451,0.0663
+Maharashtra,Groundnut,2018,1.436896552,0.8007,0.6362
+Andhra Pradesh,Cotton(Lint),2018,2.251666667,0.0927,2.159
+Punjab,Urad,2011,0.4875,10.2864,9.7989
+Odisha,Turmeric,2000,2.341923077,1.9606,0.3813
+Andhra Pradesh,Safflower,2019,0.475,4.7983,4.3233
+Tamil Nadu,Sweet Potato,2013,22.102,0.2866,21.8154
+Odisha,Horse-Gram,2012,0.28,2.9622,2.6822
+Manipur,Ginger,2001,1.645,0.7028,0.9422
+Gujarat,Sugarcane,2016,64.44533333,3.1262,61.3191
+Nagaland,Small Millets,2007,0.987142857,3.4838,2.4967
+Telangana,Castor Seed,2016,0.521666667,1.5843,1.0626
+Jharkhand,Wheat,2013,1.550416667,36.2237,34.6732
+Uttar Pradesh,Wheat,2013,3.2156,0.5116,2.704
+Nagaland,Sesamum,2008,0.575454545,0.4006,0.1749
+Haryana,Sugarcane,2013,74.98714286,2.5107,72.4765
+Odisha,Coriander,2001,0.449666667,12.1654,11.7158
+Bihar,Jowar,1997,0.874761905,0.7975,0.0772
+Jammu And Kashmir,Sannhamp,2001,0.49,0.1996,0.2904
+Mizoram,Rice,2011,2.03125,1.4942,0.537
+Tamil Nadu,Onion,2011,11.16703704,2.1109,9.0561
+Telangana,Potato,2019,0.0,3.7165,3.7165
+Puducherry,Rice,2014,3.506666667,8.4547,4.948
+West Bengal,Rice,1998,1.751111111,1.5584,0.1927
+Maharashtra,Bajra,1998,0.739545455,0.992,0.2525
+Kerala,Groundnut,1999,0.37,1.5396,1.1696
+Bihar,Maize,2000,2.77,0.9381,1.8319
+Nagaland,Other  Rabi Pulses,2017,1.276666667,0.7374,0.5392
+Karnataka,Bajra,2013,1.097727273,1.1859,0.0882
+Maharashtra,Sunflower,2003,0.400454545,46.991,46.5905
+Punjab,Rice,2006,3.75,1.3597,2.3903
+Delhi,Rice,2009,2.79,1.3299,1.4601
+Punjab,Sesamum,2001,0.509285714,2.3771,1.8678
+Maharashtra,Groundnut,2019,0.680740741,0.7531,0.0723
+Odisha,Moong(Green Gram),2019,0.370909091,3.4748,3.1039
+Gujarat,Other Cereals,2007,0.674285714,1.0817,0.4074
+Kerala,Banana,2010,8.239285714,1.5918,6.6475
+Andhra Pradesh,Ginger,2005,5.812222222,1.8229,3.9893
+Mizoram,Other Oilseeds,1998,0.98,2.6617,1.6817
+Tamil Nadu,Sunflower,2002,1.075217391,0.8993,0.1759
+Karnataka,Moong(Green Gram),2016,0.077,1.9829,1.9059
+Karnataka,Maize,2019,3.905357143,1.0359,2.8695
+West Bengal,Barley,2000,0.62,0.6086,0.0114
+Madhya Pradesh,Sugarcane,2018,35.49571429,0.9722,34.5235
+Meghalaya,Sesamum,2018,1.039090909,0.9716,0.0675
+Karnataka,Rice,2004,2.37,0.079,2.291
+West Bengal,Moong(Green Gram),2004,0.484285714,1.415,0.9307
+Chhattisgarh,Linseed,2012,0.442083333,0.5315,0.0895
+Assam,Black Pepper,2017,2.112592593,1.4148,0.6978
+Bihar,Bajra,2011,1.095,0.9941,0.1009
+Puducherry,Coconut,2014,13532.98667,106.3416,13426.6451
+Karnataka,Ragi,2008,1.926,1.8183,0.1077
+Puducherry,Onion,2010,7.0,13.6333,6.6333
+Nagaland,Potato,2011,9.018181818,2.2418,6.7764
+Karnataka,Ragi,2015,1.665333333,2.1528,0.4875
+Telangana,Gram,2015,0.917777778,1.4502,0.5324
+Haryana,Rapeseed &Mustard,2017,2.027727273,0.9174,1.1104
+Jammu And Kashmir,Barley,2007,0.553333333,1.3612,0.8078
+Puducherry,Ragi,2012,2.31,0.8745,1.4355
+Jammu And Kashmir,Peas & Beans (Pulses),2009,0.53,1.4665,0.9365
+West Bengal,Castor Seed,2003,1.2,0.6627,0.5373
+Karnataka,Onion,2010,7.219047619,3.3927,3.8263
+Uttar Pradesh,Sugarcane,2013,59.1904,1.9331,57.2573
+Haryana,Sannhamp,2013,0.0,2.5241,2.5241
+Telangana,Coconut,2013,16254.0,0.4712,16253.5288
+Jammu And Kashmir,Tobacco,2001,0.416666667,0.0838,0.3329
+Telangana,Sunflower,2014,1.321111111,0.8942,0.4269
+Andhra Pradesh,Safflower,2014,0.44,0.7922,0.3522
+Punjab,Groundnut,1997,1.0,1.6398,0.6398
+Maharashtra,Safflower,2015,0.245,0.4907,0.2457
+Jharkhand,Maize,2009,0.947916667,1.6361,0.6882
+Uttarakhand,Horse-Gram,2020,0.969090909,0.6137,0.3554
+Gujarat,Tobacco,2010,1.99,0.3473,1.6427
+Tamil Nadu,Moong(Green Gram),2000,0.484814815,1.848,1.3632
+Arunachal Pradesh,Rice,2016,1.606,2.9547,1.3487
+Madhya Pradesh,Sesamum,2004,0.466666667,0.7973,0.3306
+Tripura,Groundnut,2014,1.0675,1.1032,0.0357
+Goa,Rice,2002,2.72,2.499,0.221
+Andhra Pradesh,Rice,2013,3.408461538,0.8056,2.6029
+Karnataka,Potato,2010,15.26142857,1.7919,13.4695
+Kerala,Tapioca,2019,41.95142857,0.1448,41.8066
+Nagaland,Castor Seed,2010,0.626666667,0.4985,0.1281
+Tamil Nadu,Horse-Gram,2014,0.764583333,0.9498,0.1852
+Bihar,Rice,2003,1.141666667,0.5124,0.6293
+Jammu And Kashmir,Barley,2000,0.26,1.1722,0.9122
+Maharashtra,Rice,2010,1.3116,1.803,0.4914
+Sikkim,Barley,2018,1.113333333,1.4683,0.355
+Odisha,Groundnut,2009,0.813913043,77.5369,76.7229
+West Bengal,Jute,2008,14.03470588,0.6976,13.3371
+Assam,Masoor,2005,0.5112,28.6265,28.1153
+Sikkim,Barley,2014,0.985,3.7225,2.7375
+Haryana,Jute,2011,0.0,2.1158,2.1158
+Chhattisgarh,Potato,2011,6.5875,0.3295,6.258
+Uttarakhand,Turmeric,2006,1.915,0.5166,1.3984
+Nagaland,Maize,2008,1.802727273,19.8722,18.0695
+Tamil Nadu,Tobacco,2002,1.435454545,0.346,1.0895
+Bihar,Maize,2015,2.795263158,2.5207,0.2746
+West Bengal,Potato,2014,12.0,0.2068,11.7932
+Uttarakhand,Other Cereals,2011,0.848571429,0.2187,0.6299
+Uttar Pradesh,Groundnut,2004,0.8035,0.8874,0.0839
+Uttar Pradesh,Maize,2011,2.371153846,0.6396,1.7315
+Assam,Urad,2012,0.546666667,3.0119,2.4653
+Arunachal Pradesh,Rice,1997,1.06,3.3997,2.3397
+Maharashtra,Other Kharif Pulses,2017,0.345714286,12.5658,12.2201
+Nagaland,Sugarcane,2009,30.02272727,3.252,26.7707
+Gujarat,Gram,2012,1.0232,0.582,0.4412
+Andhra Pradesh,Coriander,2002,0.414705882,1.8479,1.4332
+Jharkhand,Onion,2006,5.84,3.1777,2.6623
+Puducherry,Cashewnut,2019,0.426666667,30.01,29.5833
+Himachal Pradesh,Soyabean,2011,1.502857143,1.5325,0.0297
+Andhra Pradesh,Dry Chillies,1997,1.770909091,11.0573,9.2864
+Mizoram,Tobacco,2015,0.4525,1.2634,0.8109
+Tamil Nadu,Jowar,2001,1.009583333,2.4928,1.4832
+Karnataka,Maize,2010,2.8475,0.2607,2.5868
+Andhra Pradesh,Ragi,2017,1.28,1.1966,0.0834
+Chhattisgarh,Onion,2019,5.0708,1.8801,3.1907
+West Bengal,Sugarcane,2002,64.52933333,2.6721,61.8572
+Jammu And Kashmir,Potato,2002,9.146666667,0.7571,8.3895
+Gujarat,Other Cereals,2018,0.873076923,20.542,19.6689
+Sikkim,Rapeseed &Mustard,2012,0.7775,0.9937,0.2162
+Andhra Pradesh,Soyabean,2003,1.345,1.185,0.16
+Haryana,Bajra,2014,1.869411765,1.5062,0.3632
+Meghalaya,Sugarcane,2011,2.444,0.8687,1.5753
+Manipur,Groundnut,2017,0.942222222,3.511,2.5688
+Haryana,Garlic,2004,6.101428571,3.101,3.0004
+Uttarakhand,Sesamum,2007,0.243846154,0.7887,0.5448
+Manipur,Jute,1998,2.0,1.0453,0.9547
+Odisha,Moong(Green Gram),2006,0.23862069,0.5728,0.3342
+Jharkhand,Maize,2016,2.102608696,0.2146,1.8881
+Chhattisgarh,Mesta,2013,2.091666667,110.7006,108.6089
+Karnataka,Ragi,2009,1.778,31.3234,29.5454
+Haryana,Groundnut,2016,1.151666667,1.565,0.4134
+West Bengal,Tobacco,2019,1.51,12.0913,10.5813
+West Bengal,Sunflower,2019,1.114666667,0.2543,0.8603
+Karnataka,Groundnut,1997,0.709411765,35.5427,34.8333
+Meghalaya,Jute,2019,9.946,23.5765,13.6305
+Jammu And Kashmir,Jowar,2002,0.25,0.2775,0.0275
+Telangana,Dry Chillies,2019,5.056451613,0.7124,4.344
+Manipur,Sugarcane,1998,32.65666667,0.6629,31.9938
+Punjab,Maize,2010,3.710909091,3.1548,0.5561
+Nagaland,Rapeseed &Mustard,2010,1.0,1.1445,0.1445
+West Bengal,Potato,2008,13.99944444,1.304,12.6954
+Tamil Nadu,Ginger,2004,19.255,10.2633,8.9917
+Karnataka,Maize,1999,2.327619048,0.6969,1.6307
+Tripura,Cowpea(Lobia),2018,0.765,0.8589,0.0939
+Haryana,Peas & Beans (Pulses),2015,7.978571429,2.5289,5.4497
+Delhi,Gram,2006,1.44,0.4467,0.9933
+Madhya Pradesh,Arhar/Tur,2019,0.886078431,0.9589,0.0729
+Uttar Pradesh,Jute,1999,0.7,1.5444,0.8444
+Kerala,Rice,1999,2.292857143,1.0827,1.2101
+Karnataka,Ragi,1998,1.361,5.5652,4.2042
+Tripura,Moong(Green Gram),2006,0.53,72.8115,72.2815
+Himachal Pradesh,Rapeseed &Mustard,2014,0.491818182,0.4405,0.0513
+Chhattisgarh,Soyabean,2007,1.261428571,1.6285,0.3671
+Gujarat,Other Kharif Pulses,2018,0.582727273,77.3774,76.7947
+Kerala,Banana,2009,7.835714286,0.941,6.8947
+Maharashtra,Sesamum,2000,0.2296875,0.7782,0.5485
+Manipur,Wheat,2011,2.473333333,1.7485,0.7248
+Bihar,Sweet Potato,1998,11.04475,0.7554,10.2894
+Sikkim,Urad,2011,0.8675,1.1035,0.236
+Odisha,Groundnut,2009,1.205517241,0.4587,0.7469
+Jammu And Kashmir,Urad,2009,0.453846154,0.8689,0.415
+Punjab,Rapeseed &Mustard,2013,1.293529412,0.6617,0.6318
+Andhra Pradesh,Arhar/Tur,2002,0.299333333,7.1639,6.8646
+Maharashtra,Other Kharif Pulses,2010,0.449354839,1.2536,0.8042
+Tripura,Sesamum,2009,0.565,0.2969,0.2681
+Nagaland,Peas & Beans (Pulses),2019,1.100909091,3.3648,2.2639
+Tamil Nadu,Small Millets,2015,1.55875,0.7263,0.8324
+Haryana,Sannhamp,2000,0.136666667,13.2272,13.0905
+Uttar Pradesh,Masoor,2013,0.862666667,0.7008,0.1618
+Odisha,Masoor,2002,0.36,1.4141,1.0541
+Karnataka,Potato,2016,13.475,7.4206,6.0544
+West Bengal,Potato,2010,12.2,58.5063,46.3063
+Haryana,Peas & Beans (Pulses),2013,1.234,0.6167,0.6173
+West Bengal,Bajra,2014,0.32,0.9295,0.6095
+Sikkim,Small Millets,2010,0.9625,1.1479,0.1854
+Karnataka,Maize,2003,1.943478261,0.6009,1.3426
+Nagaland,Sugarcane,2000,39.93666667,1.0836,38.8531
+Odisha,Urad,2006,0.235,0.5801,0.3451
+Odisha,Rice,2017,2.673571429,0.3219,2.3516
+Madhya Pradesh,Linseed,1997,0.37255814,0.2189,0.1536
+Maharashtra,Safflower,1999,0.637083333,0.9669,0.3298
+Tamil Nadu,Ginger,1998,31.69166667,2.2943,29.3974
+Jammu And Kashmir,Rapeseed &Mustard,2018,0.9585,0.3646,0.5939
+Gujarat,Maize,2013,1.345,6.2641,4.9191
+Karnataka,Bajra,2002,0.88,0.5916,0.2884
+Jammu And Kashmir,Potato,2012,12.59,2.5713,10.0187
+Uttar Pradesh,Urad,2012,0.656164384,0.4891,0.1671
+Maharashtra,Niger Seed,2002,0.278095238,0.8716,0.5935
+Kerala,Rice,2007,2.335714286,2.3664,0.0307
+Jammu And Kashmir,Peas & Beans (Pulses),2003,0.971111111,0.7618,0.2093
+Karnataka,Groundnut,2013,1.855,0.5764,1.2786
+Jammu And Kashmir,Peas & Beans (Pulses),2007,0.565,0.6635,0.0985
+Uttarakhand,Barley,2005,0.845384615,0.9692,0.1238
+Nagaland,Rapeseed &Mustard,2011,1.005454545,16.0437,15.0383
+Madhya Pradesh,Sweet Potato,2018,17.05294118,0.3934,16.6595
+Maharashtra,Groundnut,2000,1.403548387,0.6306,0.7729
+Madhya Pradesh,Maize,2005,1.380638298,0.8918,0.4889
+Andhra Pradesh,Moong(Green Gram),2011,0.537727273,0.5066,0.0311
+Uttar Pradesh,Arhar/Tur,2018,1.021111111,0.601,0.4201
+Mizoram,Other Oilseeds,1998,1.1375,0.7907,0.3468
+Andhra Pradesh,Potato,2001,5.85,1.7135,4.1365
+Haryana,Coriander,2010,0.0,64.1955,64.1955
+Punjab,Urad,2019,0.818,9.1792,8.3612
+Tamil Nadu,Sunflower,2019,1.099375,0.8576,0.2417
+Kerala,Garlic,2004,17.0,1.8127,15.1873
+Tamil Nadu,Cardamom,2007,0.078,1.2466,1.1686
+Andhra Pradesh,Safflower,2011,0.73125,5.5584,4.8271
+Karnataka,Onion,2005,16.31842105,0.9187,15.3997
+Madhya Pradesh,Jowar,1999,1.187272727,1.2165,0.0292
+Kerala,Urad,2013,0.0,0.4361,0.4361
+Gujarat,Other Cereals,2010,0.632,0.4094,0.2226
+Maharashtra,Cotton(Lint),2000,0.881153846,3.7537,2.8725
+Jharkhand,Sesamum,2018,0.366818182,0.9984,0.6316
+Tamil Nadu,Rice,1998,3.445,0.9156,2.5294
+Maharashtra,Groundnut,2006,0.735185185,12.8903,12.1551
+Odisha,Sugarcane,2013,62.18535714,2.6975,59.4879
+Puducherry,Sesamum,2018,1.0,0.3253,0.6747
+Uttar Pradesh,Garlic,2019,6.00031746,7.0265,1.0262
+Tamil Nadu,Coriander,1998,0.283181818,1.6661,1.3829
+Manipur,Banana,2003,7.851111111,5.8079,2.0432
+Meghalaya,Ginger,2014,9.29,1.1933,8.0967
+Gujarat,Rice,2006,1.601875,2.9448,1.3429
+Nagaland,Bajra,2018,0.995454545,1.0515,0.056
+Karnataka,Urad,2002,0.139,1.0629,0.9239
+Karnataka,Ragi,2002,0.825263158,1.9385,1.1132
+Manipur,Groundnut,2008,0.73,1.2046,0.4746
+Kerala,Ragi,2008,0.856,0.6904,0.1656
+Arunachal Pradesh,Dry Chillies,2019,2.842,6.2995,3.4575
+Tripura,Linseed,2016,0.694285714,0.7053,0.011
+Manipur,Masoor,2009,0.812222222,2.9687,2.1565
+Haryana,Turmeric,2008,5.2725,13.1831,7.9106
+Odisha,Rice,2000,1.020666667,2.05,1.0293
+Andhra Pradesh,Bajra,2015,1.978333333,1.8867,0.0916
+Karnataka,Urad,2019,0.437272727,1.1202,0.6829
+Karnataka,Jowar,2009,1.498461538,0.1218,1.3767
+Tamil Nadu,Urad,2017,0.679666667,3.2831,2.6035
+Meghalaya,Rice,2007,2.022857143,0.593,1.4299
+Chhattisgarh,Jute,2010,0.0,1.4363,1.4363
+Mizoram,Maize,2012,1.375,1.5377,0.1627
+Mizoram,Potato,2019,3.506666667,1.3913,2.1154
+Assam,Banana,2016,16.79111111,2.0761,14.715
+Punjab,Moong(Green Gram),2018,0.882727273,1.2713,0.3885
+Karnataka,Turmeric,2019,6.133571429,36.9905,30.857
+Haryana,Moong(Green Gram),2006,0.308947368,0.4156,0.1066
+Himachal Pradesh,Sugarcane,2017,17.11714286,0.7562,16.3609
+Puducherry,Moong(Green Gram),2007,0.406666667,0.4913,0.0846
+Gujarat,Cotton(Lint),2017,3.962,1.5356,2.4264
+Karnataka,Onion,2016,13.12625,0.5813,12.545
+Karnataka,Potato,1998,12.37333333,0.9339,11.4394
+Bihar,Maize,2009,2.516,1.6272,0.8888
+Karnataka,Banana,2007,19.55793103,2.2883,17.2696
+Maharashtra,Small Millets,2000,0.655666667,5.5816,4.9259
+Bihar,Sannhamp,2005,0.773225806,5.0706,4.2974
+Jharkhand,Arhar/Tur,2017,1.065416667,0.9135,0.1519
+Nagaland,Other  Rabi Pulses,2004,0.8625,1.4163,0.5538
+Maharashtra,Wheat,2005,1.329333333,1.9047,0.5754
+Arunachal Pradesh,Sesamum,1998,0.612,0.6468,0.0348
+Tripura,Urad,2015,0.57125,0.8274,0.2562
+Gujarat,Maize,2016,1.789545455,1.038,0.7516
+Goa,Rice,2007,2.32,48.5607,46.2407
+Uttarakhand,Soyabean,2017,0.925833333,4.3437,3.4178
+Maharashtra,Soyabean,2005,1.144642857,0.5232,0.6214
+Delhi,Wheat,2016,4.44,0.3612,4.0788
+Uttar Pradesh,Rapeseed &Mustard,2015,0.8876,7.4518,6.5642
+Arunachal Pradesh,Wheat,2011,1.818,1.7092,0.1088
+Puducherry,Banana,2013,20.655,0.8839,19.7711
+Karnataka,Ragi,2003,1.190833333,3.9874,2.7966
+Haryana,Bajra,2004,1.768421053,17.2684,15.5
+Himachal Pradesh,Moth,2017,0.58,0.5779,0.0021
+Karnataka,Rice,2017,2.773076923,0.4357,2.3374
+Andhra Pradesh,Urad,2003,0.656363636,0.7641,0.1077
+Meghalaya,Other  Rabi Pulses,2009,0.641428571,0.832,0.1906
+Karnataka,Sunflower,2016,0.448333333,0.6732,0.2249
+Madhya Pradesh,Tobacco,2007,0.428888889,0.0649,0.364
+Gujarat,Sesamum,1998,0.542352941,0.5617,0.0194
+Chhattisgarh,Peas & Beans (Pulses),2005,0.329333333,0.2552,0.0742
+Haryana,Arhar/Tur,2004,0.841111111,0.0758,0.7654
+Mizoram,Arhar/Tur,2002,0.505,0.9747,0.4697
+Arunachal Pradesh,Maize,2009,1.47875,12.8347,11.356
+Kerala,Groundnut,2012,1.24,0.6717,0.5683
+Meghalaya,Rice,2008,2.154285714,1.0253,1.129
+Gujarat,Small Millets,1997,0.438,1.1985,0.7605
+Andhra Pradesh,Urad,2009,0.2605,0.7444,0.4839
+Tamil Nadu,Arhar/Tur,2009,0.709615385,2.334,1.6244
+Kerala,Turmeric,2010,2.415,1.0172,1.3978
+Chhattisgarh,Dry Chillies,2012,1.008518519,0.6759,0.3326
+Meghalaya,Jute,2000,7.133333333,0.814,6.3194
+Jammu And Kashmir,Masoor,2018,1.125,0.2633,0.8617
+Andhra Pradesh,Soyabean,2019,1.13,2.1439,1.0139
+Karnataka,Dry Chillies,2010,2.711785714,0.2173,2.4945
+Madhya Pradesh,Turmeric,2018,19.05916667,0.3932,18.666
+Chhattisgarh,Peas & Beans (Pulses),2010,0.344375,0.8709,0.5265
+Andhra Pradesh,Other Oilseeds,2019,16.12818182,1.4526,14.6755
+Karnataka,Urad,2000,0.363125,0.5593,0.1962
+Chhattisgarh,Potato,2017,4.736956522,1.2735,3.4635
+Andhra Pradesh,Rice,2007,3.094545455,1.5452,1.5493
+Jammu And Kashmir,Masoor,2002,0.482,0.2443,0.2377
+Arunachal Pradesh,Peas & Beans (Pulses),2018,1.735714286,0.7706,0.9651
+Nagaland,Potato,2010,12.40285714,0.967,11.4359
+Kerala,Sesamum,2012,0.34375,0.3369,0.0069
+Arunachal Pradesh,Arhar/Tur,2017,0.777857143,7.5766,6.7988
+Tripura,Sugarcane,2013,52.1675,1.0057,51.1618
+Tamil Nadu,Sesamum,2014,0.7,0.7682,0.0682
+Karnataka,Wheat,2003,0.516428571,0.8135,0.2971
+Karnataka,Urad,2018,0.429285714,0.7641,0.3348
+Mizoram,Arhar/Tur,2019,1.26,0.1889,1.0711
+Chhattisgarh,Jowar,2014,0.836666667,0.8034,0.0333
+West Bengal,Small Millets,1998,1.035,1.1422,0.1072
+Chhattisgarh,Ginger,2016,1.158181818,0.4459,0.7122
+Uttarakhand,Small Millets,2009,1.135454545,1.9899,0.8544
+Jammu And Kashmir,Wheat,2002,1.465,13.1987,11.7337
+Tamil Nadu,Moong(Green Gram),2017,0.446296296,0.7915,0.3452
+Assam,Jute,2007,10.37444444,1.6075,8.767
+Andhra Pradesh,Rapeseed &Mustard,2012,0.4525,1.094,0.6415
+Odisha,Urad,1997,0.261333333,1.8677,1.6064
+Gujarat,Ragi,2005,1.04,8.5674,7.5274
+Andhra Pradesh,Garlic,2010,1.968,0.4775,1.4905
+Andhra Pradesh,Oilseeds Total,2017,7.239230769,7.0704,0.1688
+Uttar Pradesh,Linseed,2008,0.443333333,2.3114,1.8681
+Odisha,Jute,2013,1.82,0.3808,1.4392
+Nagaland,Barley,2001,2.00875,0.3729,1.6359
+Nagaland,Sugarcane,2019,43.47545455,3.0529,40.4226
+Puducherry,Sesamum,2010,0.8,2.0401,1.2401
+Gujarat,Rice,2003,1.7125,4.9256,3.2131
+Madhya Pradesh,Masoor,2019,0.689591837,1.7462,1.0566
+Maharashtra,Sugarcane,2009,76.29222222,1.4549,74.8374
+Uttarakhand,Sesamum,2017,0.236666667,7.8029,7.5663
+Haryana,Cotton(Lint),1997,1.552727273,3.7773,2.2246
+Andhra Pradesh,Arhar/Tur,2003,0.41625,0.6509,0.2346
+Uttarakhand,Urad,2018,0.825,1.8127,0.9877
+Mizoram,Other Oilseeds,2009,1.05625,1.561,0.5048
+Karnataka,Cotton(Lint),2013,2.737083333,0.2464,2.4907
+Punjab,Sugarcane,2012,72.55625,0.8559,71.7003
+Telangana,Turmeric,2013,4.785555556,0.8002,3.9854
+Himachal Pradesh,Other Kharif Pulses,2007,0.37,0.5042,0.1342
+Karnataka,Cashewnut,2011,0.864090909,0.5011,0.363
+Punjab,Sesamum,2009,0.27,0.8048,0.5348
+Puducherry,Rice,2017,3.256666667,1.2533,2.0033
+Andhra Pradesh,Ginger,2012,6.5525,0.4653,6.0872
+Assam,Rice,2014,1.531481481,0.4925,1.039
+Gujarat,Banana,1998,63.259,1.3387,61.9203
+West Bengal,Masoor,2012,0.884375,1.7903,0.9059
+Jharkhand,Gram,2010,0.642083333,0.7595,0.1174
+Bihar,Safflower,2001,0.718888889,7.0322,6.3133
+Bihar,Small Millets,2012,0.76875,2.4504,1.6816
+Gujarat,Garlic,2004,4.966428571,3.6493,1.3171
+Karnataka,Onion,2009,7.0895,0.6996,6.3899
+Bihar,Other  Rabi Pulses,2001,0.708181818,2.7702,2.062
+Uttar Pradesh,Rice,2011,2.294444444,0.6447,1.6498
+Andhra Pradesh,Castor Seed,2019,0.684,0.6991,0.0151
+Puducherry,Sesamum,2009,0.72,0.3256,0.3944
+Madhya Pradesh,Ginger,2002,0.931842105,3.4243,2.4925
+Uttar Pradesh,Moong(Green Gram),2010,0.473818182,0.9427,0.4689
+West Bengal,Jowar,2019,0.515,1.3584,0.8434
+Chhattisgarh,Niger Seed,2001,0.220769231,0.2815,0.0608
+Jharkhand,Arhar/Tur,2011,1.61173913,79.9999,78.3881
+Karnataka,Wheat,2000,0.93375,0.4796,0.4541
+Andhra Pradesh,Ragi,2002,1.251428571,13.7237,12.4723
+Gujarat,Castor Seed,2010,2.011363636,0.8696,1.1418
+Andhra Pradesh,Guar Seed,2019,0.0,2.749,2.749
+West Bengal,Rice,2003,2.879444444,0.2304,2.649
+Arunachal Pradesh,Dry Chillies,2009,2.042857143,0.5295,1.5133
+Kerala,Rice,2010,2.202142857,0.789,1.4131
+Himachal Pradesh,Linseed,1999,0.23,1.9785,1.7485
+Sikkim,Rapeseed &Mustard,2001,0.6075,1.368,0.7605
+Haryana,Peas & Beans (Pulses),2009,0.586875,1.4437,0.8568
+Karnataka,Sunflower,2002,0.472173913,1.3719,0.8998
+Assam,Coconut,2018,8664.686667,1.5868,8663.0999
+Tamil Nadu,Guar Seed,1999,10.65148148,0.424,10.2275
+Jammu And Kashmir,Other  Rabi Pulses,2007,0.47,9.8196,9.3496
+Madhya Pradesh,Sunflower,2000,0.283333333,1.0322,0.7489
+Nagaland,Horse-Gram,2019,1.041818182,0.3438,0.698
+Karnataka,Bajra,2000,0.662352941,28.1688,27.5064
+West Bengal,Maize,2019,3.178333333,0.9509,2.2274
+Odisha,Small Millets,2001,0.426875,1.4471,1.0203
+Karnataka,Rice,2019,2.86862069,0.3489,2.5197
+Uttarakhand,Arhar/Tur,2012,0.72,0.1516,0.5684
+Andhra Pradesh,Horse-Gram,2005,0.32,19.7105,19.3905
+Karnataka,Coconut,2001,4164.951481,2.0633,4162.8882
+Chhattisgarh,Horse-Gram,2009,0.281764706,1.0077,0.726
+West Bengal,Turmeric,2003,1.866111111,2.5004,0.6343
+Jammu And Kashmir,Ragi,2018,0.57,0.821,0.251
+Sikkim,Urad,2007,1.945,1.9397,0.0053
+Andhra Pradesh,Coriander,2008,0.585625,1.5277,0.9421
+Karnataka,Urad,2010,0.362916667,1.7132,1.3503
+Jammu And Kashmir,Masoor,2015,0.56,0.7738,0.2138
+Bihar,Safflower,2005,0.8375,1.8583,1.0208
+Puducherry,Coconut,2007,10937.2025,4.2603,10932.9422
+Uttar Pradesh,Cotton(Lint),2016,0.357272727,1.4812,1.124
+Gujarat,Onion,2001,29.52625,2.5007,27.0256
+Gujarat,Other Cereals,2012,1.950555556,2.0522,0.1017
+Andhra Pradesh,Groundnut,2015,1.811538462,6.9014,5.0898
+Jharkhand,Rapeseed &Mustard,2006,0.655714286,0.6525,0.0033
+Uttar Pradesh,Sesamum,2009,0.118360656,6.9846,6.8662
+Tamil Nadu,Garlic,2013,4.194285714,1.0086,3.1857
+Puducherry,Arecanut,2006,1.3,22.0812,20.7812
+Madhya Pradesh,Ragi,2011,0.13,0.4381,0.3081
+Karnataka,Cotton(Lint),2002,1.152857143,0.5455,0.6074
+Chhattisgarh,Sannhamp,2003,0.3225,16.4169,16.0944
+Uttarakhand,Arhar/Tur,2003,0.756363636,13.2399,12.4836
+Kerala,Rice,2003,2.140769231,0.7779,1.3628
+Chhattisgarh,Ragi,2007,0.258333333,0.2866,0.0282
+Arunachal Pradesh,Sugarcane,2018,23.578,0.5984,22.9796
+Andhra Pradesh,Castor Seed,2017,0.8425,0.5262,0.3163
+Andhra Pradesh,Safflower,2016,0.66,5.899,5.239
+Kerala,Wheat,2015,1.5,0.8945,0.6055
+Tamil Nadu,Coriander,2003,0.300740741,2.9153,2.6145
+Telangana,Coriander,2016,0.627,1.8286,1.2016
+Andhra Pradesh,Tapioca,2015,11.06,18.3459,7.2859
+Uttarakhand,Onion,2004,9.187692308,0.5027,8.685
+Puducherry,Rice,2013,3.41,0.7888,2.6212
+Meghalaya,Jute,2012,8.833333333,2.4155,6.4179
+Jammu And Kashmir,Cotton(Lint),2005,0.5,38.5477,38.0477
+Tamil Nadu,Potato,2002,18.3475,1.2177,17.1298
+Punjab,Sesamum,2005,0.468333333,1.7988,1.3305
+Bihar,Linseed,2008,0.844054054,4.7156,3.8715
+West Bengal,Sesamum,2010,0.824375,1.7718,0.9474
+Telangana,Tobacco,2017,3.32,0.6438,2.6762
+Tamil Nadu,Sesamum,2003,0.347142857,1.9503,1.6031
+Kerala,Cardamom,2012,0.075555556,2.6215,2.546
+Puducherry,Ragi,1999,3.325,1.1617,2.1633
+Punjab,Rapeseed &Mustard,1998,1.067058824,2.5056,1.4385
+Nagaland,Sunflower,2004,0.77,0.9396,0.1696
+Karnataka,Gram,2009,0.4852,0.7165,0.2313
+Assam,Small Millets,1998,0.521363636,0.7588,0.2374
+West Bengal,Barley,2001,1.0675,1.4273,0.3598
+Karnataka,Jowar,2010,1.517727273,1.1687,0.349
+Meghalaya,Castor Seed,2013,0.9,1.3842,0.4842
+Nagaland,Maize,1997,0.998571429,0.8091,0.1895
+Maharashtra,Gram,2002,0.566129032,0.9935,0.4274
+Chhattisgarh,Bajra,2002,37.202,0.0745,37.1275
+Tamil Nadu,Other  Rabi Pulses,2019,0.776666667,3.6026,2.8259
+Uttar Pradesh,Soyabean,2018,0.902307692,0.5198,0.3825
+Assam,Peas & Beans (Pulses),2017,0.903703704,0.7036,0.2002
+Karnataka,Moong(Green Gram),2005,0.29125,6.9426,6.6513
+Kerala,Maize,2014,1.166666667,0.2402,0.9265
+West Bengal,Gram,2009,1.025,0.7996,0.2254
+Odisha,Sesamum,2014,0.25125,1.6767,1.4255
+West Bengal,Urad,2014,0.57,1.4747,0.9047
+Himachal Pradesh,Arhar/Tur,2001,0.495,1.7969,1.3019
+Karnataka,Urad,2004,0.134285714,0.6482,0.5139
+Arunachal Pradesh,Small Millets,2016,0.992,2.6935,1.7015
+Uttarakhand,Turmeric,2010,2.015714286,0.4707,1.545
+West Bengal,Arecanut,2003,2.096666667,1.744,0.3526
+Maharashtra,Tobacco,2019,1.82,0.9687,0.8513
+Andhra Pradesh,Cowpea(Lobia),2014,0.874444444,1.5451,0.6707
+Arunachal Pradesh,Turmeric,2008,3.945454545,75.3632,71.4178
+Nagaland,Sugarcane,2016,43.71090909,1.2199,42.491
+Uttarakhand,Groundnut,2000,0.89,0.5619,0.3281
+Andhra Pradesh,Sweet Potato,2017,11.86,2.0268,9.8332
+Meghalaya,Black Pepper,2016,0.755454545,10.8611,10.1057
+West Bengal,Moong(Green Gram),1997,0.548888889,6.2337,5.6848
+Himachal Pradesh,Small Millets,2011,0.748571429,0.6508,0.0978
+Maharashtra,Jowar,2016,0.906153846,42.1088,41.2026
+Telangana,Dry Chillies,2015,2.717777778,2.3101,0.4077
+Tripura,Moong(Green Gram),2012,0.59625,2.5135,1.9173
+Sikkim,Soyabean,2011,0.8875,1.352,0.4645
+Tripura,Maize,1998,0.7475,12.571,11.8235
+Uttar Pradesh,Ginger,2007,2.035333333,1.7733,0.2621
+Chhattisgarh,Other  Rabi Pulses,2015,0.180416667,0.6592,0.4788
+Chhattisgarh,Soyabean,2017,0.396,2.7636,2.3676
+Jammu And Kashmir,Urad,2011,0.448333333,0.4112,0.0371
+Bihar,Moong(Green Gram),2011,0.6259375,0.459,0.1669
+Chhattisgarh,Turmeric,2003,1.079375,19.9517,18.8723
+Tamil Nadu,Bajra,2003,1.0744,0.8168,0.2576
+Delhi,Other Kharif Pulses,2002,1.29,2.0488,0.7588
+Sikkim,Other Kharif Pulses,2019,0.9675,0.8078,0.1597
+Maharashtra,Small Millets,2010,1.377575758,1.6258,0.2483
+Tripura,Moong(Green Gram),2017,0.62375,29.6117,28.988
+Tamil Nadu,Turmeric,1998,6.06,1.4578,4.6022
+Bihar,Maize,2007,3.763611111,0.9668,2.7968
+Mizoram,Rice,2015,2.16,0.3498,1.8102
+Delhi,Jowar,1998,0.45,1.5261,1.0761
+Jammu And Kashmir,Peas & Beans (Pulses),2019,0.699,2.6209,1.9219
+West Bengal,Rapeseed &Mustard,2019,1.017272727,0.2966,0.7207
+Andhra Pradesh,Niger Seed,2017,0.49,5.9865,5.4965
+Nagaland,Jowar,2003,1.6075,0.4207,1.1868
+Jharkhand,Masoor,2003,1.175,0.3895,0.7855
+Karnataka,Cowpea(Lobia),2012,0.332272727,3.3488,3.0165
+Arunachal Pradesh,Sugarcane,2019,23.74764706,0.6111,23.1366
+West Bengal,Urad,2009,0.75,0.355,0.395
+Arunachal Pradesh,Arhar/Tur,2016,0.761428571,1.0275,0.2661
+Manipur,Turmeric,2004,0.74,0.1635,0.5765
+Bihar,Linseed,2002,0.748,7.4719,6.7239
+Manipur,Banana,2018,13.71111111,0.7832,12.9279
+Meghalaya,Gram,2006,0.6,1.5524,0.9524
+Goa,Black Pepper,1999,0.44,0.7054,0.2654
+Telangana,Sugarcane,2016,65.524,1.3012,64.2228
+Manipur,Potato,2018,8.283333333,2.0942,6.1891
+Andhra Pradesh,Arhar/Tur,2009,0.52,1.1536,0.6336
+Sikkim,Barley,2004,1.2075,0.8099,0.3976
+Tripura,Wheat,2003,2.0275,0.6278,1.3997
+Tripura,Cowpea(Lobia),2015,0.77625,0.5698,0.2065
+Tamil Nadu,Cotton(Lint),1999,1.762222222,0.4242,1.338
+Tripura,Maize,2014,1.30875,59.7513,58.4425
+Tamil Nadu,Maize,2009,4.798888889,1.973,2.8259
+Assam,Sesamum,1998,0.485217391,1.42,0.9347
+Meghalaya,Black Pepper,2008,0.514285714,0.2726,0.2417
+Andhra Pradesh,Rice,2016,3.361538462,0.8009,2.5607
+West Bengal,Sugarcane,2000,67.08461538,1.4881,65.5966
+Tripura,Arhar/Tur,2011,0.75,0.6521,0.0979
+Manipur,Sugarcane,2000,32.57571429,1.053,31.5227
+Tripura,Sesamum,1998,0.4275,2.0357,1.6082
+Chhattisgarh,Safflower,2003,0.193333333,0.7951,0.6018
+Himachal Pradesh,Ginger,2006,1.842222222,0.6767,1.1655
+Jammu And Kashmir,Sesamum,2000,0.414,0.9342,0.5202
+Uttar Pradesh,Small Millets,2010,0.781666667,1.4281,0.6464
+Meghalaya,Sugarcane,1999,2.372,0.2457,2.1263
+Madhya Pradesh,Sesamum,2007,0.415,3.789,3.374
+Tamil Nadu,Groundnut,2011,2.228,2.0107,0.2173
+Uttarakhand,Ragi,2020,1.589090909,0.7226,0.8664
+Haryana,Garlic,2009,6.032222222,5.7993,0.2329
+Mizoram,Cowpea(Lobia),2016,1.1525,1.3221,0.1696
+Haryana,Other Oilseeds,2012,0.0,2.1212,2.1212
+Uttar Pradesh,Bajra,2002,1.176323529,0.463,0.7133
+Manipur,Sugarcane,2005,32.75,0.9729,31.7771
+Himachal Pradesh,Cotton(Lint),1998,0.548333333,1.2785,0.7302
+Punjab,Sunflower,2016,1.595,1.1529,0.4421
+Arunachal Pradesh,Masoor,2016,0.511,2.0392,1.5282
+Arunachal Pradesh,Small Millets,2001,0.939230769,1.5016,0.5624
+Himachal Pradesh,Rapeseed &Mustard,2006,0.523,0.5108,0.0122
+West Bengal,Arhar/Tur,2018,1.621875,0.4204,1.2015
+West Bengal,Linseed,2008,0.218,0.8973,0.6793
+Uttarakhand,Moth,2001,0.34,0.9953,0.6553
+West Bengal,Safflower,2005,0.5525,2.0928,1.5403
+Andhra Pradesh,Safflower,2015,0.713333333,1.0299,0.3166
+Bihar,Other Kharif Pulses,1997,0.572830189,5.518,4.9451
+Tamil Nadu,Other Kharif Pulses,2004,0.201071429,0.8113,0.6103
+Jammu And Kashmir,Garlic,2013,0.854444444,0.058,0.7964
+Tripura,Rice,2011,2.63,2.6637,0.0337
+Odisha,Groundnut,2004,1.036842105,0.9963,0.0406
+Kerala,Tapioca,2017,38.12142857,0.4881,37.6333
+Odisha,Urad,2013,0.322758621,0.4226,0.0998
+Madhya Pradesh,Onion,2003,12.86875,0.7946,12.0741
+West Bengal,Moong(Green Gram),2006,0.4475,4.2908,3.8433
+Nagaland,Cowpea(Lobia),2014,1.473333333,0.5341,0.9392
+Tripura,Soyabean,2017,0.74625,0.8253,0.0791
+Jammu And Kashmir,Moong(Green Gram),2013,1.2,1.6595,0.4595
+Puducherry,Other  Rabi Pulses,2000,1.18,1.6587,0.4787
+Chhattisgarh,Sesamum,2008,0.298333333,6.3528,6.0545
+Uttarakhand,Moong(Green Gram),2016,0.333333333,1.0058,0.6724
+Nagaland,Rice,1997,1.3,2.0251,0.7251
+Karnataka,Ragi,2017,1.791428571,0.2295,1.5619
+Gujarat,Dry Chillies,2002,0.831875,11743.2559,11742.4241
+Maharashtra,Other Kharif Pulses,2006,0.37625,0.9047,0.5284
+Punjab,Masoor,2001,0.7675,1.9383,1.1708
+Telangana,Sunflower,2015,1.076666667,0.7549,0.3217
+Tripura,Maize,2018,1.3075,0.5121,0.7954
+Nagaland,Maize,2004,1.80125,2.5219,0.7206
+West Bengal,Sugarcane,2015,80.046875,0.3404,79.7065
+Chhattisgarh,Safflower,2015,0.3275,2.9727,2.6452
+Uttarakhand,Rice,2009,1.613846154,1.8271,0.2132
+Karnataka,Ragi,2018,1.215357143,0.9715,0.2439
+Chhattisgarh,Bajra,2011,0.618,0.6122,0.0058
+West Bengal,Jute,2011,15.07470588,51.4119,36.3372
+Meghalaya,Soyabean,1999,0.888571429,0.928,0.0395
+Gujarat,Other Kharif Pulses,2010,0.496363636,3.1391,2.6428
+Bihar,Wheat,2019,2.569473684,1.1615,1.408
+Punjab,Guar Seed,2007,0.772,5.5335,4.7615
+Bihar,Maize,1998,2.834545455,0.7957,2.0389
+Bihar,Wheat,1997,1.811090909,3.2357,1.4246
+Manipur,Potato,2006,5.23125,0.7413,4.49
+Tripura,Maize,2001,0.99,1.0095,0.0195
+Tamil Nadu,Dry Chillies,2003,0.64,1.6858,1.0458
+Haryana,Sugarcane,2012,61.4215,1.4569,59.9646
+Jammu And Kashmir,Turmeric,2013,0.93,0.3487,0.5813
+West Bengal,Ragi,2001,0.862,2.0694,1.2074
+Haryana,Jowar,2014,0.405555556,0.5947,0.1892
+West Bengal,Potato,2015,12.05,8.2414,3.8086
+Jammu And Kashmir,Turmeric,2011,0.93,0.504,0.426
+Meghalaya,Rice,2008,1.802857143,1.0197,0.7831
+Madhya Pradesh,Sunflower,2002,0.272272727,0.5637,0.2914
+Karnataka,Moong(Green Gram),1998,0.180769231,2.364,2.1833
+Madhya Pradesh,Ragi,2008,0.224,1.7239,1.4999
+Arunachal Pradesh,Potato,2013,7.618235294,7.105,0.5133
+Manipur,Maize,2000,2.55,0.4711,2.0789
+Manipur,Rapeseed &Mustard,2007,0.426666667,83.056,82.6294
+Jammu And Kashmir,Other Kharif Pulses,2016,0.666428571,1.6424,0.976
+West Bengal,Sannhamp,2016,4.28,0.1926,4.0874
+Bihar,Moong(Green Gram),2017,0.855526316,14.4632,13.6076
+Kerala,Moong(Green Gram),2014,0.0,0.6463,0.6463
+Jharkhand,Urad,2015,1.472352941,0.8833,0.589
+Tamil Nadu,Ragi,2000,1.63125,2.0445,0.4133
+Uttarakhand,Gram,2001,0.594166667,4.369,3.7748
+Goa,Rice,2013,3.205,1.7923,1.4127
+Madhya Pradesh,Sweet Potato,2011,5.097111111,0.2885,4.8086
+Odisha,Rapeseed &Mustard,2005,0.172333333,1.3876,1.2153
+Madhya Pradesh,Ginger,2000,1.027894737,1.5827,0.5549
+Odisha,Ragi,2005,0.476470588,1.0642,0.5878
+Karnataka,Groundnut,1999,0.647916667,1.2513,0.6034
+Puducherry,Rice,2008,2.82,0.9939,1.8261
+Manipur,Rice,2012,1.937777778,0.2223,1.7154
+Uttar Pradesh,Gram,2014,0.490746269,0.7223,0.2315
+Odisha,Niger Seed,2003,0.38,1.9781,1.5981
+Odisha,Urad,2009,0.299655172,0.6023,0.3027
+Himachal Pradesh,Rapeseed &Mustard,2009,0.340909091,0.8531,0.5122
+Delhi,Maize,2008,1.83,0.6299,1.2001
+Sikkim,Soyabean,2001,0.7775,0.2821,0.4954
+Karnataka,Potato,2011,14.4325,1.2073,13.2252
+Tamil Nadu,Other Kharif Pulses,2015,0.598888889,1.0229,0.424
+Nagaland,Rice,2012,2.15,0.1214,2.0286
+Tamil Nadu,Castor Seed,2016,0.29375,2.474,2.1803
+Tripura,Arhar/Tur,2004,0.69,0.9747,0.2847
+Uttar Pradesh,Ginger,2006,3.0505,0.8912,2.1593
+Odisha,Rice,2016,1.444074074,1.1843,0.2597
+Puducherry,Urad,2013,0.67,7.8217,7.1517
+Andhra Pradesh,Cotton(Lint),1997,1.643333333,3.672,2.0286
+Madhya Pradesh,Rapeseed &Mustard,2013,0.81,3.0411,2.2311
+Karnataka,Groundnut,2008,0.56962963,7.9469,7.3773
+Puducherry,Other Summer Pulses,2018,1.0,0.1933,0.8067
+Maharashtra,Other  Rabi Pulses,2019,0.467241379,5.8655,5.3983
+Odisha,Moong(Green Gram),2009,0.296206897,2.2859,1.9897
+Jammu And Kashmir,Masoor,2007,0.49,0.4024,0.0876
+Assam,Cotton(Lint),2016,0.567272727,0.2874,0.2799
+Himachal Pradesh,Peas & Beans (Pulses),2001,1.548888889,0.5766,0.9723
+Himachal Pradesh,Masoor,2017,0.848888889,2.4476,1.5987
+Jammu And Kashmir,Other Oilseeds,2009,0.45,0.292,0.158
+Maharashtra,Castor Seed,2012,0.277619048,15.879,15.6014
+Andhra Pradesh,Cotton(Lint),2016,2.633076923,0.6234,2.0096
+Uttarakhand,Other Cereals,2003,1.000909091,2.005,1.0041
+Chhattisgarh,Moong(Green Gram),2015,0.347826087,0.9448,0.597
+Madhya Pradesh,Sweet Potato,2008,5.977446809,0.3886,5.5889
+Uttar Pradesh,Moong(Green Gram),2008,0.727460317,3.8161,3.0887
+Karnataka,Cardamom,2017,0.108571429,0.3343,0.2257
+Jammu And Kashmir,Urad,2014,0.304,0.1929,0.1111
+Chhattisgarh,Moong(Green Gram),2010,0.242777778,0.5599,0.3171
+Andhra Pradesh,Bajra,2014,1.560909091,0.3113,1.2496
+Haryana,Sugarcane,2010,5.022,7.0587,2.0367
+Andhra Pradesh,Gram,2007,1.28,0.4997,0.7803
+Meghalaya,Sugarcane,2012,2.72,7.3852,4.6652
+West Bengal,Linseed,2001,0.371428571,1.3473,0.9758
+Maharashtra,Maize,2007,2.6852,1.2475,1.4377
+Karnataka,Dry Chillies,2007,0.993928571,0.8121,0.1818
+Bihar,Mesta,2007,8.203043478,6.4518,1.7512
+Meghalaya,Maize,2007,1.504285714,113.1541,111.6498
+Uttarakhand,Rice,2017,3.223333333,0.8876,2.3357
+Meghalaya,Rice,1999,1.755714286,0.3883,1.3674
+Telangana,Linseed,2013,0.49,0.8968,0.4068
+Arunachal Pradesh,Wheat,2016,2.105,0.1384,1.9666
+Mizoram,Potato,2016,3.75,4.9846,1.2346
+Uttar Pradesh,Groundnut,2014,0.974339623,2.7357,1.7613
+Sikkim,Small Millets,2012,0.9875,4.8262,3.8387
+Maharashtra,Sesamum,2019,0.292666667,0.8246,0.5319
+Kerala,Wheat,2014,3.0,0.749,2.251
+Uttar Pradesh,Rapeseed &Mustard,2017,1.2172,62.6229,61.4057
+Odisha,Groundnut,1999,1.105555556,1.2394,0.1338
+Bihar,Coriander,2019,0.911818182,0.0893,0.8226
+Chhattisgarh,Niger Seed,2010,0.186,9.7191,9.5331
+Tripura,Arhar/Tur,2006,0.705,15.3005,14.5955
+Tripura,Rice,2003,2.31,0.8169,1.4931
+Arunachal Pradesh,Ginger,2017,6.07,1.8175,4.2525
+West Bengal,Moong(Green Gram),2008,0.75,0.9927,0.2427
+Haryana,Sunflower,2000,0.77,0.6258,0.1442
+Punjab,Moong(Green Gram),2003,0.815384615,0.371,0.4443
+Karnataka,Horse-Gram,2009,0.455714286,0.5719,0.1162
+Andhra Pradesh,Onion,2014,19.12090909,1.8257,17.2952
+Odisha,Sweet Potato,2000,7.797666667,3.8308,3.9669
+Assam,Tobacco,2002,0.56,14.7289,14.1689
+Karnataka,Mesta,2014,1.123333333,7.0022,5.8788
+Tamil Nadu,Horse-Gram,2015,0.580952381,0.9302,0.3492
+Madhya Pradesh,Rice,2011,1.400416667,0.621,0.7795
+Himachal Pradesh,Sesamum,2017,0.447777778,0.8671,0.4194
+Madhya Pradesh,Potato,2017,21.3776,2.9162,18.4614
+Telangana,Sugarcane,2017,77.33636364,2.0816,75.2548
+Nagaland,Arhar/Tur,2008,0.951818182,23.614,22.6622
+Manipur,Rice,2005,2.238888889,0.3295,1.9094
+Bihar,Urad,2007,0.807878788,1.1879,0.38
+Puducherry,Coconut,2004,11687.445,2.7418,11684.7032
+Himachal Pradesh,Moong(Green Gram),2013,0.484285714,1.2934,0.8091
+Tamil Nadu,Cashewnut,2006,0.503571429,1.3954,0.8919
+Puducherry,Groundnut,2011,1.47,26.8384,25.3684
+Karnataka,Moong(Green Gram),2017,0.283333333,1.3346,1.0513
+Jharkhand,Gram,2007,0.88,0.9472,0.0672
+Bihar,Wheat,1999,2.113513514,8.5606,6.4471
+West Bengal,Potato,2002,20.73388889,0.3872,20.3466
+West Bengal,Urad,2001,0.600555556,2.0368,1.4362
+Tamil Nadu,Dry Chillies,1999,0.720740741,1.6224,0.9017
+Karnataka,Horse-Gram,1997,0.45,0.6125,0.1625
+Madhya Pradesh,Other  Rabi Pulses,2011,0.163214286,0.7043,0.5411
+Andhra Pradesh,Rice,2000,2.7,2.6226,0.0774
+Mizoram,Cotton(Lint),2006,0.79,26.1037,25.3137
+Maharashtra,Cotton(Lint),2010,1.861538462,1.038,0.8236
+Nagaland,Groundnut,2004,1.26375,0.3441,0.9197
+Jammu And Kashmir,Sugarcane,2005,3.053333333,0.207,2.8463
+Sikkim,Other Cereals,2009,0.8975,14.7854,13.8879
+Himachal Pradesh,Urad,2016,0.528181818,11.4847,10.9565
+Maharashtra,Maize,2015,1.200833333,2.7283,1.5275
+Mizoram,Maize,1997,2.0875,1.6133,0.4742
+Andhra Pradesh,Banana,2003,15.68263158,0.9868,14.6958
+Madhya Pradesh,Garlic,2008,3.0538,0.5513,2.5025
+Haryana,Jowar,2005,0.223076923,2.6999,2.4768
+West Bengal,Maize,2008,2.369090909,0.4678,1.9013
+Gujarat,Jowar,2019,1.1125,0.6196,0.4929
+Manipur,Cowpea(Lobia),2016,1.15,0.1124,1.0376
+Nagaland,Jute,1999,1.39,0.9428,0.4472
+Andhra Pradesh,Moong(Green Gram),2005,0.582272727,1.9546,1.3724
+Uttar Pradesh,Sunflower,2006,1.47,1.2819,0.1881
+Karnataka,Onion,2016,14.20695652,10.4552,3.7518
+Karnataka,Sannhamp,2010,0.245,1.9607,1.7157
+Bihar,Castor Seed,1997,0.781538462,7.8057,7.0241
+Jharkhand,Onion,2014,6.09375,0.3549,5.7389
+Tamil Nadu,Maize,2018,6.984,2.4302,4.5538
+Punjab,Barley,2009,3.40625,1.4229,1.9834
+Jammu And Kashmir,Rapeseed &Mustard,2016,0.605263158,0.7181,0.1129
+Karnataka,Coconut,2018,7502.488,0.7525,7501.7355
+Kerala,Rice,2000,1.938461538,1.8328,0.1056
+Odisha,Dry Chillies,1999,0.832,1.405,0.573
+Kerala,Ginger,2008,3.17,3.5605,0.3905
+Uttarakhand,Soyabean,2007,1.133333333,0.4041,0.7292
+Telangana,Rice,2018,3.3065625,1.1431,2.1635
+Uttar Pradesh,Jowar,2016,1.03877193,0.8151,0.2237
+Maharashtra,Ragi,2002,0.88,0.267,0.613
+West Bengal,Horse-Gram,2005,0.475454545,0.2597,0.2157
+Manipur,Soyabean,2010,0.758888889,0.9199,0.161
+Madhya Pradesh,Castor Seed,2015,0.5,0.9635,0.4635
+Uttarakhand,Ragi,2011,1.467272727,1.2662,0.2011
+Maharashtra,Jowar,2017,0.785384615,1.2508,0.4655
+Telangana,Sesamum,2014,0.421428571,0.947,0.5256
+Punjab,Rapeseed &Mustard,2019,1.51,16.6951,15.1851
+Uttar Pradesh,Maize,2012,3.108695652,0.8751,2.2336
+Meghalaya,Turmeric,2012,5.747142857,2.0788,3.6684
+Uttar Pradesh,Moong(Green Gram),2014,0.657076923,0.3782,0.2789
+Bihar,Rice,2014,1.971764706,0.4536,1.5181
+Karnataka,Rice,2011,2.931428571,0.2413,2.6902
+Goa,Sugarcane,2009,50.95,5.416,45.534
+Madhya Pradesh,Peas & Beans (Pulses),2008,0.4734,4.4716,3.9982
+Punjab,Maize,1997,2.102727273,0.4699,1.6328
+Maharashtra,Sesamum,2003,0.364375,0.8817,0.5173
+Chhattisgarh,Urad,2000,0.210833333,1.6689,1.4581
+Mizoram,Tobacco,2016,0.69,1.0317,0.3417
+Uttarakhand,Rice,2014,3.15,4.7157,1.5657
+Andhra Pradesh,Ragi,2005,1.785384615,9.7263,7.941
+Andhra Pradesh,Bajra,2009,1.296363636,7.8286,6.5322
+Maharashtra,Arhar/Tur,2002,0.6296875,2.7279,2.0982
+Andhra Pradesh,Jowar,2001,0.838095238,1.8953,1.0572
+Goa,Rice,2019,2.475,6.1251,3.6501
+Bihar,Barley,2015,1.310769231,0.667,0.6438
+Odisha,Sesamum,2008,0.19625,0.9855,0.7893
+Gujarat,Soyabean,2011,0.768,7.4404,6.6724
+Himachal Pradesh,Potato,2019,7.22375,0.9318,6.292
+Maharashtra,Rice,2019,2.660833333,0.7038,1.957
+Maharashtra,Sesamum,2017,0.228571429,18.3293,18.1008
+Chhattisgarh,Urad,2006,0.284444444,5.7622,5.4778
+Uttarakhand,Maize,2013,2.4325,2.9691,0.5366
+Jammu And Kashmir,Potato,2006,6.66,0.4995,6.1605
+Jammu And Kashmir,Gram,2002,0.603333333,0.457,0.1463
+Odisha,Sweet Potato,1999,7.766153846,1.2686,6.4975
+Karnataka,Small Millets,2002,0.561904762,1.3784,0.8165
+Tamil Nadu,Mesta,2000,3.683333333,0.6027,3.0806
+Sikkim,Small Millets,2009,0.99,64.3267,63.3367
+Andhra Pradesh,Horse-Gram,2002,0.420833333,1.6015,1.1806
+Karnataka,Dry Chillies,2006,1.618888889,1.6591,0.0402
+Bihar,Maize,2004,2.952368421,2.7628,0.1896
+Himachal Pradesh,Other Kharif Pulses,2014,0.843333333,1.053,0.2097
+Bihar,Bajra,2018,1.124,3.0643,1.9403
+West Bengal,Maize,2008,2.743529412,1.8273,0.9162
+Himachal Pradesh,Ginger,2012,7.345555556,1.5852,5.7603
+Haryana,Peas & Beans (Pulses),2004,0.614545455,98.6845,98.07
+Tamil Nadu,Sunflower,2017,0.895555556,1.3784,0.4829
+Jammu And Kashmir,Bajra,2015,0.604,12.7222,12.1182
+Kerala,Groundnut,2002,0.74,1.1691,0.4291
+Himachal Pradesh,Onion,2006,8.546,1.3849,7.1611
+Telangana,Banana,2017,64.51083333,0.2894,64.2214
+Telangana,Ginger,2019,6.696,0.293,6.403
+Karnataka,Other  Rabi Pulses,2001,0.12037037,1.4596,1.3393
+Gujarat,Bajra,2015,2.552222222,0.7347,1.8175
+Assam,Moong(Green Gram),2019,0.705185185,2.892,2.1868
+Jharkhand,Sunflower,2017,0.493,0.713,0.22
+Puducherry,Other Kharif Pulses,2012,1.23,2.523,1.293
+Madhya Pradesh,Tobacco,2008,0.52,0.2113,0.3087
+Jharkhand,Gram,2016,1.09625,0.8805,0.2157
+Nagaland,Soyabean,2009,1.030909091,1.7454,0.7145
+Punjab,Bajra,2009,1.333333333,2.2684,0.9351
+Bihar,Garlic,2018,1.530833333,5.1198,3.589
+Uttar Pradesh,Groundnut,1997,0.872727273,0.7744,0.0984
+Haryana,Wheat,2018,4.825,7.3225,2.4975
+Haryana,Gram,2004,0.721052632,9.1818,8.4607
+Karnataka,Turmeric,2018,5.617142857,0.5142,5.103
+Maharashtra,Bajra,2010,0.87,0.6284,0.2416
+Gujarat,Onion,2002,28.60875,2.8635,25.7453
+Bihar,Peas & Beans (Pulses),2015,1.041388889,2.9652,1.9239
+Himachal Pradesh,Arhar/Tur,1999,0.136666667,1.6557,1.519
+Punjab,Peas & Beans (Pulses),2017,1.24,0.484,0.756
+Assam,Cotton(Lint),1997,0.420909091,1.9499,1.5289
+Uttar Pradesh,Wheat,2008,2.959857143,1.3302,1.6297
+Maharashtra,Groundnut,2013,1.507407407,3.2112,1.7038
+Kerala,Garlic,2000,17.0,1.2555,15.7445
+Chhattisgarh,Arhar/Tur,2009,0.513888889,1.7015,1.1876
+Assam,Sugarcane,2012,35.72222222,0.7515,34.9707
+Gujarat,Bajra,2011,1.274736842,0.3001,0.9747
+Bihar,Maize,1999,1.615272727,1.0468,0.5685
+Jammu And Kashmir,Sesamum,2019,0.405,21.5984,21.1934
+Meghalaya,Wheat,2017,1.636,21.9096,20.2736
+Kerala,Sesamum,2012,0.34375,4.8364,4.4927
+Haryana,Rice,2003,2.733333333,14.1993,11.466
+Tripura,Jute,2004,7.88,1.1137,6.7663
+Karnataka,Sunflower,1998,0.390416667,56.0738,55.6833
+Bihar,Maize,2009,2.8075,0.145,2.6625
+Tamil Nadu,Rapeseed &Mustard,2007,0.204545455,4.8024,4.5979
+Andhra Pradesh,Groundnut,2017,2.803846154,0.9107,1.8931
+Karnataka,Ragi,2013,1.498,71.9438,70.4458
+Nagaland,Groundnut,2010,1.008,0.7415,0.2665
+Bihar,Turmeric,2017,1.032222222,0.5323,0.4999
+Meghalaya,Ginger,2000,5.897142857,1.7648,4.1323
+Chhattisgarh,Rapeseed &Mustard,2007,0.388888889,0.9997,0.6108
+Bihar,Tobacco,2009,1.897,0.7687,1.1283
+Assam,Sesamum,2003,0.489130435,0.4612,0.0279
+Maharashtra,Moong(Green Gram),2014,0.273939394,1.1468,0.8729
+Karnataka,Maize,2003,2.3356,0.5349,1.8007
+Manipur,Other Kharif Pulses,2007,0.6875,1.7045,1.017
+Karnataka,Arhar/Tur,2007,0.644230769,0.2542,0.39
+Haryana,Peas & Beans (Pulses),2013,7.160952381,6.9114,0.2496
+Jammu And Kashmir,Other Oilseeds,2012,0.57,0.471,0.099
+Tamil Nadu,Garlic,2017,4.2975,1.1958,3.1017
+Kerala,Ragi,2017,1.36,0.8268,0.5332
+Chhattisgarh,Groundnut,2007,1.35,24.2875,22.9375
+Karnataka,Sweet Potato,2017,12.25,3.0995,9.1505
+Punjab,Moong(Green Gram),1999,0.636666667,12.2311,11.5944
+Chhattisgarh,Ginger,2012,1.198421053,0.8712,0.3272
+Nagaland,Ragi,2015,1.001428571,0.7434,0.258
+Arunachal Pradesh,Oilseeds Total,2012,1.12125,0.4805,0.6408
+Chhattisgarh,Mesta,2001,2.1525,0.5688,1.5837
+Andhra Pradesh,Small Millets,2018,0.557142857,1.7465,1.1893
+Kerala,Groundnut,2007,0.87,0.528,0.342
+Sikkim,Wheat,2010,1.03,0.4034,0.6266
+Andhra Pradesh,Potato,2006,12.436,0.2146,12.2214
+Punjab,Moong(Green Gram),2014,0.921818182,2.0648,1.143
+Kerala,Maize,2012,0.535,1.5769,1.0419
+Puducherry,Dry Chillies,2009,1.0,0.9023,0.0977
+Kerala,Jowar,1998,0.505,9.9475,9.4425
+Madhya Pradesh,Urad,2009,0.351,39.266,38.915
+Andhra Pradesh,Gram,2005,1.602631579,1.5123,0.0903
+Himachal Pradesh,Sesamum,2013,0.327777778,0.9852,0.6574
+Puducherry,Small Millets,2004,1.17,2.7948,1.6248
+Bihar,Rice,2016,1.736153846,0.9867,0.7494
+Manipur,Gram,2013,0.916666667,37.3269,36.4102
+Uttar Pradesh,Onion,2018,15.80146667,0.3239,15.4776
+Assam,Rice,2012,1.291481481,6.5998,5.3083
+Jammu And Kashmir,Groundnut,2002,0.53,1.2459,0.7159
+Andhra Pradesh,Dry Chillies,2017,3.846153846,0.2683,3.5779
+Nagaland,Barley,2018,1.033636364,2.0254,0.9918
+Karnataka,Ginger,1997,1.262307692,0.4464,0.8159
+Bihar,Sannhamp,2009,0.828181818,0.9917,0.1636
+Bihar,Horse-Gram,2011,0.954761905,0.9792,0.0244
+Madhya Pradesh,Small Millets,2015,0.550526316,0.3043,0.2462
+Tamil Nadu,Castor Seed,2015,0.325416667,1.7122,1.3868
+Uttarakhand,Urad,2016,0.716666667,0.4229,0.2937
+Uttarakhand,Urad,2006,0.63,12.5864,11.9564
+Jharkhand,Maize,2013,1.467916667,1.8996,0.4317
+Puducherry,Sesamum,2015,0.67,0.8639,0.1939
+Uttar Pradesh,Bajra,2005,1.311935484,1.3671,0.0552
+Uttarakhand,Turmeric,2013,1.918,3.6779,1.7599
+Odisha,Wheat,2002,1.133636364,0.6537,0.4799
+Karnataka,Turmeric,2001,4.797272727,0.6295,4.1677
+Puducherry,Onion,1998,16.5,0.5694,15.9306
+Punjab,Groundnut,2002,0.784444444,1.4438,0.6594
+Karnataka,Potato,2013,15.11727273,0.9427,14.1746
+Assam,Coconut,1997,5238.051739,103.237,5134.8147
+Gujarat,Jowar,1997,0.838666667,1.4642,0.6255
+Manipur,Maize,2010,2.051111111,0.8887,1.1624
+Meghalaya,Sweet Potato,1998,3.302857143,1.3151,1.9878
+Puducherry,Bajra,1998,2.17,4.0771,1.9071
+Bihar,Coriander,1997,0.462051282,2.3496,1.8875
+Himachal Pradesh,Arhar/Tur,2007,0.336,2.8635,2.5275
+Madhya Pradesh,Banana,2006,21.7195,0.6883,21.0312
+Tamil Nadu,Bajra,2011,2.1,0.961,1.139
+Puducherry,Sugarcane,2009,97.28,1.1101,96.1699
+Tripura,Groundnut,2010,1.035,2.4528,1.4178
+Punjab,Barley,2003,3.245555556,0.8343,2.4113
+Andhra Pradesh,Sesamum,2001,0.168095238,1.5011,1.333
+Uttar Pradesh,Peas & Beans (Pulses),2003,1.357,1.502,0.145
+Himachal Pradesh,Ragi,2013,0.798571429,1.0036,0.205
+Andhra Pradesh,Niger Seed,1999,0.3725,0.3728,0.0003
+Sikkim,Barley,2008,0.935,0.5243,0.4107
+Kerala,Sweet Potato,1999,11.79636364,0.2391,11.5573
+Telangana,Bajra,2019,1.1275,0.3206,0.8069
+Nagaland,Sugarcane,2012,43.52,0.3213,43.1987
+Mizoram,Rice,1997,1.6,0.3795,1.2205
+Jammu And Kashmir,Tobacco,2005,0.325,19.9208,19.5958
+Karnataka,Moong(Green Gram),2006,0.158695652,0.8063,0.6476
+Tripura,Jute,2015,8.295,0.7566,7.5384
+Puducherry,Sesamum,2014,0.82,0.9602,0.1402
+Uttarakhand,Other  Rabi Pulses,2003,0.443333333,10.9838,10.5404
+Telangana,Sunflower,2019,2.166153846,0.8073,1.3589
+Gujarat,Banana,2010,70.365,15.5575,54.8075
+Andhra Pradesh,Sesamum,2006,0.311,0.2687,0.0423
+Punjab,Cotton(Lint),2010,3.643636364,0.7867,2.8569
+Karnataka,Maize,2014,3.134642857,2.2783,0.8564
+West Bengal,Rice,2019,2.434285714,1.5341,0.9002
+Odisha,Wheat,2009,1.3456,5.6679,4.3223
+Chhattisgarh,Niger Seed,2000,0.165384615,0.2073,0.0419
+Meghalaya,Cotton(Lint),2011,0.903333333,1.8508,0.9475
+Maharashtra,Urad,2007,0.594242424,27.8415,27.2473
+Odisha,Ragi,2010,0.618333333,0.6053,0.013
+Puducherry,Groundnut,2018,3.23,3.4215,0.1915
+Meghalaya,Cowpea(Lobia),2015,1.674545455,2.2254,0.5508
+Goa,Rice,2005,2.81,0.8242,1.9858
+Madhya Pradesh,Maize,2019,1.999411765,0.2637,1.7357
+Jharkhand,Ragi,2007,0.822222222,0.9946,0.1724
+Manipur,Other Kharif Pulses,2012,1.032222222,61.8395,60.8073
+Jammu And Kashmir,Urad,2012,0.447692308,1.5059,1.0582
+Madhya Pradesh,Rapeseed &Mustard,2011,1.011041667,60.662,59.651
+Tamil Nadu,Ginger,2008,20.0,1.6081,18.3919
+Maharashtra,Rapeseed &Mustard,1998,0.178076923,2.4458,2.2677
+Telangana,Arhar/Tur,2017,0.793636364,11.8446,11.0509
+Mizoram,Other Oilseeds,2008,0.53,0.9508,0.4208
+Gujarat,Other  Rabi Pulses,2001,0.5925,0.5155,0.077
+Goa,Groundnut,2008,0.7,1.8816,1.1816
+Tripura,Maize,2017,1.4275,2.6146,1.1871
+Manipur,Rice,2010,1.945555556,1.0765,0.8691
+Puducherry,Sesamum,2019,1.0,0.6825,0.3175
+Karnataka,Sunflower,1999,0.473478261,4.2639,3.7904
+Tripura,Groundnut,2005,1.1475,0.798,0.3495
+Bihar,Other Kharif Pulses,2004,0.509583333,0.5657,0.0561
+Kerala,Sesamum,2005,0.314545455,2.092,1.7774
+Bihar,Rapeseed &Mustard,1998,0.809259259,0.6067,0.2025
+Jharkhand,Ragi,2015,0.783529412,0.5314,0.2521
+Meghalaya,Turmeric,2006,6.125714286,0.3398,5.7859
+West Bengal,Dry Chillies,2004,1.038888889,0.948,0.0909
+Jammu And Kashmir,Rice,1999,1.489166667,0.2771,1.2121
+Meghalaya,Other  Rabi Pulses,2000,0.761428571,0.6407,0.1207
+Tripura,Other  Rabi Pulses,2006,0.7625,1.2944,0.5319
+Himachal Pradesh,Garlic,2009,1.673,2.4269,0.7539
+Tamil Nadu,Cashewnut,1999,0.309130435,0.2132,0.0959
+Andhra Pradesh,Arhar/Tur,2005,0.554545455,9.2454,8.6909
+Mizoram,Sugarcane,2010,5.5975,0.9126,4.6849
+Haryana,Jowar,2006,0.188125,2.7319,2.5438
+Puducherry,Sweet Potato,2017,5.0,0.2937,4.7063
+Chhattisgarh,Soyabean,2009,0.937692308,0.3261,0.6116
+Odisha,Sesamum,2014,0.2695,1.3256,1.0561
+Uttar Pradesh,Rice,2019,2.968717949,0.7393,2.2294
+Bihar,Rice,2018,2.205,1.3287,0.8763
+Tamil Nadu,Jowar,2014,2.174,1.4391,0.7349
+Telangana,Gram,2013,1.525555556,0.8695,0.656
+Puducherry,Turmeric,2011,1.5,1.5041,0.0041
+Jammu And Kashmir,Barley,2017,0.354,11.7693,11.4153
+Puducherry,Cotton(Lint),2007,0.615,1.0557,0.4407
+Gujarat,Dry Chillies,2018,0.72,1.0721,0.3521
+Nagaland,Sweet Potato,2018,8.510909091,1.5615,6.9494
+Madhya Pradesh,Groundnut,1998,1.080434783,0.2412,0.8392
+Madhya Pradesh,Arhar/Tur,2018,0.758431373,0.3054,0.453
+Puducherry,Rice,2019,3.216666667,1.493,1.7237
+Uttarakhand,Other  Rabi Pulses,2011,0.615,9.8467,9.2317
+Goa,Coconut,2000,4999.8,0.0397,4999.7603
+Puducherry,Rice,2017,3.27,1.8829,1.3871
+Sikkim,Urad,1999,0.6775,1.3057,0.6282
+Andhra Pradesh,Rapeseed &Mustard,2004,0.201666667,2.4214,2.2197
+Sikkim,Maize,2015,1.72,7.1972,5.4772
+Odisha,Sunflower,2004,0.65137931,3.898,3.2466
+Assam,Wheat,2006,1.134444444,13.62,12.4856
+Andhra Pradesh,Coriander,2011,0.6025,0.8603,0.2578
+Andhra Pradesh,Sunflower,1998,0.746842105,0.6152,0.1316
+Tamil Nadu,Dry Chillies,2015,0.7025,0.7219,0.0194
+Jammu And Kashmir,Other Cereals,2014,0.517142857,3.5236,3.0064
+Bihar,Rice,2009,0.905666667,0.4729,0.4327
+Haryana,Jowar,2015,0.628888889,0.1143,0.5146
+Chhattisgarh,Ragi,2003,0.265454545,2.3993,2.1338
+Tripura,Jowar,2018,0.796666667,1.0825,0.2858
+Karnataka,Black Pepper,2017,0.684,2.9315,2.2475
+Uttar Pradesh,Onion,2016,13.93273973,1.7745,12.1582
+Puducherry,Ragi,2007,1.57,0.5463,1.0237
+Haryana,Groundnut,2002,0.496,5.7078,5.2118
+Tamil Nadu,Cashewnut,2019,0.335172414,0.335,0.0002
+Uttarakhand,Peas & Beans (Pulses),2008,0.373076923,0.9446,0.5716
+Nagaland,Tapioca,2011,23.46909091,1.7395,21.7296
+Manipur,Arhar/Tur,2010,1.028888889,12.9537,11.9248
+Tamil Nadu,Jowar,2005,0.897083333,1.5014,0.6043
+Goa,Other Kharif Pulses,2017,0.775,0.3675,0.4075
+Gujarat,Moong(Green Gram),2016,0.472580645,1.9282,1.4556
+Assam,Gram,2003,0.518695652,0.7295,0.2108
+Uttar Pradesh,Masoor,2009,0.818873239,1.1127,0.2938
+Andhra Pradesh,Linseed,2006,0.266,0.3667,0.1007
+Himachal Pradesh,Turmeric,2015,0.5225,1.4713,0.9488
+Maharashtra,Groundnut,1998,0.877777778,0.569,0.3087
+Maharashtra,Sesamum,2008,0.47125,37.8253,37.354
+Assam,Ginger,2011,7.513333333,0.5247,6.9887
+Uttar Pradesh,Sunflower,2015,1.624473684,0.9708,0.6537
+Odisha,Ragi,1999,0.783636364,0.269,0.5146
+Manipur,Arhar/Tur,2011,0.968888889,0.2804,0.6885
+Meghalaya,Wheat,2019,1.638,0.2695,1.3685
+Chhattisgarh,Jowar,2007,0.928888889,1.2051,0.2762
+Haryana,Urad,2011,0.162307692,0.7423,0.58
+Kerala,Banana,2012,8.320714286,1.151,7.1697
+West Bengal,Urad,2006,0.697,0.6315,0.0655
+Karnataka,Bajra,2007,0.83,0.2924,0.5376
+Punjab,Bajra,2011,1.0,2.7236,1.7236
+Odisha,Horse-Gram,2000,0.217931034,1.3063,1.0884
+Jammu And Kashmir,Dry Chillies,2019,0.74,0.3656,0.3744
+Karnataka,Sunflower,2002,0.637727273,1.3415,0.7037
+Odisha,Urad,2008,0.266551724,0.7372,0.4706
+Maharashtra,Sunflower,2015,0.24826087,0.2693,0.021
+Odisha,Rice,2017,1.747,0.4629,1.2841
+West Bengal,Khesari,2000,1.001875,0.6134,0.3885
+Andhra Pradesh,Bajra,2001,0.851764706,2.2903,1.4386
+Maharashtra,Groundnut,2004,1.313870968,0.1882,1.1257
+Chhattisgarh,Safflower,2006,0.228888889,5.5893,5.3604
+Gujarat,Banana,2009,65.11,5.5902,59.5198
+Karnataka,Cotton(Lint),2009,1.6005,0.5092,1.0913
+Uttarakhand,Wheat,2012,1.954615385,0.5651,1.3895
+Mizoram,Sunflower,1997,1.25,0.6071,0.6429
+Maharashtra,Other Kharif Pulses,2013,0.395172414,0.6106,0.2154
+Odisha,Horse-Gram,2004,0.301666667,1.3616,1.0599
+Andhra Pradesh,Dry Chillies,2010,2.949,0.7375,2.2115
+Tamil Nadu,Sesamum,2012,0.477241379,3.4214,2.9441
+Uttarakhand,Garlic,2009,5.318181818,1.5185,3.7996
+Madhya Pradesh,Garlic,2012,3.3912,1.1396,2.2516
+Arunachal Pradesh,Oilseeds Total,2015,1.135,6.0414,4.9064
+Punjab,Barley,1999,3.483,1.5401,1.9429
+West Bengal,Sesamum,1998,0.741111111,0.3215,0.4196
+Bihar,Small Millets,2000,0.5756,1.6641,1.0885
+Himachal Pradesh,Sugarcane,2008,15.18142857,0.1697,15.0117
+Maharashtra,Rice,2017,2.535833333,44.4396,41.9038
+Manipur,Maize,2014,2.234444444,0.5857,1.6488
+Tamil Nadu,Horse-Gram,1999,0.440833333,65.7345,65.2936
+Andhra Pradesh,Arhar/Tur,1997,0.197727273,0.7843,0.5865
+Tamil Nadu,Jute,2011,0.0,1.0316,1.0316
+Maharashtra,Small Millets,2013,0.39,1.5764,1.1864
+Chhattisgarh,Tobacco,2009,0.39,0.3508,0.0392
+Uttar Pradesh,Barley,2011,2.648888889,9.1083,6.4594
+Bihar,Sunflower,2019,1.3785,1.5362,0.1577
+Karnataka,Potato,2016,10.48722222,0.2058,10.2814
+Telangana,Sunflower,2017,2.028888889,3.1353,1.1065
+Haryana,Barley,2007,1.846,0.3991,1.4469
+Andhra Pradesh,Arhar/Tur,2004,0.479090909,0.7929,0.3138
+Manipur,Dry Chillies,2011,7.6,0.7429,6.8571
+Punjab,Cotton(Lint),1998,1.004,1.0072,0.0032
+Karnataka,Wheat,2004,0.845333333,0.3437,0.5016
+Jharkhand,Onion,2012,6.117826087,0.7831,5.3347
+Kerala,Coconut,2013,6785.354286,0.3058,6785.0485
+Chhattisgarh,Sugarcane,2013,2.935652174,0.3852,2.5504
+Meghalaya,Potato,2010,7.374285714,1.8574,5.5169
+Nagaland,Rice,2001,1.485,51.4889,50.0039
+Manipur,Other Kharif Pulses,2013,1.104444444,1.1984,0.094
+Meghalaya,Tapioca,2001,6.401428571,0.8824,5.519
+Uttar Pradesh,Small Millets,2012,1.3875,0.4769,0.9106
+Maharashtra,Maize,1998,1.426666667,0.8251,0.6015
+Uttar Pradesh,Rice,2008,2.095,0.487,1.608
+Delhi,Wheat,2011,4.34,0.4303,3.9097
+Assam,Potato,1999,8.062608696,7.0162,1.0464
+Odisha,Potato,2004,8.655,0.2766,8.3784
+Nagaland,Wheat,2014,1.823333333,2.4363,0.613
+Puducherry,Urad,2012,0.995,0.8788,0.1162
+Mizoram,Other Oilseeds,2019,0.114285714,2.6385,2.5243
+Manipur,Banana,2016,13.55111111,0.2995,13.2517
+Mizoram,Maize,2019,1.77625,0.8125,0.9638
+Andhra Pradesh,Small Millets,2012,1.283333333,0.851,0.4323
+Himachal Pradesh,Barley,2015,1.665454545,1.2678,0.3977
+Karnataka,Sugarcane,2009,94.28791667,3.2097,91.0782
+Andhra Pradesh,Mesta,2001,8.370909091,57.1981,48.8271
+Bihar,Sesamum,2008,0.824482759,1.1853,0.3608
+Maharashtra,Groundnut,2002,0.748275862,0.2716,0.4767
+Bihar,Dry Chillies,2000,1.03,0.6436,0.3864
+West Bengal,Groundnut,2010,1.016,1.029,0.013
+Jharkhand,Masoor,2006,0.493571429,0.6633,0.1697
+Chhattisgarh,Castor Seed,2017,0.33,2.4706,2.1406
+Uttar Pradesh,Sunflower,2005,1.271363636,0.2383,1.0331
+Puducherry,Coconut,2012,14410.51667,0.9578,14409.5589
+Chhattisgarh,Masoor,2019,0.314347826,1.1972,0.8828
+Manipur,Sugarcane,1997,0.29,10.4451,10.1551
+West Bengal,Arecanut,2008,1.623888889,0.5069,1.117
+Uttarakhand,Moong(Green Gram),2017,0.67,1.8858,1.2158
+Himachal Pradesh,Horse-Gram,2006,0.484,0.6302,0.1462
+Mizoram,Potato,2011,5.865,2.3018,3.5632
+Tamil Nadu,Horse-Gram,2018,0.685,8.4291,7.7441
+Gujarat,Dry Chillies,1998,1.004444444,0.1564,0.848
+West Bengal,Maize,2010,3.234545455,2.6752,0.5593
+Puducherry,Coconut,2002,10750.0,2.5329,10747.4671
+Nagaland,Ragi,2014,0.965714286,0.5181,0.4476
+West Bengal,Sunflower,2017,1.27,2.7121,1.4421
+West Bengal,Moong(Green Gram),2004,0.341875,7.2463,6.9044
+Manipur,Banana,2006,12.8725,11.7785,1.094
+Nagaland,Groundnut,2008,0.964,0.2886,0.6754
+Punjab,Wheat,2002,4.13,0.8227,3.3073
+Bihar,Rapeseed &Mustard,2009,1.084210526,0.4573,0.6269
+Tamil Nadu,Sesamum,2010,0.499310345,2.7007,2.2014
+Uttarakhand,Onion,2006,6.464615385,0.4767,5.9879
+Sikkim,Maize,2010,5.2675,0.6893,4.5782
+Tamil Nadu,Coriander,2008,0.357826087,2.7374,2.3795
+Kerala,Ragi,2012,0.55,0.8436,0.2936
+Odisha,Ragi,2004,0.548571429,67.8425,67.294
+Meghalaya,Rapeseed &Mustard,2012,0.862857143,1.1145,0.2516
+Uttarakhand,Turmeric,2007,1.91,5.2023,3.2923
+Kerala,Banana,2015,8.779285714,0.4404,8.3389
+Kerala,Sugarcane,2006,33.668,64.4464,30.7784
+Himachal Pradesh,Turmeric,2002,0.418571429,0.5383,0.1197
+Karnataka,Rapeseed &Mustard,2014,0.204375,2.8385,2.6341
+Andhra Pradesh,Moong(Green Gram),2018,0.678461538,1.6048,0.9264
+Himachal Pradesh,Garlic,2011,1.1925,1.0218,0.1707
+Telangana,Banana,2016,45.93,0.5405,45.3895
+Haryana,Wheat,2015,4.252857143,11.1986,6.9458
+Tamil Nadu,Coconut,2018,11263.83,1.008,11262.822
+Uttar Pradesh,Guar Seed,2006,0.842068966,25.2629,24.4208
+Chhattisgarh,Gram,2015,0.778,0.3701,0.4079
+Gujarat,Moth,2001,0.293333333,0.7775,0.4842
+Maharashtra,Sunflower,2004,0.87,0.5287,0.3413
+Kerala,Tapioca,1997,22.80357143,0.5358,22.2677
+Puducherry,Rice,2006,2.64,0.9658,1.6742
+Madhya Pradesh,Groundnut,2006,0.862708333,3.8896,3.0269
+Karnataka,Small Millets,2011,0.4965,1.9004,1.4039
+Mizoram,Other Kharif Pulses,2006,1.02375,0.7608,0.263
+Meghalaya,Mesta,2018,6.302,2.0504,4.2516
+Tripura,Wheat,2001,2.015,1.0323,0.9827
+Telangana,Wheat,2014,1.156,1.4267,0.2707
+Manipur,Banana,1998,13.0,0.6392,12.3608
+Gujarat,Cotton(Lint),2014,3.495666667,1.7135,1.7822
+Meghalaya,Linseed,2009,0.47,0.9203,0.4503
+Karnataka,Wheat,2001,0.777333333,0.4642,0.3131
+Tripura,Wheat,2000,2.095,0.9969,1.0981
+West Bengal,Ragi,2015,0.718,8.5674,7.8494
+Chhattisgarh,Rapeseed &Mustard,2018,0.468888889,0.9081,0.4392
+Bihar,Banana,2004,14.46545455,7.7013,6.7641
+Himachal Pradesh,Maize,2010,2.593333333,0.7333,1.8601
+Telangana,Rapeseed &Mustard,2013,0.834,4.9481,4.1141
+Madhya Pradesh,Coriander,2006,0.339565217,0.7573,0.4177
+Uttarakhand,Linseed,2003,0.36,1.3473,0.9873
+Odisha,Groundnut,2011,0.765454545,0.9848,0.2193
+Chhattisgarh,Linseed,2015,0.38,0.9021,0.5221
+Bihar,Ginger,2007,1.644545455,1.0631,0.5814
+Manipur,Peas & Beans (Pulses),2010,0.876666667,0.8433,0.0334
+Chhattisgarh,Dry Chillies,2005,0.255625,0.9768,0.7212
+Karnataka,Niger Seed,2011,0.268846154,0.2563,0.0125
+Gujarat,Sugarcane,1998,70.090625,2.2535,67.8371
+Haryana,Urad,2017,0.32,11.6187,11.2987
+Haryana,Urad,2012,0.3225,0.299,0.0235
+Gujarat,Sesamum,2013,0.44,0.6288,0.1888
+Karnataka,Arecanut,2001,1.292,0.9397,0.3523
+Uttarakhand,Masoor,2015,0.729230769,11.3645,10.6353
+Haryana,Maize,2001,1.051764706,1.1992,0.1475
+Uttarakhand,Moong(Green Gram),2004,0.365,4.4116,4.0466
+Tamil Nadu,Gram,2016,0.58,1.0407,0.4607
+Karnataka,Onion,2011,6.214285714,4.2312,1.9831
+Chhattisgarh,Potato,2010,5.708235294,4.6975,1.0107
+West Bengal,Groundnut,2017,2.605294118,1.0173,1.588
+Bihar,Maize,2012,3.189714286,3.2671,0.0774
+Gujarat,Other  Rabi Pulses,1999,0.34625,0.875,0.5287
+Odisha,Coriander,2000,0.482222222,57.447,56.9648
+Bihar,Jowar,2009,1.031111111,0.9259,0.1052
+Assam,Rice,1998,1.685217391,19.7582,18.073
+Karnataka,Urad,2008,0.274782609,1.0351,0.7603
+Puducherry,Urad,2011,0.8,0.8827,0.0827
+Punjab,Bajra,2018,0.8,0.8034,0.0034
+Odisha,Maize,2005,0.9388,1.5253,0.5865
+Tripura,Groundnut,2007,0.985,1.0203,0.0353
+Chhattisgarh,Gram,2007,0.852777778,0.8272,0.0256
+Bihar,Onion,2018,11.76916667,0.3731,11.396
+Puducherry,Groundnut,2000,1.62,2.5505,0.9305
+Karnataka,Black Pepper,2011,0.296923077,6.0713,5.7744
+Assam,Onion,2009,2.375185185,0.54,1.8352
+Haryana,Urad,2000,0.115833333,10.6063,10.4905
+Nagaland,Peas & Beans (Pulses),2018,1.361,1.2506,0.1104
+Uttarakhand,Horse-Gram,2012,0.803636364,2.8434,2.0398
+West Bengal,Rapeseed &Mustard,1999,0.766111111,8.5967,7.8306
+West Bengal,Peas & Beans (Pulses),2000,0.843333333,3.8088,2.9655
+Tamil Nadu,Jowar,2017,1.407307692,1.3989,0.0084
+Meghalaya,Cotton(Lint),2000,1.036666667,2.1521,1.1155
+Karnataka,Bajra,2010,0.9,1.2942,0.3942
+Uttarakhand,Maize,2019,1.7,1.5936,0.1064
+Madhya Pradesh,Soyabean,2005,0.936875,0.3253,0.6116
+Assam,Small Millets,2005,0.504814815,2.3882,1.8834
+Gujarat,Ragi,2015,0.766666667,0.7411,0.0256
+Delhi,Bajra,2006,1.85,3.6419,1.7919
+Nagaland,Urad,2016,0.806363636,36.9831,36.1767
+Puducherry,Jowar,2016,1.0,23.8724,22.8724
+Uttar Pradesh,Linseed,2011,0.459487179,2.6187,2.1592
+Mizoram,Cowpea(Lobia),2010,1.47,1.4324,0.0376
+Karnataka,Rapeseed &Mustard,2005,0.227142857,16.2949,16.0678
+Uttar Pradesh,Coriander,2007,0.577931034,0.5078,0.0701
+West Bengal,Rice,2003,2.131666667,53.6017,51.47
+Haryana,Soyabean,2011,0.0,0.6648,0.6648
+Karnataka,Jowar,1999,0.7115,0.7337,0.0222
+Assam,Potato,2001,7.350869565,1.5406,5.8103
+Telangana,Cotton(Lint),2015,1.973333333,1.8111,0.1623
+Kerala,Arecanut,2003,0.86,6.1124,5.2524
+Chhattisgarh,Turmeric,2005,1.034285714,2.4471,1.4128
+Mizoram,Rice,2007,1.264,7.4103,6.1463
+Uttar Pradesh,Small Millets,2016,0.96,10.0989,9.1389
+Jharkhand,Barley,2004,0.61,5.8245,5.2145
+Manipur,Soyabean,2005,1.0525,1.0072,0.0453
+Kerala,Sugarcane,2011,38.00357143,0.9863,37.0173
+Haryana,Groundnut,2018,0.972222222,9.2778,8.3056
+Odisha,Groundnut,2019,1.848076923,1.1169,0.7312
+Meghalaya,Sesamum,2002,0.597142857,0.758,0.1609
+Gujarat,Sesamum,2017,0.71875,1.4469,0.7282
+Madhya Pradesh,Arhar/Tur,2002,0.551555556,0.6382,0.0866
+Bihar,Barley,2018,1.794444444,9.9181,8.1236
+Tamil Nadu,Potato,2018,13.195,0.751,12.444
+Nagaland,Moong(Green Gram),2006,1.20375,1.5653,0.3616
+Jharkhand,Onion,2010,6.59,0.9979,5.5921
+Kerala,Turmeric,1998,1.997857143,0.5499,1.4479
+Karnataka,Horse-Gram,2001,0.5225,20.3058,19.7833
+Meghalaya,Sugarcane,2016,2.67,1.0585,1.6115
+Bihar,Maize,1997,2.025192308,4.5112,2.486
+Gujarat,Gram,2003,0.8475,0.4414,0.4061
+Uttarakhand,Maize,2000,1.535,0.6509,0.8841
+Sikkim,Rice,2012,1.7175,0.4927,1.2248
+Odisha,Groundnut,2012,1.155294118,13.9136,12.7583
+Madhya Pradesh,Rice,2008,0.911020408,1.2014,0.2903
+Kerala,Sesamum,2015,0.281111111,0.1869,0.0942
+Bihar,Wheat,2009,2.076315789,6.9353,4.8589
+Jammu And Kashmir,Cotton(Lint),2009,0.555,0.9932,0.4382
+Uttar Pradesh,Maize,1998,1.01047619,1.0021,0.0084
+Assam,Castor Seed,2001,0.42952381,1.5581,1.1286
+Tamil Nadu,Coconut,2011,13248.16226,1.6831,13246.4792
+Karnataka,Arecanut,2007,6.211428571,2.239,3.9724
+Jharkhand,Niger Seed,2017,0.515882353,0.4532,0.0626
+Karnataka,Sweet Potato,2000,6.222142857,0.3773,5.8448
+Uttarakhand,Wheat,2001,1.616153846,77.8473,76.2312
+Uttar Pradesh,Maize,2011,1.535352113,1.4566,0.0788
+Andhra Pradesh,Sweet Potato,2004,6.883157895,0.2162,6.667
+Gujarat,Garlic,2007,5.839411765,0.6168,5.2227
+Telangana,Cashewnut,2013,0.635,0.6948,0.0598
+Karnataka,Urad,2004,0.347857143,0.7214,0.3736
+Delhi,Bajra,2015,2.2,0.3414,1.8586
+Meghalaya,Linseed,2006,0.48,3.6414,3.1614
+Karnataka,Other  Rabi Pulses,2005,0.118888889,0.9042,0.7853
+Haryana,Groundnut,2013,1.146,0.8141,0.3319
+Chhattisgarh,Coriander,2006,0.250555556,6.7358,6.4852
+Arunachal Pradesh,Groundnut,2019,1.26,0.3052,0.9548
+Tripura,Sugarcane,2019,54.42375,0.2734,54.1504
+Manipur,Moong(Green Gram),2008,1.133333333,0.1517,0.9816
+Karnataka,Sannhamp,2005,0.215,0.943,0.728
+Himachal Pradesh,Potato,2005,6.635833333,0.9082,5.7276
+Punjab,Barley,2019,3.646666667,1.8764,1.7702
+Haryana,Wheat,2017,4.705454545,0.7837,3.9217
+Uttar Pradesh,Sugarcane,2002,51.2157971,0.2743,50.9415
+Himachal Pradesh,Potato,1999,5.58,0.5922,4.9878
+Odisha,Groundnut,2006,0.965789474,4.413,3.4472
+Puducherry,Dry Chillies,2015,10.0,0.1987,9.8013
+Mizoram,Rice,2006,0.4525,1.0122,0.5597
+Tamil Nadu,Tapioca,2006,41.62785714,2.3271,39.3008
+Andhra Pradesh,Arecanut,2006,0.685,2.5141,1.8291
+Madhya Pradesh,Bajra,2008,1.122,0.5692,0.5528
+West Bengal,Sugarcane,1997,67.83625,0.3596,67.4767
+Maharashtra,Maize,1997,989.87,1.0077,988.8623
+Uttarakhand,Wheat,2000,1.550769231,0.7997,0.751
+Maharashtra,Moong(Green Gram),2000,0.472727273,1.8031,1.3304
+Jammu And Kashmir,Peas & Beans (Pulses),2012,6.005,21.5657,15.5607
+Chhattisgarh,Wheat,2014,1.745384615,0.7507,0.9946
+West Bengal,Rice,2001,2.235294118,1.7798,0.4555
+Chhattisgarh,Mesta,2019,2.277857143,0.6495,1.6283
+Andhra Pradesh,Ragi,2016,1.78,0.5265,1.2535
+Karnataka,Sunflower,2004,0.635652174,13.4478,12.8121
+West Bengal,Sesamum,2004,0.761764706,0.7454,0.0163
+Gujarat,Other Cereals,2005,1.207272727,0.6421,0.5652
+Chhattisgarh,Bajra,2014,0.518333333,0.3471,0.1712
+Uttar Pradesh,Garlic,2017,5.3396875,3.1332,2.2065
+Karnataka,Peas & Beans (Pulses),1998,8.948181818,0.7545,8.1937
+Karnataka,Arecanut,2018,9.04,1.5532,7.4868
+Bihar,Potato,2001,10.54486486,0.9875,9.5574
+Karnataka,Sunflower,2016,0.532173913,1.1026,0.5704
+Nagaland,Other Cereals,2019,1.011818182,0.807,0.2048
+Uttar Pradesh,Urad,1998,0.498235294,0.826,0.3277
+Chhattisgarh,Potato,2001,6.849375,0.5691,6.2803
+Sikkim,Wheat,2001,1.12,1.4181,0.2981
+Himachal Pradesh,Bajra,2009,0.584,0.0501,0.5339
+Andhra Pradesh,Moong(Green Gram),2008,0.436818182,0.2632,0.1736
+Andhra Pradesh,Urad,2002,0.386666667,0.5241,0.1374
+Haryana,Arhar/Tur,2015,1.127272727,1.3759,0.2487
+Chhattisgarh,Maize,2013,1.83,2.4442,0.6142
+Odisha,Urad,2010,0.280333333,72.9745,72.6942
+Andhra Pradesh,Urad,2007,0.534375,1.7134,1.179
+Haryana,Arhar/Tur,2010,0.822105263,0.9486,0.1265
+Goa,Rice,2002,2.67,2.4673,0.2027
+Uttarakhand,Moong(Green Gram),2015,0.75,0.9194,0.1694
+Nagaland,Rapeseed &Mustard,2001,0.95125,1.0059,0.0547
+Manipur,Onion,2002,2.078333333,0.4663,1.612
+Himachal Pradesh,Peas & Beans (Pulses),2016,1.316666667,0.5249,0.7918
+Uttar Pradesh,Urad,2001,0.4678125,0.4748,0.007
+Meghalaya,Rice,2015,2.347272727,10.9869,8.6397
+Maharashtra,Rice,2015,2.538888889,1.9168,0.6221
+Haryana,Sannhamp,2002,0.04,3.0121,2.9721
+Haryana,Sesamum,1998,0.177894737,2.4177,2.2398
+Madhya Pradesh,Gram,2019,1.626923077,0.3204,1.3066
+Madhya Pradesh,Maize,2009,1.0752,1.6284,0.5532
+Gujarat,Groundnut,2005,1.673181818,20.7265,19.0534
+Karnataka,Rice,2010,2.935714286,5.8332,2.8975
+Punjab,Peas & Beans (Pulses),2010,1.226666667,1.522,0.2953
+Puducherry,Cotton(Lint),2003,4.095,0.6731,3.4219
+Tamil Nadu,Rice,2010,3.597419355,0.7719,2.8255
+Goa,Other  Rabi Pulses,2003,0.95,0.9427,0.0073
+Tamil Nadu,Other Kharif Pulses,2003,0.239642857,5.7927,5.5531
+Uttar Pradesh,Onion,2016,13.28542857,0.1463,13.1391
+Gujarat,Bajra,2003,2.178947368,10.4841,8.3052
+Meghalaya,Sweet Potato,2017,3.694545455,24.9635,21.269
+Meghalaya,Turmeric,2015,6.138181818,0.5171,5.6211
+Gujarat,Rice,2000,0.8725,2.9924,2.1199
+Assam,Turmeric,2015,0.97962963,0.5278,0.4519
+Jharkhand,Rice,2008,0.868695652,3.0705,2.2018
+Tripura,Peas & Beans (Pulses),2008,0.8675,0.5499,0.3176
+Jammu And Kashmir,Horse-Gram,2016,0.363333333,0.3357,0.0276
+Andhra Pradesh,Onion,2001,21.08136364,0.6464,20.435
+Chhattisgarh,Rapeseed &Mustard,2011,0.471111111,6.0255,5.5544
+Uttar Pradesh,Tobacco,2009,5.665,0.3955,5.2695
+West Bengal,Tobacco,2012,1.1925,1.6676,0.4751
+Karnataka,Other  Rabi Pulses,2007,0.269642857,0.5451,0.2755
+Karnataka,Rice,2002,2.000666667,0.2827,1.718
+Karnataka,Bajra,2006,0.485,0.8293,0.3443
+Madhya Pradesh,Groundnut,1999,1.014666667,0.2504,0.7643
+Gujarat,Groundnut,2017,1.817241379,10.2744,8.4572
+Himachal Pradesh,Urad,2008,0.517272727,0.912,0.3947
+Tripura,Other Oilseeds,2002,0.695,1.8095,1.1145
+Kerala,Garlic,2016,4.94,0.7724,4.1676
+Odisha,Dry Chillies,2001,0.844666667,1.149,0.3043
+Madhya Pradesh,Maize,2015,2.075416667,1.9451,0.1303
+Maharashtra,Wheat,2009,1.53,0.5698,0.9602
+Gujarat,Potato,2011,21.34230769,0.652,20.6904
+Tamil Nadu,Horse-Gram,2015,0.623181818,2.4219,1.7987
+Maharashtra,Linseed,2014,0.235,0.7432,0.5082
+West Bengal,Maize,2011,2.755555556,0.7853,1.9703
+Chhattisgarh,Gram,2008,0.787777778,2.7837,1.996
+Madhya Pradesh,Small Millets,2003,0.301621622,0.8212,0.5196
+Gujarat,Rice,1999,1.510714286,2.9855,1.4748
+Tamil Nadu,Arhar/Tur,2000,0.674347826,0.6963,0.0219
+Nagaland,Potato,2012,9.98,3.14,6.84
+Bihar,Peas & Beans (Pulses),2010,1.032894737,0.9947,0.0382
+Karnataka,Ginger,2007,19.98210526,0.896,19.0861
+Himachal Pradesh,Rice,2010,1.561818182,1.4888,0.0731
+Madhya Pradesh,Sweet Potato,2007,5.65173913,4.6088,1.043
+Puducherry,Dry Chillies,2008,1.0,0.3867,0.6133
+Karnataka,Sunflower,2010,1.032173913,1.0116,0.0205
+Assam,Onion,2011,3.02962963,20.0233,16.9937
+Manipur,Groundnut,2016,0.885555556,0.9952,0.1096
+Uttar Pradesh,Moong(Green Gram),1998,0.255671642,1.1454,0.8897
+Meghalaya,Gram,2007,0.586666667,0.8324,0.2457
+Karnataka,Other Kharif Pulses,2005,0.279583333,1.2213,0.9417
+Madhya Pradesh,Gram,2016,1.435098039,0.5165,0.9186
+Andhra Pradesh,Urad,2012,0.830666667,0.1146,0.7161
+Puducherry,Other Cereals,2004,2.57,1.1937,1.3763
+Madhya Pradesh,Niger Seed,2003,0.245,0.7295,0.4845
+Puducherry,Tobacco,2015,30.17,0.9943,29.1757
+Karnataka,Ragi,2016,0.853684211,1.4148,0.5611
+Nagaland,Rice,2006,1.595,0.3098,1.2852
+Chhattisgarh,Urad,2010,0.291111111,1.0293,0.7382
+Telangana,Gram,2018,1.575,1.5253,0.0497
+Maharashtra,Groundnut,2003,0.794333333,2.8599,2.0656
+Karnataka,Maize,2012,2.741071429,0.2745,2.4666
+Puducherry,Dry Chillies,2011,2.0,0.2958,1.7042
+Punjab,Moong(Green Gram),2000,0.665,1.6374,0.9724
+Kerala,Black Pepper,2010,0.180714286,2.5865,2.4058
+Tripura,Moong(Green Gram),2016,0.55,0.8294,0.2794
+Karnataka,Arhar/Tur,2012,0.573333333,60.7537,60.1804
+West Bengal,Peas & Beans (Pulses),2016,1.132631579,0.9202,0.2124
+Jammu And Kashmir,Horse-Gram,2012,0.337142857,2.3355,1.9984
+Odisha,Rice,2006,2.012,0.4819,1.5301
+Chhattisgarh,Coriander,2001,0.28875,0.6255,0.3367
+Karnataka,Horse-Gram,2018,0.450740741,16.2361,15.7853
+Assam,Ginger,2018,9.172222222,1.6336,7.5386
+Nagaland,Barley,2014,1.01,3.0339,2.0239
+Jharkhand,Ragi,2019,0.879444444,0.888,0.0086
+Chhattisgarh,Turmeric,2017,1.403,1.3626,0.0404
+Odisha,Turmeric,2003,2.241,2.2949,0.0539
+Bihar,Barley,2016,1.506538462,1.076,0.4305
+Chhattisgarh,Gram,2005,0.67375,1.5207,0.8469
+Chhattisgarh,Other  Rabi Pulses,2009,0.464444444,8.299,7.8346
+Haryana,Wheat,2012,4.409047619,0.2205,4.1886
+Andhra Pradesh,Rapeseed &Mustard,1999,0.214,0.9563,0.7423
+Jammu And Kashmir,Rapeseed &Mustard,2007,0.547368421,2.1025,1.5552
+Puducherry,Moong(Green Gram),2018,0.835,0.7691,0.0659
+Bihar,Garlic,2019,1.508181818,0.4012,1.107
+Assam,Dry Chillies,2003,0.633913043,0.949,0.3151
+Bihar,Ginger,2004,1.450833333,1.4922,0.0413
+Uttarakhand,Ragi,2005,1.38,0.3293,1.0507
+Nagaland,Barley,2011,1.584545455,1.2319,0.3527
+Haryana,Arhar/Tur,2009,0.742,19.6077,18.8657
+Karnataka,Jowar,1997,1.228,0.7675,0.4605
+Karnataka,Other Kharif Pulses,2019,0.788333333,7.939,7.1507
+Assam,Cotton(Lint),2007,0.445217391,0.425,0.0202
+Bihar,Sweet Potato,1999,13.63172414,0.6171,13.0147
+Puducherry,Sesamum,2018,0.8,0.3471,0.4529
+Tripura,Wheat,2015,2.221428571,1.0851,1.1363
+Haryana,Horse-Gram,2010,0.0725,1.0163,0.9438
+Manipur,Maize,1998,2.84,0.2594,2.5806
+Chhattisgarh,Dry Chillies,2007,0.687222222,2.7029,2.0157
+Jammu And Kashmir,Masoor,2016,0.57,1.3416,0.7716
+Karnataka,Tobacco,2013,0.886153846,0.7399,0.1462
+Bihar,Sesamum,2014,0.899259259,0.5197,0.3796
+Telangana,Wheat,2019,0.0,1.7551,1.7551
+Andhra Pradesh,Tobacco,2007,1.529166667,12221.6379,12220.1087
+Chhattisgarh,Sunflower,2013,0.138333333,0.2646,0.1263
+Haryana,Jowar,2017,0.478181818,0.6062,0.128
+Andhra Pradesh,Rapeseed &Mustard,2016,0.5,1.2425,0.7425
+Madhya Pradesh,Gram,2014,0.976470588,0.845,0.1315
+Gujarat,Urad,2009,0.610384615,0.9334,0.323
+West Bengal,Horse-Gram,2007,0.506,4993.2936,4992.7876
+West Bengal,Bajra,1999,0.606666667,0.6921,0.0854
+Gujarat,Rapeseed &Mustard,2010,1.562,2.8746,1.3126
+Mizoram,Potato,1998,4.38,0.9906,3.3894
+Bihar,Jowar,2017,1.09,8648.2361,8647.1461
+Bihar,Sannhamp,2003,0.713076923,9.6646,8.9515
+Uttarakhand,Other Kharif Pulses,2018,1.035454545,0.4704,0.565
+Tripura,Groundnut,1998,0.9925,3.4086,2.4161
+Assam,Onion,2005,2.373333333,0.55,1.8234
+Chhattisgarh,Maize,2018,2.280740741,1.345,0.9358
+Puducherry,Black Pepper,2004,0.58,1.4445,0.8645
+Uttar Pradesh,Potato,2007,20.87428571,0.5469,20.3274
+Punjab,Groundnut,2010,1.283333333,0.3593,0.924
+Chhattisgarh,Urad,2004,0.232307692,0.5371,0.3048
+Gujarat,Sesamum,2019,0.723076923,1.6747,0.9516
+Tripura,Maize,2017,1.55,0.577,0.973
+Jharkhand,Rice,2004,0.85,0.4739,0.3761
+Maharashtra,Safflower,2013,0.736111111,3.9571,3.221
+Maharashtra,Other Cereals,2016,1.669230769,0.3263,1.3429
+Himachal Pradesh,Dry Chillies,2015,0.347777778,5.1874,4.8397
+Assam,Ginger,2014,8.160740741,0.6071,7.5536
+Assam,Tobacco,2017,0.627857143,2.0154,1.3875
+Uttarakhand,Garlic,2016,5.307142857,9.2814,3.9742
+Tamil Nadu,Groundnut,2012,2.458333333,0.3699,2.0885
+Uttar Pradesh,Tobacco,2002,5.677586207,0.5307,5.1468
+Chhattisgarh,Turmeric,2004,1.040625,1.0691,0.0285
+Assam,Tapioca,2007,4.444615385,41.3953,36.9507
+Karnataka,Dry Chillies,2008,1.681111111,1.2354,0.4457
+Andhra Pradesh,Dry Chillies,2007,2.566111111,6.8117,4.2456
+Himachal Pradesh,Maize,2017,2.886666667,0.9075,1.9792
+Haryana,Garlic,2001,5.467142857,2.5553,2.9119
+Tamil Nadu,Arhar/Tur,2001,0.623333333,0.4648,0.1586
+Haryana,Other Kharif Pulses,2000,0.075,0.4095,0.3345
+Bihar,Bajra,2006,1.049,3.3923,2.3433
+Maharashtra,Small Millets,2007,0.56862069,0.3847,0.184
+Gujarat,Urad,2019,0.700625,3.8598,3.1591
+Meghalaya,Soyabean,2010,1.038571429,0.8225,0.2161
+Maharashtra,Other Oilseeds,2016,0.326,0.2204,0.1056
+Tamil Nadu,Coriander,2004,0.4236,1.0949,0.6713
+Tamil Nadu,Ragi,2013,3.823333333,2.0005,1.8228
+Jammu And Kashmir,Horse-Gram,2001,0.37,1.2612,0.8912
+Jammu And Kashmir,Moong(Green Gram),2016,0.502727273,0.7615,0.2588
+Uttar Pradesh,Maize,2016,2.64037037,13.8705,11.2301
+Uttarakhand,Wheat,2008,1.491538462,1.7919,0.3003
+Nagaland,Sunflower,2001,1.17625,12.4201,11.2439
+Uttar Pradesh,Sugarcane,2004,53.14528571,0.3043,52.841
+Odisha,Horse-Gram,2013,0.33137931,1.6272,1.2958
+Chhattisgarh,Jowar,2004,0.666875,2.8599,2.193
+Goa,Black Pepper,2001,0.17,0.9653,0.7953
+Madhya Pradesh,Gram,1999,0.844745763,1.8632,1.0185
+Chhattisgarh,Horse-Gram,2011,0.334615385,0.8652,0.5306
+Jharkhand,Linseed,2019,0.581666667,1.0717,0.49
+West Bengal,Moong(Green Gram),2018,0.694444444,1.1269,0.4324
+Telangana,Soyabean,2017,1.584090909,1.253,0.331
+Bihar,Peas & Beans (Pulses),2014,0.989459459,2.229,1.2396
+Assam,Castor Seed,2018,0.62,0.3891,0.2309
+Bihar,Jute,2005,11.93454545,1.7546,10.1799
+Assam,Rice,2018,1.492592593,0.8065,0.686
+Tripura,Gram,2017,0.8025,0.7433,0.0592
+Karnataka,Wheat,1999,0.880555556,1.5691,0.6885
+Uttar Pradesh,Groundnut,1998,0.687258065,0.9318,0.2446
+Odisha,Moong(Green Gram),2015,0.249545455,1.1018,0.8523
+Gujarat,Wheat,2013,3.072,1.0715,2.0005
+Bihar,Horse-Gram,2013,0.957142857,1.7992,0.842
+Meghalaya,Castor Seed,2017,1.004,0.192,0.812
+Karnataka,Sunflower,2018,0.695,3.6345,2.9395
+Assam,Moong(Green Gram),2011,0.524074074,0.6471,0.123
+Karnataka,Horse-Gram,1999,0.4468,0.5615,0.1147
+Chhattisgarh,Potato,2008,4.63,10.5606,5.9306
+Karnataka,Sannhamp,2019,0.644615385,3.4525,2.8079
+Odisha,Potato,1997,8.774,0.806,7.968
+Haryana,Garlic,2018,11.64190476,3.0656,8.5763
+Odisha,Niger Seed,2016,0.288888889,0.8136,0.5247
+Kerala,Sweet Potato,2007,11.49785714,0.4086,11.0892
+Jharkhand,Wheat,2012,1.663333333,0.3482,1.3151
+Assam,Arhar/Tur,2015,0.868148148,27.2858,26.4177
+Tripura,Maize,2019,1.42,0.6959,0.7241
+Maharashtra,Sesamum,2011,0.386451613,1.0293,0.6429
+Andhra Pradesh,Soyabean,2010,1.696923077,0.8552,0.8417
+Telangana,Horse-Gram,2018,0.654,0.3446,0.3094
+Maharashtra,Soyabean,2019,1.153214286,1.4547,0.3015
+Assam,Niger Seed,2011,0.604347826,1.0753,0.4709
+Arunachal Pradesh,Potato,1999,6.365833333,0.2506,6.1152
+Sikkim,Rapeseed &Mustard,2015,0.8275,0.5929,0.2346
+West Bengal,Moong(Green Gram),1999,0.615,3.8228,3.2078
+Gujarat,Groundnut,2012,2.054545455,0.5838,1.4707
+Uttarakhand,Garlic,2003,4.46173913,6.5291,2.0673
+Haryana,Groundnut,2003,0.501538462,8.7356,8.2341
+Haryana,Horse-Gram,2012,0.26,2.1217,1.8617
+Puducherry,Coriander,2001,0.5,0.966,0.466
+Assam,Other  Rabi Pulses,1999,0.532173913,0.5961,0.064
+Meghalaya,Mesta,1999,4.556666667,0.1449,4.4118
+Meghalaya,Sesamum,2019,1.04,12.0726,11.0326
+Madhya Pradesh,Sunflower,2004,0.316086957,29.5898,29.2738
+Tripura,Sesamum,2014,0.63,1.2776,0.6476
+Tamil Nadu,Horse-Gram,2007,0.4488,2.5727,2.1239
+Delhi,Maize,2009,21.96,36.3963,14.4363
+Jammu And Kashmir,Turmeric,2017,0.9,0.6133,0.2867
+Haryana,Maize,2005,0.4965,0.8207,0.3242
+Uttarakhand,Urad,2000,0.466153846,1.1432,0.6771
+Gujarat,Onion,2017,25.194,0.2064,24.9876
+Punjab,Peas & Beans (Pulses),2014,1.156,16.195,15.039
+Manipur,Sweet Potato,2007,3.51,1.515,1.995
+Gujarat,Onion,2011,26.965,12.424,14.541
+Puducherry,Onion,2007,8.33,10.9803,2.6503
+Nagaland,Moong(Green Gram),2015,1.008888889,4.7197,3.7108
+Uttar Pradesh,Coriander,2005,0.578387097,0.8931,0.3147
+West Bengal,Maize,2017,3.45952381,1.4329,2.0266
+Andhra Pradesh,Wheat,2004,0.387272727,11.4234,11.0361
+Madhya Pradesh,Other Kharif Pulses,2016,1.0,1.4182,0.4182
+Andhra Pradesh,Sweet Potato,2015,11.0375,0.2848,10.7527
+Tamil Nadu,Cotton(Lint),2009,2.502333333,3.7097,1.2074
+Chhattisgarh,Gram,2001,0.7325,0.3232,0.4093
+Tamil Nadu,Jowar,2013,1.271153846,3.0006,1.7294
+Karnataka,Maize,2002,2.472173913,0.1875,2.2846
+Kerala,Rice,2017,2.733571429,0.2513,2.4823
+Manipur,Rapeseed &Mustard,2017,0.855555556,0.3092,0.5464
+Bihar,Moong(Green Gram),2010,0.656571429,2.3937,1.7372
+Tamil Nadu,Arecanut,2004,1.55,0.9425,0.6075
+Mizoram,Soyabean,2016,1.4825,3.3641,1.8816
+Nagaland,Niger Seed,2014,0.960909091,0.7685,0.1924
+Haryana,Sweet Potato,2000,19.48,8.2111,11.2689
+Himachal Pradesh,Dry Chillies,2005,0.292222222,0.537,0.2447
+Uttarakhand,Sunflower,2011,0.38,0.7794,0.3994
+Maharashtra,Sunflower,2007,0.681304348,0.6295,0.0518
+Maharashtra,Sunflower,2001,0.644615385,0.8892,0.2446
+Chhattisgarh,Urad,2002,0.230833333,1.0112,0.7804
+Chhattisgarh,Castor Seed,2006,0.278571429,4.383,4.1045
+Kerala,Arecanut,2017,0.850714286,0.2982,0.5525
+Mizoram,Masoor,2003,0.723333333,0.7292,0.0059
+West Bengal,Rice,2018,2.744545455,1.006,1.7385
+Tripura,Other  Rabi Pulses,2016,0.85,0.7818,0.0682
+Nagaland,Sunflower,2011,0.524,0.8889,0.3649
+Uttar Pradesh,Wheat,2016,3.558666667,0.4709,3.0878
+Uttarakhand,Groundnut,2003,0.955,0.5619,0.3931
+Kerala,Sweet Potato,2016,13.35923077,2.1222,11.237
+Odisha,Onion,2019,12.21413793,34.6742,22.4601
+Gujarat,Castor Seed,2009,2.041304348,0.4988,1.5425
+Gujarat,Dry Chillies,2001,0.890526316,0.3263,0.5642
+Assam,Tobacco,2005,0.504074074,2.7307,2.2266
+Karnataka,Peas & Beans (Pulses),2011,8.729333333,0.6875,8.0419
+Himachal Pradesh,Rapeseed &Mustard,2011,0.970909091,1.6354,0.6645
+Madhya Pradesh,Safflower,2000,0.2275,1.4429,1.2154
+Uttarakhand,Maize,2011,1.37,1.0572,0.3128
+Chhattisgarh,Arhar/Tur,2006,0.359444444,0.2818,0.0776
+Uttar Pradesh,Sannhamp,2013,0.282903226,23.2082,22.9253
+Punjab,Maize,2008,3.419230769,1.7057,1.7135
+Gujarat,Other  Rabi Pulses,1997,0.622857143,3.4902,2.8674
+Jharkhand,Groundnut,2018,0.924166667,1.0027,0.0785
+Nagaland,Arhar/Tur,2009,0.699090909,0.7302,0.0311
+Odisha,Mesta,2000,3.9072,3.4331,0.4741
+Gujarat,Maize,2005,1.618125,1.1179,0.5002
+Assam,Sesamum,2019,0.661481481,5.7233,5.0619
+Bihar,Maize,2007,3.207142857,2.2002,1.0069
+Uttarakhand,Urad,2011,0.25,0.4857,0.2357
+Jammu And Kashmir,Onion,2003,1.967142857,0.8809,1.0863
+Sikkim,Urad,2012,0.91,2.0599,1.1499
+Himachal Pradesh,Barley,2009,0.784545455,13.2563,12.4718
+Meghalaya,Sugarcane,2001,2.278,0.3257,1.9523
+Gujarat,Jowar,2007,1.297777778,0.8764,0.4214
+Uttar Pradesh,Sugarcane,2018,68.77786667,0.1739,68.604
+Chhattisgarh,Moong(Green Gram),2001,0.261875,1.4799,1.218
+Odisha,Ginger,2003,1.810333333,0.9519,0.8584
+Kerala,Cashewnut,2014,0.360714286,0.724,0.3633
+Andhra Pradesh,Sunflower,2007,0.66625,1.7857,1.1195
+West Bengal,Castor Seed,1999,0.69,2.2507,1.5607
+Chhattisgarh,Rice,2009,1.106666667,0.7491,0.3575
+Odisha,Moong(Green Gram),2008,0.265357143,0.7007,0.4354
+Jammu And Kashmir,Other Cereals,2011,0.536666667,0.3487,0.1879
+Tamil Nadu,Rice,2006,3.584827586,0.9098,2.6751
+Uttarakhand,Potato,2016,9.679090909,0.9102,8.7689
+Jammu And Kashmir,Other  Rabi Pulses,2006,0.47,4.5902,4.1202
+Andhra Pradesh,Coriander,2015,0.4425,3.2131,2.7706
+Haryana,Garlic,2013,8.170952381,2.4093,5.7616
+Telangana,Groundnut,2014,1.36125,0.1199,1.2414
+Uttarakhand,Potato,2010,8.47,0.8265,7.6435
+Arunachal Pradesh,Potato,2005,7.205333333,1.9732,5.2322
+Gujarat,Maize,2010,2.00125,1.2107,0.7905
+Himachal Pradesh,Urad,2017,0.729090909,13.6674,12.9383
+Telangana,Ragi,2017,1.185,3.9861,2.8011
+Assam,Wheat,2000,1.175909091,1.8977,0.7218
+Assam,Wheat,2017,1.3388,0.4947,0.8441
+Mizoram,Arhar/Tur,2019,0.94,0.3797,0.5603
+Maharashtra,Rice,2018,1.657916667,0.8066,0.8513
+Manipur,Sugarcane,2003,32.71,0.9263,31.7837
+Bihar,Maize,2005,2.773611111,0.5189,2.2548
+Odisha,Moong(Green Gram),2010,0.248076923,4.1774,3.9294
+Andhra Pradesh,Rice,2018,3.263846154,0.5107,2.7532
+Mizoram,Sesamum,2004,0.5725,0.8164,0.2439
+Uttarakhand,Onion,2009,4.625833333,1.1696,3.4563
+Meghalaya,Dry Chillies,2012,1.092857143,0.4749,0.618
+West Bengal,Jute,2005,14.95882353,2.0488,12.91
+Gujarat,Potato,2017,27.283125,8.9393,18.3438
+Gujarat,Urad,2008,0.6692,0.9435,0.2743
+Gujarat,Onion,2015,26.179,0.9983,25.1807
+Tripura,Rice,2017,2.68125,46.6779,43.9967
+Maharashtra,Tobacco,2016,1.38,66.6348,65.2548
+Karnataka,Potato,2009,6.492666667,0.4391,6.0536
+Uttarakhand,Rice,2011,3.31,0.3537,2.9563
+Punjab,Sugarcane,2009,6.396923077,0.9298,5.4671
+Karnataka,Ragi,2007,1.458095238,2.0013,0.5432
+Sikkim,Soyabean,2009,0.8675,0.8011,0.0664
+Chhattisgarh,Linseed,2017,0.21625,1.0355,0.8193
+Karnataka,Safflower,2006,0.673333333,0.5854,0.0879
+Chhattisgarh,Other Kharif Pulses,2003,0.331333333,0.3641,0.0327
+Maharashtra,Tobacco,2014,1.62,1.0222,0.5978
+Odisha,Urad,2007,0.297333333,1.7026,1.4053
+Nagaland,Sugarcane,2015,43.52272727,7.4777,36.0451
+Jharkhand,Gram,2015,0.88,1.5022,0.6222
+Andhra Pradesh,Groundnut,2008,1.040909091,24.3183,23.2774
+Andhra Pradesh,Safflower,2012,1.256666667,2.0536,0.7969
+Odisha,Niger Seed,2000,0.384545455,0.9997,0.6152
+Manipur,Maize,1997,4.25,3.9637,0.2863
+Puducherry,Other Kharif Pulses,2016,1.5,0.5227,0.9773
+Uttar Pradesh,Groundnut,2018,1.026129032,0.8631,0.1631
+Kerala,Rice,2009,2.286428571,0.4954,1.791
+Assam,Tobacco,2010,0.6084,0.3944,0.214
+Nagaland,Linseed,2005,0.425,0.7034,0.2784
+Bihar,Sannhamp,2008,6.622608696,0.9492,5.6735
+Uttar Pradesh,Moong(Green Gram),2009,0.740806452,7.5874,6.8466
+Bihar,Garlic,2016,1.525517241,41.1091,39.5835
+Bihar,Jute,1998,5.061176471,3.1386,1.9226
+West Bengal,Masoor,2014,0.870555556,1.4928,0.6223
+Tamil Nadu,Sesamum,2013,0.50962963,0.8196,0.3099
+Karnataka,Jowar,2013,1.63,1.5271,0.1029
+Manipur,Arhar/Tur,2017,1.128888889,0.3269,0.8019
+Karnataka,Sweet Potato,2008,10.14066667,0.8744,9.2663
+Odisha,Maize,2012,1.4536,3.2762,1.8226
+Gujarat,Potato,2008,20.86636364,1.9144,18.9519
+Jharkhand,Masoor,2011,1.0125,0.77,0.2425
+Madhya Pradesh,Sesamum,2011,0.5806,0.6454,0.0648
+Uttar Pradesh,Potato,1999,21.67878049,0.5222,21.1566
+Chhattisgarh,Masoor,2013,0.320454545,4.5343,4.2139
+Nagaland,Cotton(Lint),2009,0.465,11.0206,10.5556
+Karnataka,Niger Seed,2004,0.213913043,0.2158,0.0019
+Madhya Pradesh,Jowar,1998,1.07862069,24.0574,22.9788
+Karnataka,Jowar,2017,2.093,6.3239,4.2309
+Karnataka,Safflower,2005,0.694375,0.7357,0.0413
+Uttar Pradesh,Sugarcane,2006,51.90457143,0.598,51.3065
+Jammu And Kashmir,Small Millets,2019,0.7,1.1467,0.4467
+Kerala,Arhar/Tur,2014,1.156666667,2.6655,1.5089
+Andhra Pradesh,Rice,2004,2.83,0.2648,2.5652
+Madhya Pradesh,Barley,2009,1.586052632,1.0135,0.5725
+Tamil Nadu,Arhar/Tur,2004,0.6684,73.6355,72.9671
+Assam,Jute,2012,8.367777778,1.5787,6.7891
+Bihar,Potato,2000,9.984594595,96.3919,86.4073
+Odisha,Moong(Green Gram),2017,0.419130435,14.2491,13.83
+Kerala,Groundnut,2019,1.26,0.5863,0.6737
+Telangana,Soyabean,2018,1.544705882,1.4257,0.119
+Haryana,Maize,2014,2.0,2.994,0.994
+Himachal Pradesh,Turmeric,2006,0.504285714,2.4772,1.9729
+Gujarat,Moong(Green Gram),2017,0.626333333,2.2148,1.5884
+Nagaland,Ragi,2019,0.982857143,1.3871,0.4043
+Goa,Other Oilseeds,2019,2.715,84.7814,82.0664
+Himachal Pradesh,Sesamum,2006,0.412222222,1.0682,0.656
+Uttarakhand,Moong(Green Gram),2007,0.416666667,0.8638,0.4472
+Uttar Pradesh,Maize,1997,1.577936508,0.5466,1.0313
+Uttarakhand,Onion,2016,7.258333333,1.86,5.3984
+Maharashtra,Maize,1997,1.476875,1.6213,0.1444
+Kerala,Ginger,2011,3.563571429,0.8005,2.7631
+Uttar Pradesh,Jowar,1998,0.694179104,0.5894,0.1048
+Bihar,Garlic,2002,1.445625,3.0418,1.5962
+Andhra Pradesh,Sweet Potato,2009,7.28625,1.6113,5.6749
+Nagaland,Peas & Beans (Pulses),2012,1.311,0.8169,0.4941
+Puducherry,Coconut,2017,11820.71,0.5568,11820.1532
+Haryana,Urad,1999,1.24,2.7578,1.5178
+Uttarakhand,Barley,2018,1.435384615,2.4631,1.0277
+Gujarat,Tobacco,2005,1.41,2.1934,0.7834
+Haryana,Dry Chillies,1998,0.728888889,2.4519,1.723
+West Bengal,Coconut,2006,13259.37833,1.5346,13257.8437
+Nagaland,Jowar,2011,0.934,8.0124,7.0784
+Karnataka,Small Millets,2000,0.686363636,8.333,7.6466
+Madhya Pradesh,Khesari,2009,0.646666667,1.0321,0.3854
+Bihar,Turmeric,1997,1.173333333,7.0235,5.8502
+Maharashtra,Small Millets,2010,0.503448276,0.8173,0.3139
+West Bengal,Sannhamp,2014,4.1625,0.8417,3.3208
+Madhya Pradesh,Safflower,2009,0.3,19.0948,18.7948
+Bihar,Khesari,2007,0.803684211,0.7734,0.0303
+Chhattisgarh,Bajra,2014,36.92791667,3.2394,33.6886
+Chhattisgarh,Sugarcane,2001,2.805714286,0.6803,2.1254
+Odisha,Sesamum,2019,0.428333333,0.9005,0.4722
+Tamil Nadu,Potato,2017,16.698,2.9258,13.7722
+Gujarat,Jowar,2004,1.135,19.7368,18.6018
+Odisha,Potato,2000,9.321071429,0.4046,8.9165
+Assam,Niger Seed,2004,0.532777778,36.8983,36.3655
+Madhya Pradesh,Potato,2018,21.3004,2.7197,18.5807
+Delhi,Rice,2013,3.26,3.1098,0.1502
+Arunachal Pradesh,Rice,2000,1.066153846,5.5144,4.4482
+Meghalaya,Tobacco,1997,0.618,0.6149,0.0031
+Bihar,Rice,2017,2.466842105,2.4672,0.0003
+Karnataka,Bajra,2009,0.935,12.967,12.032
+Madhya Pradesh,Soyabean,2018,0.9452,1.3997,0.4545
+Uttarakhand,Other Cereals,2003,1.112222222,0.7698,0.3424
+Uttarakhand,Rapeseed &Mustard,2001,0.521538462,0.4757,0.0458
+Goa,Black Pepper,2000,0.21,1.6452,1.4352
+Assam,Small Millets,2007,0.495384615,0.6819,0.1865
+Sikkim,Rice,2007,1.5475,4.2095,2.662
+Odisha,Groundnut,2015,1.170833333,1.4633,0.2925
+Assam,Sweet Potato,1999,3.409130435,1.5965,1.8126
+Haryana,Barley,2004,1.595,1.3764,0.2186
+Gujarat,Maize,2008,1.478333333,1.394,0.0843
+Maharashtra,Urad,2015,0.323939394,1.6767,1.3528
+Telangana,Ginger,2018,6.915,0.428,6.487
+Gujarat,Urad,2018,1.45875,5.6993,4.2405
+Gujarat,Rice,2013,3.133636364,0.8941,2.2395
+Odisha,Small Millets,2004,0.453684211,1.043,0.5893
+Andhra Pradesh,Ragi,2003,1.783076923,6816.0102,6814.2271
+Bihar,Urad,2004,0.742285714,0.6181,0.1242
+Bihar,Peas & Beans (Pulses),2009,1.0,0.3586,0.6414
+West Bengal,Peas & Beans (Pulses),2011,0.876153846,4.9555,4.0793
+Uttar Pradesh,Urad,2009,0.678166667,0.8537,0.1756
+Uttarakhand,Moong(Green Gram),2012,0.725,2.0131,1.2881
+Madhya Pradesh,Coriander,2009,0.367391304,7.7891,7.4217
+Chhattisgarh,Moong(Green Gram),2013,0.254090909,0.7704,0.5163
+Assam,Cotton(Lint),2015,0.536666667,1.812,1.2753
+Nagaland,Jute,2017,1.9025,5.9718,4.0693
+Bihar,Moong(Green Gram),2003,0.527575758,1.2335,0.706
+Karnataka,Banana,2009,21.92,0.4819,21.4381
+Odisha,Moong(Green Gram),2001,0.235666667,1.1087,0.873
+Arunachal Pradesh,Potato,2004,6.794666667,5.5563,1.2384
+Himachal Pradesh,Sugarcane,2012,16.37571429,1.335,15.0408
+Chhattisgarh,Moong(Green Gram),2015,0.371111111,24.1382,23.7671
+Nagaland,Maize,2008,1.91,0.9727,0.9373
+Kerala,Arhar/Tur,2012,1.496,1.449,0.047
+Manipur,Rice,1997,2.075555556,0.2233,1.8523
+Gujarat,Other  Rabi Pulses,2002,0.526666667,1.1356,0.6089
+Maharashtra,Groundnut,1999,0.76483871,0.9642,0.1994
+Jammu And Kashmir,Barley,2013,0.746,2.8511,2.1051
+Goa,Other Kharif Pulses,2009,0.71,1.1138,0.4038
+Kerala,Arecanut,2016,0.883571429,1.0342,0.1506
+Madhya Pradesh,Bajra,2003,1.078055556,0.5034,0.5746
+Meghalaya,Black Pepper,2015,0.748181818,1.985,1.2368
+Manipur,Other Kharif Pulses,2008,1.134444444,2.875,1.7406
+Mizoram,Other  Rabi Pulses,2015,1.545,4.272,2.727
+Chhattisgarh,Wheat,2006,1.06,3.3006,2.2406
+Andhra Pradesh,Niger Seed,2006,0.4225,90.5712,90.1487
+Karnataka,Groundnut,2019,2.31,1.5969,0.7131
+Kerala,Jowar,2000,0.51,1.1894,0.6794
+Madhya Pradesh,Jute,2015,1.0,0.2257,0.7743
+Gujarat,Rapeseed &Mustard,2000,1.163076923,12.9041,11.741
+Telangana,Sweet Potato,2014,7.9,0.5801,7.3199
+Himachal Pradesh,Groundnut,2006,0.905,1.2516,0.3466
+Himachal Pradesh,Turmeric,2013,0.541428571,3.9213,3.3799
+Tamil Nadu,Potato,2004,16.0325,8.8705,7.162
+Punjab,Wheat,2014,4.174090909,10.0733,5.8992
+Haryana,Peas & Beans (Pulses),2016,8.504761905,0.9781,7.5267
+Andhra Pradesh,Sugarcane,2010,81.58380952,1.0555,80.5283
+Madhya Pradesh,Safflower,2012,0.386666667,1.4462,1.0595
+Kerala,Tapioca,2010,34.24,0.2199,34.0201
+Telangana,Bajra,2018,0.455714286,0.3323,0.1234
+Maharashtra,Cotton(Lint),1999,1.213846154,0.7601,0.4537
+Haryana,Rice,2012,3.041,2.9311,0.1099
+Assam,Onion,2015,6.916296296,2.7443,4.172
+Karnataka,Onion,2009,4.2968,0.7631,3.5337
+Chhattisgarh,Potato,2016,5.23826087,9.1429,3.9046
+West Bengal,Bajra,2010,0.675,1.1404,0.4654
+Andhra Pradesh,Moong(Green Gram),2003,0.495,0.2615,0.2335
+Andhra Pradesh,Mesta,2016,9.31,1.1843,8.1257
+Uttar Pradesh,Bajra,2008,1.471290323,0.8029,0.6684
+Jammu And Kashmir,Other Oilseeds,2017,0.5,11.5422,11.0422
+Kerala,Ragi,1999,0.815,0.2897,0.5253
+Karnataka,Rice,2014,2.812333333,0.8358,1.9765
+Puducherry,Moong(Green Gram),2010,0.613333333,0.2721,0.3413
+Haryana,Ginger,2013,14.50666667,8.1223,6.3844
+Kerala,Arecanut,2007,0.921428571,0.2191,0.7023
+Bihar,Khesari,2005,0.734473684,0.2655,0.469
+West Bengal,Sugarcane,2014,105.06875,0.2548,104.814
+Bihar,Arhar/Tur,2000,1.334324324,0.6369,0.6974
+Delhi,Potato,2011,311.0,1.5898,309.4102
+Haryana,Sunflower,2012,2.086666667,9.6921,7.6055
+Mizoram,Other Oilseeds,2008,0.8175,1.9521,1.1346
+Uttarakhand,Potato,2015,9.873333333,0.4115,9.4618
+Tamil Nadu,Groundnut,1999,1.731071429,3.3765,1.6454
+Karnataka,Safflower,2018,0.588695652,0.5478,0.0409
+Bihar,Banana,2003,19.39208333,8.8651,10.527
+Jammu And Kashmir,Ginger,2007,1.3,0.7695,0.5305
+Meghalaya,Rice,2010,2.077142857,15.448,13.3708
+Meghalaya,Gram,2000,0.613333333,1.5274,0.9141
+Nagaland,Soyabean,2008,1.511818182,0.9757,0.5361
+Gujarat,Maize,1997,1.690666667,38.2777,36.5871
+Puducherry,Moong(Green Gram),2010,1.0,0.905,0.095
+Andhra Pradesh,Dry Chillies,2004,3.148636364,1.4814,1.6673
+Chhattisgarh,Sannhamp,2013,0.312272727,0.6286,0.3163
+Karnataka,Banana,2006,19.95814815,0.4988,19.4593
+Nagaland,Rice,2013,2.203636364,0.3135,1.8902
+Andhra Pradesh,Coconut,2010,11116.99833,0.345,11116.6533
+Uttarakhand,Potato,2002,20.172,0.4784,19.6936
+Uttar Pradesh,Guar Seed,2017,0.723529412,11.7627,11.0392
+Bihar,Other Kharif Pulses,2016,0.835714286,26.2341,25.3984
+Karnataka,Moong(Green Gram),2004,0.170833333,0.6014,0.4306
+Andhra Pradesh,Coriander,2013,0.62,0.4545,0.1655
+Karnataka,Black Pepper,1998,2.238,1.6674,0.5706
+Kerala,Black Pepper,2016,0.35,6.0956,5.7456
+Arunachal Pradesh,Rice,2004,1.080625,25.8989,24.8182
+Himachal Pradesh,Maize,2002,1.6075,3.0418,1.4343
+Chhattisgarh,Garlic,2001,3.026428571,0.8205,2.2059
+Bihar,Maize,2011,4.129166667,0.2889,3.8402
+Assam,Potato,2004,7.482608696,8.1113,0.6287
+Madhya Pradesh,Banana,2002,17.72565217,1.7941,15.9316
+Maharashtra,Castor Seed,2017,0.257,0.9758,0.7188
+Andhra Pradesh,Other Kharif Pulses,2006,0.298666667,68.066,67.7674
+Madhya Pradesh,Castor Seed,2005,0.241904762,3.1766,2.9347
+Meghalaya,Tapioca,2014,6.94,2.9015,4.0385
+Assam,Niger Seed,2003,0.538333333,19.7031,19.1648
+Jharkhand,Masoor,2005,0.4725,0.6922,0.2197
+Puducherry,Ragi,2016,1.24,0.9844,0.2556
+Telangana,Soyabean,2016,0.985,0.633,0.352
+Odisha,Jute,2012,1.694285714,0.9613,0.733
+Maharashtra,Jowar,2012,0.7136,0.6409,0.0727
+Andhra Pradesh,Rice,2006,3.036818182,1.2158,1.821
+Uttar Pradesh,Maize,1998,0.933780488,15.4883,14.5545
+Odisha,Rice,2004,0.98,9.6988,8.7188
+Puducherry,Cotton(Lint),2019,2.745,1.7775,0.9675
+Nagaland,Other Kharif Pulses,2015,1.199,0.8458,0.3532
+West Bengal,Sesamum,1999,0.377777778,0.2009,0.1769
+Assam,Maize,2015,2.514074074,0.2821,2.2319
+Jammu And Kashmir,Other Oilseeds,2008,0.545,1.5249,0.9799
+Meghalaya,Arecanut,2009,1.248571429,1.7799,0.5314
+Madhya Pradesh,Castor Seed,1999,0.385862069,35.2531,34.8672
+Jammu And Kashmir,Linseed,2007,0.641666667,0.4786,0.163
+Uttarakhand,Urad,2014,0.58,11470.0675,11469.4875
+Madhya Pradesh,Moong(Green Gram),2012,0.291428571,0.664,0.3725
+Maharashtra,Niger Seed,2006,0.2945,2.7331,2.4386
+Karnataka,Dry Chillies,2008,1.025714286,0.4646,0.5611
+Maharashtra,Other  Rabi Pulses,2017,0.575555556,0.3146,0.261
+Tamil Nadu,Ragi,1998,2.2164,0.5911,1.6253
+Andhra Pradesh,Safflower,1999,0.39,3.1431,2.7531
+Tamil Nadu,Moong(Green Gram),2013,0.774074074,1.4426,0.6685
+Meghalaya,Cotton(Lint),2007,0.896666667,0.5433,0.3533
+Odisha,Groundnut,2008,0.79,1.2887,0.4987
+Mizoram,Maize,2016,1.73,0.5218,1.2082
+Puducherry,Groundnut,2012,2.83,0.7317,2.0983
+Karnataka,Niger Seed,2017,0.207391304,0.3817,0.1743
+Punjab,Barley,2013,3.8125,1.6809,2.1316
+Tripura,Jowar,2019,0.817142857,2.1578,1.3406
+Odisha,Ragi,2015,0.782857143,0.7284,0.0544
+Delhi,Potato,2005,15.87,0.081,15.789
+Odisha,Tobacco,2004,0.561,0.5411,0.0199
+Chhattisgarh,Horse-Gram,2012,0.3325,9358.9614,9358.6289
+Mizoram,Tapioca,2007,1.3,1.484,0.184
+Odisha,Rice,2007,2.108928571,0.7412,1.3677
+Odisha,Turmeric,2002,2.164827586,0.9636,1.2013
+Mizoram,Arhar/Tur,2012,1.15,0.7886,0.3614
+Chhattisgarh,Cotton(Lint),2019,2.145714286,2.0083,0.1375
+Kerala,Sesamum,2007,0.305,0.2321,0.0729
+Tamil Nadu,Arhar/Tur,2003,0.6396,0.6303,0.0093
+Karnataka,Cotton(Lint),2001,1.221428571,0.6128,0.6086
+Madhya Pradesh,Potato,2004,14.71425532,0.904,13.8103
+Punjab,Sugarcane,1998,60.698,0.9366,59.7614
+Karnataka,Moong(Green Gram),2012,0.211818182,1.1523,0.9405
+Telangana,Potato,2018,16.048,0.7848,15.2632
+Tripura,Maize,2013,1.29375,0.6926,0.6011
+Kerala,Ragi,2005,0.81,0.3647,0.4453
+Tamil Nadu,Ragi,2015,3.523333333,0.4081,3.1152
+Chhattisgarh,Onion,2004,6.1025,0.4908,5.6117
+Bihar,Sesamum,2006,0.774,11.3237,10.5497
+Jammu And Kashmir,Gram,1999,0.35,0.6438,0.2938
+Jammu And Kashmir,Dry Chillies,2017,0.8,1.4957,0.6957
+Jammu And Kashmir,Dry Chillies,2019,0.862727273,0.2808,0.5819
+Maharashtra,Arhar/Tur,2006,0.663125,0.5798,0.0833
+Meghalaya,Arecanut,1999,1.245,26.7061,25.4611
+Chhattisgarh,Arhar/Tur,2010,0.432777778,81.2848,80.852
+Chhattisgarh,Jowar,2002,0.936666667,1.7895,0.8528
+Puducherry,Coconut,1999,12812.4475,10.234,12802.2135
+Himachal Pradesh,Moong(Green Gram),2015,0.5,17.7895,17.2895
+Tamil Nadu,Potato,1998,19.0875,0.7377,18.3498
+Karnataka,Ragi,1999,1.133333333,0.2912,0.8421
+Telangana,Small Millets,2015,0.8,1.0023,0.2023
+Karnataka,Maize,1997,2.687777778,0.3494,2.3384
+Andhra Pradesh,Maize,2013,7.458461538,36.3006,28.8421
+Haryana,Maize,2012,1.236,1.6357,0.3997
+Arunachal Pradesh,Maize,2003,1.446666667,0.891,0.5557
+Karnataka,Turmeric,2014,5.373684211,0.8045,4.5692
+Andhra Pradesh,Sweet Potato,2012,10.002,0.7287,9.2733
+Tamil Nadu,Coconut,2015,11907.64581,0.604,11907.0418
+Telangana,Tobacco,2018,4.306666667,2.8165,1.4901
+Chhattisgarh,Potato,2003,5.158125,0.3089,4.8492
+Kerala,Arecanut,2018,0.795714286,0.2395,0.5562
+Himachal Pradesh,Turmeric,2017,0.66375,3.4262,2.7625
+Tripura,Urad,2017,0.70125,0.7546,0.0534
+Jammu And Kashmir,Other Cereals,2012,0.72,0.8114,0.0914
+Karnataka,Wheat,2018,0.960740741,1.8384,0.8777
+Nagaland,Sunflower,2004,1.4,0.2843,1.1157
+Tripura,Masoor,2015,0.65375,0.2962,0.3575
+Tamil Nadu,Tapioca,2002,32.53576923,0.8877,31.6481
+Gujarat,Arhar/Tur,2015,1.226785714,2.781,1.5542
+Tripura,Mesta,1998,7.255,0.4213,6.8337
+Himachal Pradesh,Tobacco,1998,0.63,0.7981,0.1681
+Puducherry,Dry Chillies,2018,14.0,0.3731,13.6269
+Manipur,Maize,2014,2.334444444,0.5912,1.7433
+Sikkim,Small Millets,2018,1.0375,0.7148,0.3227
+Uttarakhand,Rice,2008,1.627692308,0.3931,1.2346
+Uttar Pradesh,Onion,2017,14.51013514,3.9853,10.5248
+Meghalaya,Rice,2017,2.551818182,3.129,0.5772
+Karnataka,Sesamum,2012,0.3072,0.8863,0.5791
+Kerala,Tobacco,2015,1.67,0.565,1.105
+Karnataka,Sunflower,2012,0.575714286,0.7567,0.181
+Nagaland,Cowpea(Lobia),2016,1.453333333,0.662,0.7913
+Karnataka,Ginger,2012,31.67157895,0.7066,30.965
+Madhya Pradesh,Coriander,2000,0.307674419,63.7789,63.4712
+Jharkhand,Maize,2006,1.457272727,0.5175,0.9398
+Odisha,Rice,2009,2.163636364,1.7123,0.4514
+Assam,Rice,2013,1.386296296,1.8421,0.4558
+Tamil Nadu,Ginger,2013,6.993333333,1.3618,5.6315
+Madhya Pradesh,Niger Seed,2019,0.282222222,0.7087,0.4264
+Haryana,Moong(Green Gram),1998,0.097857143,80.2121,80.1142
+Andhra Pradesh,Cashewnut,2002,0.168125,1.0248,0.8567
+Madhya Pradesh,Jowar,2013,1.211372549,19.0203,17.8089
+Uttarakhand,Sesamum,2018,0.260833333,1.0306,0.7698
+Assam,Onion,2004,2.396956522,12.0229,9.6259
+Tripura,Urad,2007,0.5925,0.3663,0.2262
+Uttarakhand,Bajra,2014,1.0,2.7587,1.7587
+Madhya Pradesh,Arhar/Tur,1998,0.917166667,5.7091,4.7919
+Uttarakhand,Peas & Beans (Pulses),2017,0.766923077,0.8689,0.102
+Haryana,Turmeric,2010,0.0,0.3809,0.3809
+Jammu And Kashmir,Ginger,2019,1.925,5.5485,3.6235
+Gujarat,Other Cereals,1998,0.32375,32.7319,32.4082
+Himachal Pradesh,Garlic,2017,0.584444444,0.2172,0.3673
+Tripura,Cotton(Lint),2002,1.06,1.0114,0.0486
+Gujarat,Sugarcane,2014,69.400625,8752.3009,8682.9003
+Odisha,Horse-Gram,2016,0.396071429,1.2156,0.8195
+Gujarat,Moong(Green Gram),2018,0.383103448,25.3468,24.9637
+Mizoram,Rice,2019,2.135,27.5074,25.3724
+Assam,Arecanut,2017,0.827037037,0.3402,0.4868
+Uttar Pradesh,Garlic,2008,5.909104478,1.7076,4.2015
+Karnataka,Cardamom,2015,0.08,0.8635,0.7835
+Uttarakhand,Other Kharif Pulses,2000,0.593333333,2.3091,1.7158
+Haryana,Rapeseed &Mustard,2016,1.702857143,0.7479,0.955
+Assam,Tobacco,2008,0.649166667,0.4266,0.2226
+Karnataka,Mesta,2010,1.21,0.8903,0.3197
+West Bengal,Urad,2011,0.464117647,0.3761,0.088
+Haryana,Wheat,2009,4.133809524,0.3035,3.8303
+Kerala,Tapioca,2008,31.64142857,2.9295,28.7119
+Gujarat,Maize,2019,2.556190476,11.0863,8.5301
+Karnataka,Arhar/Tur,2015,0.41962963,0.8779,0.4582
+West Bengal,Linseed,1998,0.24,0.7044,0.4644
+Tamil Nadu,Gram,1998,0.843333333,1.0242,0.1809
+Karnataka,Cotton(Lint),2014,2.50375,8.4831,5.9793
+Maharashtra,Rice,2001,2.192,0.7543,1.4377
+Tamil Nadu,Cotton(Lint),2019,2.533461538,0.5939,1.9396
+Andhra Pradesh,Horse-Gram,2015,0.363333333,14.1449,13.7816
+Delhi,Sugarcane,2009,75.33,0.2082,75.1218
+Andhra Pradesh,Sesamum,2017,0.325,1.3922,1.0672
+Chhattisgarh,Mesta,2012,2.078421053,1.3634,0.715
+Bihar,Sannhamp,2015,0.83375,0.5015,0.3323
+Puducherry,Bajra,2007,2.08,0.7671,1.3129
+Manipur,Banana,2015,13.58,0.5516,13.0284
+Tripura,Rice,2016,3.145,0.8754,2.2696
+Arunachal Pradesh,Soyabean,2019,1.499583333,1.9853,0.4858
+Assam,Sweet Potato,2000,3.435217391,0.7465,2.6887
+Assam,Niger Seed,1998,0.520555556,0.4171,0.1034
+Bihar,Rapeseed &Mustard,2014,1.041891892,7.4351,6.3932
+Himachal Pradesh,Peas & Beans (Pulses),2017,2.057272727,1.4393,0.618
+Uttar Pradesh,Urad,2000,0.47546875,0.6475,0.172
+Tamil Nadu,Ginger,2011,11.01444444,2.2595,8.7549
+Madhya Pradesh,Sesamum,2015,0.442432432,0.6411,0.1987
+Puducherry,Ragi,2009,1.775,2.3072,0.5322
+Andhra Pradesh,Sunflower,2012,0.763333333,4.4651,3.7017
+Karnataka,Bajra,2001,1.09,1.1118,0.0218
+Haryana,Jowar,2008,0.497857143,2.3633,1.8654
+Gujarat,Arhar/Tur,2013,0.961666667,1.0943,0.1326
+Mizoram,Maize,1997,2.15,0.9699,1.1801
+Andhra Pradesh,Small Millets,2019,0.758333333,2.0818,1.3235
+Chhattisgarh,Maize,2000,1.168125,7.0192,5.8511
+Delhi,Jowar,2016,0.96,0.6719,0.2881
+Karnataka,Rice,2015,2.456428571,0.2552,2.2012
+Haryana,Bajra,1999,0.942631579,9.5176,8.5749
+Nagaland,Wheat,2019,1.831111111,0.3906,1.4406
+Madhya Pradesh,Sugarcane,2001,30.92022222,1.2837,29.6365
+Telangana,Small Millets,2015,0.8,1.4801,0.6801
+Jharkhand,Castor Seed,2018,0.49,2.0421,1.5521
+Punjab,Rice,2011,3.7495,2.6507,1.0988
+Andhra Pradesh,Tapioca,2017,9.53,0.4073,9.1227
+Arunachal Pradesh,Rice,2008,1.183125,0.486,0.6972
+Assam,Turmeric,2011,0.864444444,2.0692,1.2047
+Manipur,Banana,1998,12.72,3.4358,9.2842
+Karnataka,Maize,2004,2.84826087,0.2864,2.5619
+Bihar,Jute,1997,8.642631579,3.3493,5.2933
+Maharashtra,Linseed,2002,0.266666667,1.054,0.7873
+Uttarakhand,Gram,2011,0.692727273,0.5756,0.1172
+Haryana,Moong(Green Gram),2007,0.193529412,0.4674,0.2739
+Karnataka,Other  Rabi Pulses,1999,0.12,1.1554,1.0354
+Jharkhand,Wheat,2018,1.921666667,2.9403,1.0187
+Tamil Nadu,Urad,2019,0.759,1.5155,0.7565
+Assam,Rapeseed &Mustard,2017,0.636666667,2.7155,2.0788
+Bihar,Cotton(Lint),1998,2.05,0.3483,1.7017
+Tamil Nadu,Horse-Gram,2008,0.459230769,1.1309,0.6717
+Puducherry,Urad,2008,0.53,1.7784,1.2484
+Kerala,Tobacco,2007,1.6,0.2858,1.3142
+Jammu And Kashmir,Bajra,2017,0.602857143,0.7531,0.1502
+Manipur,Peas & Beans (Pulses),2004,0.508888889,0.5631,0.0542
+Odisha,Sesamum,2011,0.176086957,12.0059,11.8299
+Manipur,Groundnut,2015,0.884444444,0.9238,0.0394
+Delhi,Rice,2014,2.86,3.234,0.374
+Jammu And Kashmir,Rapeseed &Mustard,2005,0.4,1.019,0.619
+Maharashtra,Small Millets,2014,0.349655172,3.0746,2.725
+Odisha,Sesamum,1998,0.203703704,0.0801,0.1236
+Manipur,Turmeric,2002,0.803333333,0.2105,0.5929
+Arunachal Pradesh,Potato,2014,7.872352941,0.5946,7.2778
+Chhattisgarh,Small Millets,2016,0.295185185,2.6373,2.3421
+West Bengal,Khesari,2007,0.737647059,0.6828,0.0549
+Telangana,Sugarcane,2013,83.91888889,0.8185,83.1004
+Maharashtra,Other Cereals,2017,0.551428571,0.1026,0.4488
+Karnataka,Sunflower,2011,0.581818182,4.5832,4.0014
+Andhra Pradesh,Sunflower,2014,0.924615385,1.5506,0.626
+Karnataka,Castor Seed,2012,0.658095238,0.6823,0.0242
+Odisha,Groundnut,1997,0.884782609,2.2189,1.3341
+West Bengal,Linseed,2013,0.367692308,3.0873,2.7196
+West Bengal,Bajra,1998,0.436666667,0.6428,0.2061
+Uttar Pradesh,Sunflower,2008,1.915384615,3.0293,1.1139
+Nagaland,Maize,2001,2.025,10.0793,8.0543
+West Bengal,Moong(Green Gram),2001,0.556666667,1.0513,0.4947
+Chhattisgarh,Khesari,2019,0.28125,3.5049,3.2237
+Assam,Maize,2013,3.53037037,3.2345,0.2959
+Chhattisgarh,Turmeric,2010,1.044375,1.4593,0.4149
+Puducherry,Sugarcane,2013,150.23,8.2011,142.0289
+Bihar,Rice,2007,1.260789474,0.5615,0.6993
+Nagaland,Sesamum,2016,0.606363636,1.6563,1.0499
+Odisha,Rice,1999,1.142666667,0.7188,0.4238
+Tamil Nadu,Groundnut,2005,1.91,0.9994,0.9106
+Tripura,Masoor,2014,0.76,0.0677,0.6923
+Uttarakhand,Groundnut,2016,1.296,2.4184,1.1224
+Meghalaya,Maize,2018,2.246363636,8.1676,5.9213
+Odisha,Sesamum,2004,0.199375,1.5813,1.3819
+Karnataka,Rice,2005,3.0144,13.0859,10.0715
+Kerala,Cashewnut,2000,0.507857143,1.0874,0.5795
+West Bengal,Gram,2015,0.9,0.9757,0.0757
+Puducherry,Urad,2007,0.393333333,0.9848,0.5915
+Madhya Pradesh,Jute,2018,0.367575758,0.4698,0.1022
+Himachal Pradesh,Ginger,2003,6.75,0.9961,5.7539
+Jammu And Kashmir,Horse-Gram,2015,0.4,1.6214,1.2214
+Karnataka,Coconut,2011,9984.488333,0.5133,9983.9751
+Tripura,Other Kharif Pulses,1998,0.7,10.4416,9.7416
+Goa,Groundnut,2013,2.285,0.595,1.69
+Tripura,Gram,2010,0.775,0.9552,0.1802
+Uttarakhand,Other Oilseeds,2003,0.637,0.9619,0.3249
+Tamil Nadu,Ragi,1999,1.647916667,0.7164,0.9315
+Tripura,Other Kharif Pulses,2002,0.615,1.173,0.558
+Odisha,Sugarcane,1997,55.64206897,0.808,54.8341
+Chhattisgarh,Wheat,2009,1.301764706,1.2653,0.0365
+Madhya Pradesh,Bajra,2017,1.604347826,2.6352,1.0309
+West Bengal,Moong(Green Gram),2017,0.829,6.247,5.418
+Manipur,Peas & Beans (Pulses),2013,0.914444444,0.5809,0.3336
+Karnataka,Other  Rabi Pulses,2009,0.293448276,0.6601,0.3666
+Meghalaya,Maize,2001,1.471428571,0.4403,1.0311
+Mizoram,Cotton(Lint),1998,0.7425,0.152,0.5905
+Andhra Pradesh,Rice,2000,2.939090909,2.3572,0.5819
+Uttarakhand,Groundnut,2009,0.964,0.6719,0.2921
+Nagaland,Niger Seed,2017,0.960909091,2.4225,1.4616
+Haryana,Onion,2007,18.20733333,2.6162,15.5912
+Karnataka,Groundnut,2000,1.173846154,1.043,0.1308
+Gujarat,Moth,2006,0.346666667,3.4419,3.0952
+Himachal Pradesh,Moong(Green Gram),2012,0.405714286,5.0158,4.6101
+Tamil Nadu,Castor Seed,2012,0.153333333,0.6682,0.5149
+Bihar,Garlic,1997,1.317560976,0.4132,0.9044
+Sikkim,Soyabean,1999,0.795,1.3139,0.5189
+Gujarat,Other  Rabi Pulses,2009,0.703636364,0.782,0.0784
+Andhra Pradesh,Safflower,2017,0.65,0.585,0.065
+Madhya Pradesh,Niger Seed,2010,0.252,0.696,0.444
+Tripura,Arhar/Tur,2018,0.7675,3.2026,2.4351
+Manipur,Cashewnut,2016,0.585,0.7326,0.1476
+Meghalaya,Dry Chillies,2014,1.064545455,0.9628,0.1018
+Telangana,Ginger,2016,6.985,0.3093,6.6757
+Mizoram,Soyabean,2018,1.465,1.0086,0.4564
+Nagaland,Sunflower,2002,1.81625,4.69,2.8737
+Meghalaya,Gram,2003,0.6,5.5923,4.9923
+Puducherry,Other  Rabi Pulses,2001,0.68,0.6252,0.0548
+Maharashtra,Sesamum,2002,0.29875,0.8556,0.5569
+Tripura,Other  Rabi Pulses,2004,0.72,0.7141,0.0059
+Jammu And Kashmir,Tobacco,2007,0.325,0.2078,0.1172
+Kerala,Soyabean,2013,1.5,1.4355,0.0645
+Odisha,Sugarcane,2012,67.76214286,2.2767,65.4855
+Karnataka,Groundnut,2013,0.96375,2.9061,1.9423
+Bihar,Peas & Beans (Pulses),2018,1.0215625,2.0356,1.014
+Chhattisgarh,Moong(Green Gram),2009,0.241111111,1.9976,1.7565
+Madhya Pradesh,Masoor,2014,0.712162162,5.9779,5.2657
+Assam,Maize,2001,0.608695652,0.209,0.3997
+Chhattisgarh,Other Kharif Pulses,2001,0.352,0.3715,0.0195
+Odisha,Ragi,2011,0.548235294,0.4422,0.106
+Kerala,Banana,2008,7.93,0.6957,7.2343
+Nagaland,Moong(Green Gram),2008,0.5625,2.564,2.0015
+Karnataka,Gram,2005,0.522,0.7113,0.1893
+Mizoram,Sugarcane,1999,3.003333333,1.0839,1.9195
+Madhya Pradesh,Maize,2016,2.479130435,0.3243,2.1548
+Telangana,Cowpea(Lobia),2019,0.7692,15.9015,15.1323
+Delhi,Jowar,2012,0.91,0.7881,0.1219
+Nagaland,Sesamum,2001,0.836,0.3354,0.5006
+Nagaland,Other  Rabi Pulses,2008,0.623333333,5.2251,4.6017
+Gujarat,Other Kharif Pulses,2007,0.617368421,8.9821,8.3648
+Chhattisgarh,Maize,2006,1.048888889,1.3129,0.2641
+West Bengal,Coconut,2018,12018.40727,1.7685,12016.6387
+Uttarakhand,Rice,2010,2.25,0.4781,1.7719
+Tamil Nadu,Cashewnut,2015,0.3,0.1428,0.1572
+Uttarakhand,Linseed,2002,0.336666667,0.854,0.5174
+Bihar,Castor Seed,2014,0.9875,2.9916,2.0041
+Madhya Pradesh,Barley,2005,1.535263158,1.982,0.4467
+Himachal Pradesh,Urad,2010,0.575454545,1.7126,1.1371
+Bihar,Moong(Green Gram),2015,0.686486486,0.4769,0.2096
+Arunachal Pradesh,Maize,1999,1.516923077,0.9077,0.6092
+Uttar Pradesh,Wheat,1997,2.416,2.8045,0.3885
+Andhra Pradesh,Sweet Potato,2002,11.29588235,0.8684,10.4275
+Arunachal Pradesh,Potato,2001,6.809230769,85.2753,78.4661
+Chhattisgarh,Mesta,2015,2.08,19.5542,17.4742
+Punjab,Masoor,2000,0.77375,1.0718,0.298
+Punjab,Gram,2000,0.92125,0.817,0.1042
+Karnataka,Wheat,2014,1.289285714,0.4372,0.8521
+Maharashtra,Sunflower,2017,0.542352941,3.5926,3.0502
+Himachal Pradesh,Linseed,2006,0.223333333,13.4327,13.2093
+Madhya Pradesh,Cotton(Lint),2012,1.714444444,2.0207,0.3063
+Uttar Pradesh,Moong(Green Gram),2019,0.404264706,0.6312,0.227
+Andhra Pradesh,Sunflower,2017,1.082727273,1.7848,0.7021
+Gujarat,Banana,2008,72.95916667,1.2142,71.745
+Himachal Pradesh,Ginger,2005,7.377777778,0.4368,6.941
+Assam,Turmeric,2003,0.669130435,76.5938,75.9247
+Madhya Pradesh,Dry Chillies,2006,0.719791667,0.8732,0.1534
+Telangana,Urad,2013,0.912857143,0.212,0.7009
+Chhattisgarh,Masoor,2011,0.334545455,2.7438,2.4093
+Odisha,Rice,2019,1.8825,0.6609,1.2216
+Manipur,Potato,1998,5.205714286,0.4661,4.7396
+Andhra Pradesh,Garlic,2005,0.0,0.3458,0.3458
+Gujarat,Bajra,2000,1.965714286,2.1382,0.1724
+Gujarat,Moong(Green Gram),2013,0.55375,0.3847,0.1691
+Telangana,Horse-Gram,2015,0.418888889,0.1524,0.2665
+Karnataka,Jowar,2015,1.904166667,0.0963,1.8078
+Tripura,Sugarcane,2006,49.18,0.1914,48.9886
+Kerala,Small Millets,2012,0.98,0.4033,0.5767
+Chhattisgarh,Ragi,2012,0.270625,13.498,13.2274
+Nagaland,Sugarcane,2004,33.995,3.2215,30.7735
+Uttarakhand,Moth,2010,0.405,0.8357,0.4307
+Andhra Pradesh,Horse-Gram,1998,0.360952381,91.7719,91.411
+Haryana,Onion,2004,20.795,11613.3102,11592.5152
+Chhattisgarh,Maize,2001,0.75375,0.4867,0.267
+Maharashtra,Arhar/Tur,2014,0.313529412,0.6207,0.3072
+Tamil Nadu,Dry Chillies,2004,0.761724138,17.2426,16.4809
+Andhra Pradesh,Groundnut,2018,1.965,2.3559,0.3909
+Maharashtra,Sunflower,2010,0.63047619,0.3072,0.3233
+Tripura,Rice,2018,3.03375,1.4731,1.5607
+Andhra Pradesh,Sesamum,2004,0.3595,0.434,0.0745
+Bihar,Groundnut,2018,1.006666667,0.7949,0.2118
+Puducherry,Rice,2005,2.57,0.8295,1.7405
+Gujarat,Onion,2003,31.65611111,0.3844,31.2717
+Uttar Pradesh,Rice,1998,1.865060241,0.5917,1.2734
+Assam,Sesamum,2005,0.487777778,0.9412,0.4534
+Karnataka,Garlic,2006,1.276666667,0.5203,0.7564
+Puducherry,Banana,2007,22.45,0.7625,21.6875
+Gujarat,Maize,2016,2.16,1.1144,1.0456
+Andhra Pradesh,Tapioca,2019,14.415,14.0159,0.3991
+Jammu And Kashmir,Jowar,2004,0.6,2.3283,1.7283
+Mizoram,Maize,2014,2.23,1.5504,0.6796
+Bihar,Linseed,2013,0.854705882,6.6776,5.8229
+Bihar,Groundnut,2011,1.0075,1.7982,0.7907
+Madhya Pradesh,Rapeseed &Mustard,1999,0.72559322,0.5084,0.2172
+Meghalaya,Soyabean,2016,2.144545455,1.9782,0.1664
+Uttarakhand,Horse-Gram,2014,0.807272727,0.9055,0.0983
+Puducherry,Cotton(Lint),2002,5.225,17.5421,12.3171
+Odisha,Horse-Gram,2014,0.368,2.33,1.962
+Uttar Pradesh,Bajra,2000,1.278823529,0.6057,0.6731
+Assam,Rice,1997,0.941304348,0.4311,0.5102
+Sikkim,Soyabean,1997,0.8175,5.5174,4.6999
+Madhya Pradesh,Safflower,2011,0.26,0.5187,0.2587
+Haryana,Gram,2018,1.510769231,1.4816,0.0291
+Bihar,Mesta,2012,2.432941176,4.5257,2.0927
+Tripura,Mesta,2011,8.2775,6.6312,1.6463
+Punjab,Sugarcane,2019,81.60705882,1.1906,80.4165
+Odisha,Garlic,2002,3.16,0.9937,2.1663
+Haryana,Coriander,2017,2.690588235,1.8127,0.8778
+Andhra Pradesh,Rice,2009,2.790909091,2.4474,0.3435
+Uttarakhand,Barley,2015,1.085384615,0.515,0.5703
+Karnataka,Small Millets,2006,0.442105263,1.3952,0.9531
+Tamil Nadu,Onion,2009,9.8704,1.5265,8.3439
+West Bengal,Rice,2005,2.116111111,1.2123,0.9038
+Gujarat,Small Millets,2019,1.628571429,2.7001,1.0715
+Maharashtra,Wheat,2018,1.388666667,17.8423,16.4536
+Karnataka,Arecanut,2017,10.92,0.3421,10.5779
+Gujarat,Sugarcane,2004,71.64636364,2.2566,69.3897
+Bihar,Jute,2008,8.455,3.044,5.411
+West Bengal,Sunflower,2001,1.048,1.166,0.118
+Uttar Pradesh,Dry Chillies,2016,0.933287671,1.5265,0.5933
+Kerala,Cotton(Lint),2001,1.61,1.0298,0.5802
+Haryana,Potato,2014,23.752,6.4868,17.2652
+Uttar Pradesh,Masoor,1997,0.76925,3.5458,2.7765
+Puducherry,Sesamum,2010,0.655,0.514,0.141
+Bihar,Peas & Beans (Pulses),2008,0.957567568,0.5225,0.4351
+Delhi,Bajra,2010,1.88,0.6263,1.2537
+Uttarakhand,Sunflower,2012,1.0,1.6533,0.6533
+Andhra Pradesh,Moong(Green Gram),2002,0.217272727,6.0985,5.8813
+Himachal Pradesh,Moth,2011,0.166666667,0.9404,0.7738
+Chhattisgarh,Maize,2019,2.808214286,2.095,0.7132
+Mizoram,Other Kharif Pulses,2016,1.33625,0.5826,0.7537
+Assam,Rice,2005,1.637692308,0.7756,0.8621
+Andhra Pradesh,Sunflower,2003,1.057142857,0.5056,0.5516
+Assam,Tapioca,2001,4.384347826,0.4865,3.8978
+West Bengal,Masoor,2018,0.846666667,0.9109,0.0642
+Puducherry,Small Millets,2017,1.6,1.0526,0.5474
+Assam,Sugarcane,2005,37.99444444,6502.5599,6464.5654
+Bihar,Other  Rabi Pulses,2009,0.741111111,0.8604,0.1193
+Odisha,Castor Seed,2000,0.506923077,0.834,0.3271
+Jammu And Kashmir,Barley,2007,0.26,1.0633,0.8033
+Jammu And Kashmir,Wheat,2005,0.14,0.5313,0.3913
+Telangana,Groundnut,2017,2.1725,0.984,1.1885
+Meghalaya,Sesamum,1999,0.588571429,1.1842,0.5956
+Madhya Pradesh,Banana,2003,17.95652174,1.124,16.8325
+Uttarakhand,Sugarcane,2007,62.12857143,5.1753,56.9533
+Manipur,Groundnut,2009,0.522222222,0.9739,0.4517
+Karnataka,Groundnut,2007,0.732592593,0.2546,0.478
+Arunachal Pradesh,Wheat,2007,1.579230769,0.2015,1.3777
+Karnataka,Arhar/Tur,1997,0.268235294,0.3401,0.0719
+West Bengal,Jowar,2007,0.46,0.9506,0.4906
+Tamil Nadu,Sesamum,2008,0.467777778,1.0013,0.5336
+Manipur,Moong(Green Gram),2009,0.718888889,0.7105,0.0084
+Puducherry,Cashewnut,2012,0.395,0.7762,0.3812
+Madhya Pradesh,Arhar/Tur,1999,0.902881356,0.3418,0.5611
+Karnataka,Rice,1998,2.054285714,1.0853,0.969
+West Bengal,Groundnut,1999,1.315,1.0064,0.3086
+Assam,Dry Chillies,2008,0.62962963,0.6235,0.0061
+Uttarakhand,Masoor,2001,0.506153846,0.6379,0.1317
+Himachal Pradesh,Onion,2008,5.795,0.6664,5.1286
+Andhra Pradesh,Ginger,2006,3.558,0.4294,3.1286
+Karnataka,Ragi,2011,1.47,1.0871,0.3829
+Maharashtra,Other Cereals,1998,1.0475,1.1885,0.141
+Goa,Cashewnut,2019,0.485,3.0341,2.5491
+Uttarakhand,Other Cereals,2006,0.43625,2.0755,1.6392
+Karnataka,Groundnut,2009,0.577692308,0.3077,0.2699
+Andhra Pradesh,Linseed,2011,0.2,0.2591,0.0591
+Gujarat,Wheat,2005,2.5792,2.452,0.1272
+Sikkim,Other Kharif Pulses,2006,1.11,0.8205,0.2895
+Madhya Pradesh,Ragi,1999,0.263157895,1.1075,0.8444
+Punjab,Maize,2012,3.5125,0.6813,2.8312
+Uttar Pradesh,Moong(Green Gram),2003,0.556911765,0.8112,0.2542
+Telangana,Bajra,2013,0.97,76.4833,75.5133
+Uttar Pradesh,Guar Seed,2011,0.812419355,0.1756,0.6368
+Bihar,Sugarcane,2005,36.43151515,4.5258,31.9057
+Gujarat,Other Cereals,2010,1.166363636,0.305,0.8614
+Assam,Cotton(Lint),2011,0.595652174,0.3949,0.2007
+Andhra Pradesh,Maize,2004,2.819545455,0.4208,2.3987
+Madhya Pradesh,Jowar,2007,1.122083333,0.371,0.751
+Bihar,Moong(Green Gram),2013,0.7315625,10.0612,9.3296
+Jammu And Kashmir,Arhar/Tur,2010,0.55,1.1374,0.5874
+Andhra Pradesh,Soyabean,2012,1.816666667,5.935,4.1184
+Jammu And Kashmir,Moth,2010,0.655833333,1.059,0.4031
+Mizoram,Urad,2001,0.643333333,0.9922,0.3488
+Karnataka,Dry Chillies,2005,2.696923077,1.5142,1.1827
+Meghalaya,Turmeric,2000,5.464285714,0.0113,5.453
+Andhra Pradesh,Onion,2003,12.80157895,2.0026,10.799
+Haryana,Barley,1997,2.596666667,4.3436,1.7469
+Puducherry,Cotton(Lint),2006,0.75,0.864,0.114
+Puducherry,Cashewnut,2010,0.713333333,11.7683,11.055
+West Bengal,Gram,2003,0.973571429,0.8935,0.08
+Himachal Pradesh,Coriander,2015,0.514444444,0.8825,0.3681
+Assam,Niger Seed,2010,0.5284,0.5054,0.023
+Haryana,Sugarcane,2008,49.621,0.692,48.929
+West Bengal,Coconut,2011,12317.74,0.6512,12317.0888
+Andhra Pradesh,Dry Chillies,1998,2.053181818,0.8145,1.2387
+Chhattisgarh,Other Kharif Pulses,2014,0.247692308,0.3763,0.1286
+Puducherry,Ragi,2014,2.18,1.1268,1.0532
+Jharkhand,Gram,2011,1.000833333,1.173,0.1721
+Puducherry,Dry Chillies,2012,2.0,0.3653,1.6347
+Uttar Pradesh,Gram,2005,1.163428571,0.9909,0.1726
+Tamil Nadu,Cashewnut,2018,0.242,1.4027,1.1607
+West Bengal,Sannhamp,2007,5.4375,1.815,3.6225
+Andhra Pradesh,Sweet Potato,2019,18.038,0.5372,17.5008
+Gujarat,Sesamum,2009,0.364,1.3068,0.9428
+Assam,Arhar/Tur,2019,0.865925926,0.8284,0.0375
+Maharashtra,Maize,2014,1.76,0.2904,1.4696
+Uttar Pradesh,Dry Chillies,2014,0.828550725,16.3097,15.4812
+West Bengal,Sunflower,2007,1.204,2.5611,1.3571
+Assam,Turmeric,2007,0.692592593,0.5591,0.1335
+Andhra Pradesh,Jowar,2009,2.016,0.5567,1.4593
+Nagaland,Maize,2009,1.51,1.7985,0.2885
+Chhattisgarh,Soyabean,2018,0.764705882,3.1734,2.4087
+Andhra Pradesh,Onion,1999,16.27210526,0.9183,15.3538
+West Bengal,Tobacco,2004,0.695,0.3136,0.3814
+Tamil Nadu,Moong(Green Gram),2014,0.633076923,4.1939,3.5608
+Uttarakhand,Maize,2008,1.197692308,0.7409,0.4568
+Karnataka,Rice,2006,2.428148148,0.486,1.9422
+Assam,Gram,2009,0.505925926,1.2951,0.7891
+Chhattisgarh,Small Millets,2015,0.17962963,1.376,1.1963
+Uttarakhand,Groundnut,2007,0.792,0.551,0.241
+Punjab,Gram,2002,0.966875,0.7953,0.1715
+Andhra Pradesh,Sunflower,2014,0.811428571,1.1469,0.3355
+Uttar Pradesh,Soyabean,1998,0.418536585,0.467,0.0484
+Meghalaya,Mesta,2015,6.104,23.1548,17.0508
+Kerala,Ragi,2013,1.04,0.6916,0.3484
+Bihar,Sugarcane,2009,44.66484848,2.0847,42.5801
+Madhya Pradesh,Coriander,2018,1.6896,0.59,1.0996
+Karnataka,Jowar,2000,0.674210526,0.1373,0.5369
+Gujarat,Banana,2017,71.83,2.4767,69.3533
+Kerala,Cardamom,2003,0.07,20.3947,20.3247
+West Bengal,Cardamom,2002,0.24,0.8163,0.5763
+Chhattisgarh,Sunflower,2005,0.390666667,1.3439,0.9532
+Uttar Pradesh,Rapeseed &Mustard,2004,0.902857143,2.4967,1.5938
+Maharashtra,Urad,1998,0.601724138,0.9505,0.3488
+Nagaland,Sunflower,2008,0.797,0.2477,0.5493
+Mizoram,Rapeseed &Mustard,2004,0.7,0.667,0.033
+Meghalaya,Dry Chillies,1997,0.64,0.4815,0.1585
+Tripura,Urad,2016,0.565,1.2493,0.6843
+Uttarakhand,Other Kharif Pulses,2008,1.674615385,10.8695,9.1949
+Puducherry,Dry Chillies,2010,1.0,1.7283,0.7283
+Sikkim,Rice,2000,1.4225,1.4822,0.0597
+Kerala,Sweet Potato,2005,11.48692308,1.8384,9.6486
+Karnataka,Maize,2016,2.6025,1.3566,1.2459
+Andhra Pradesh,Banana,2011,35.52157895,1.4856,34.0359
+Tamil Nadu,Maize,2000,1.629090909,1.4564,0.1726
+West Bengal,Rice,2007,3.048888889,1.6012,1.4477
+Uttar Pradesh,Groundnut,2009,0.698909091,1.0906,0.3917
+Chhattisgarh,Other Kharif Pulses,2005,0.2675,2.778,2.5105
+Haryana,Maize,2000,0.740555556,0.1493,0.5913
+Odisha,Urad,2019,0.373076923,2.9215,2.5484
+Uttar Pradesh,Peas & Beans (Pulses),2017,1.446575342,0.3983,1.0483
+Gujarat,Sugarcane,2007,71.189375,0.8427,70.3466
+Nagaland,Sesamum,2011,0.603636364,0.2171,0.3866
+West Bengal,Peas & Beans (Pulses),2015,0.724666667,0.9933,0.2686
+Maharashtra,Sunflower,2019,0.346818182,0.2777,0.0691
+Assam,Masoor,2002,0.524761905,0.2761,0.2487
+West Bengal,Wheat,2017,2.676666667,0.5399,2.1368
+Nagaland,Jowar,2004,1.5975,0.4443,1.1532
+Bihar,Khesari,2013,1.094411765,4.6831,3.5887
+West Bengal,Jowar,2017,0.5,1.4587,0.9587
+Nagaland,Rice,2010,2.051818182,2.3403,0.2885
+Gujarat,Guar Seed,2006,0.445454545,1.7705,1.325
+Assam,Other  Rabi Pulses,2019,0.695185185,0.5985,0.0967
+Chhattisgarh,Turmeric,2002,1.030714286,0.1684,0.8623
+Karnataka,Moong(Green Gram),1998,0.438823529,1.9027,1.4639
+Nagaland,Ginger,2013,9.120909091,1.5276,7.5933
+Tamil Nadu,Garlic,2019,5.5525,47.4156,41.8631
+Chhattisgarh,Rapeseed &Mustard,2017,0.424444444,2.1273,1.7029
+Meghalaya,Other  Rabi Pulses,2007,0.97,0.6631,0.3069
+West Bengal,Urad,2019,0.64,0.2317,0.4083
+Bihar,Masoor,2015,0.878684211,2.4553,1.5766
+Karnataka,Ragi,2015,1.5465,1.6117,0.0652
+Bihar,Mesta,2009,7.189565217,6.5564,0.6332
+West Bengal,Castor Seed,2011,0.6,0.7995,0.1995
+Kerala,Potato,2013,19.56,1.0182,18.5418
+Madhya Pradesh,Horse-Gram,2013,0.404166667,1.0345,0.6303
+West Bengal,Groundnut,2000,0.968333333,1.7344,0.7661
+Karnataka,Coconut,1999,4680.495926,0.948,4679.5479
+Kerala,Garlic,2002,17.0,8.3407,8.6593
+Uttar Pradesh,Onion,2002,10.325,1.2378,9.0872
+Delhi,Bajra,1998,0.81,0.5589,0.2511
+Andhra Pradesh,Niger Seed,2018,0.3,0.609,0.309
+Tripura,Rice,2014,2.885,0.8584,2.0266
+Gujarat,Small Millets,2004,0.51,2.5209,2.0109
+Meghalaya,Potato,2003,7.241428571,1.1461,6.0953
+Maharashtra,Sesamum,2003,0.223,0.7266,0.5036
+Meghalaya,Arhar/Tur,2019,1.122,0.564,0.558
+Gujarat,Jowar,2011,1.084375,10.5841,9.4997
+West Bengal,Maize,2018,3.972380952,0.9371,3.0353
+Gujarat,Groundnut,2016,1.838,14.923,13.085
+Uttarakhand,Rapeseed &Mustard,2000,0.51,2.5189,2.0089
+Gujarat,Banana,2013,71.54363636,1.6987,69.8449
+Manipur,Gram,2008,0.845555556,0.7948,0.0508
+Kerala,Ragi,2019,1.36,0.761,0.599
+Bihar,Rice,2008,1.641,6.1656,4.5246
+Bihar,Coriander,2004,0.644375,2.1706,1.5262
+Haryana,Urad,2006,0.218666667,1.396,1.1773
+Punjab,Jowar,2008,1.0,1.8655,0.8655
+West Bengal,Tobacco,2005,0.791666667,1.318,0.5264
+Manipur,Onion,1998,2.05,52.2845,50.2345
+West Bengal,Potato,1997,18.23722222,0.7963,17.4409
+Jammu And Kashmir,Maize,2012,1.407,0.9477,0.4593
+Odisha,Linseed,2004,0.355625,2.3925,2.0369
+Haryana,Sweet Potato,2010,0.0,3.6711,3.6711
+Madhya Pradesh,Moong(Green Gram),2011,0.213,0.5778,0.3648
+Punjab,Moth,2003,0.833333333,0.1465,0.6869
+Kerala,Sweet Potato,2013,14.14285714,2.5208,11.6221
+Tripura,Rice,2018,3.0775,1.6221,1.4554
+Nagaland,Moong(Green Gram),2010,0.98625,0.2002,0.7861
+Karnataka,Moong(Green Gram),2017,0.18625,1.728,1.5417
+Meghalaya,Cotton(Lint),2017,1.17,0.9464,0.2236
+Maharashtra,Wheat,2010,1.709333333,0.0936,1.6157
+Puducherry,Jowar,2017,3.0,2.9653,0.0347
+Jammu And Kashmir,Peas & Beans (Pulses),2006,0.846,0.8632,0.0172
+Karnataka,Gram,2004,0.5444,0.716,0.1716
+Madhya Pradesh,Rice,2009,0.906041667,35.5208,34.6147
+Puducherry,Onion,2014,9.0,0.5505,8.4495
+Goa,Sugarcane,2019,70.115,1.7245,68.3905
+Tamil Nadu,Other Cereals,2019,1.282,8.1003,6.8183
+Himachal Pradesh,Coriander,2009,0.608,2.7317,2.1237
+West Bengal,Castor Seed,2015,0.61,4.0891,3.4791
+Jammu And Kashmir,Other Cereals,2017,0.283333333,0.7003,0.417
+Madhya Pradesh,Cotton(Lint),2006,1.118181818,0.6278,0.4904
+Tamil Nadu,Onion,2004,9.490357143,4.0492,5.4411
+Bihar,Peas & Beans (Pulses),2013,1.061052632,1.751,0.69
+Odisha,Horse-Gram,1997,0.274444444,9.5611,9.2866
+West Bengal,Safflower,2018,0.67,0.7083,0.0383
+Nagaland,Linseed,2012,0.808181818,0.9752,0.167
+West Bengal,Castor Seed,2009,0.58,0.7879,0.2079
+Karnataka,Horse-Gram,2003,0.256153846,0.3651,0.1089
+Kerala,Ginger,2007,3.017142857,3.3421,0.3249
+Kerala,Turmeric,2001,2.066428571,0.5815,1.4849
+Manipur,Peas & Beans (Pulses),2017,0.934444444,0.9756,0.0412
+Tamil Nadu,Gram,2011,0.590625,0.5105,0.0801
+Andhra Pradesh,Urad,2001,0.388095238,2.2097,1.8216
+Andhra Pradesh,Jowar,1997,0.856190476,0.9314,0.0752
+Arunachal Pradesh,Groundnut,2017,1.265,48.4136,47.1486
+Andhra Pradesh,Cowpea(Lobia),2018,0.176666667,28.7503,28.5737
+Nagaland,Moong(Green Gram),2004,0.621428571,2.4882,1.8667
+Manipur,Onion,1999,2.068571429,5.5362,3.4676
+West Bengal,Small Millets,2009,0.7325,0.2619,0.4706
+Assam,Rapeseed &Mustard,2014,0.634074074,0.884,0.2499
+Jharkhand,Bajra,2017,0.64,1.4567,0.8167
+West Bengal,Maize,2017,4.360666667,0.7126,3.6481
+Odisha,Groundnut,2018,1.4975,2.479,0.9815
+Mizoram,Rapeseed &Mustard,2014,1.203333333,11.0828,9.8794
+Uttarakhand,Rice,2015,1.795384615,0.7234,1.072
+Himachal Pradesh,Small Millets,2001,0.551111111,1.3252,0.7741
+Karnataka,Bajra,2011,1.013333333,0.1754,0.8379
+Chhattisgarh,Maize,2017,2.26037037,5.1849,2.9245
+Madhya Pradesh,Niger Seed,2001,0.199230769,1.2734,1.0742
+Uttar Pradesh,Linseed,1997,0.421320755,1.8702,1.4488
+Gujarat,Urad,2012,1.25,0.3818,0.8682
+Tamil Nadu,Sunflower,2001,1.323,1.0013,0.3217
+Andhra Pradesh,Groundnut,2011,1.129047619,0.5105,0.6186
+Andhra Pradesh,Cotton(Lint),2006,2.080952381,14.2991,12.2181
+Madhya Pradesh,Coriander,2002,0.285909091,4.1301,3.8442
+Gujarat,Groundnut,2010,1.680416667,3.6472,1.9668
+Gujarat,Jowar,2006,0.963333333,0.7635,0.1999
+Arunachal Pradesh,Rice,2013,1.300588235,9.0348,7.7342
+Odisha,Sesamum,1997,0.17,0.573,0.403
+Punjab,Bajra,2016,0.55,1.6026,1.0526
+West Bengal,Safflower,2015,0.855714286,2.0387,1.183
+Bihar,Safflower,2003,0.864285714,15.6928,14.8285
+Uttarakhand,Other Oilseeds,2011,1.0675,0.5137,0.5538
+Tamil Nadu,Jowar,2018,1.4448,0.6786,0.7662
+Assam,Potato,2006,6.657407407,1.622,5.0354
+Assam,Other  Rabi Pulses,2017,0.689259259,1.2838,0.5945
+Delhi,Maize,2002,2.43,7.6491,5.2191
+Nagaland,Soyabean,2017,1.25,1.6827,0.4327
+Tripura,Rapeseed &Mustard,2014,0.8225,1.7675,0.945
+Odisha,Urad,2011,0.253103448,7.6228,7.3697
+Puducherry,Other  Rabi Pulses,2018,1.0,0.5346,0.4654
+Haryana,Dry Chillies,1999,0.688888889,3.0045,2.3156
+Kerala,Ginger,1999,3.159285714,1.6197,1.5396
+Punjab,Sesamum,1997,0.447,1.5082,1.0612
+Haryana,Peas & Beans (Pulses),2015,1.38,60.5393,59.1593
+Jharkhand,Sugarcane,2011,33.58888889,2.4595,31.1294
+Jammu And Kashmir,Sesamum,2011,0.445,0.7969,0.3519
+Meghalaya,Rice,2009,1.802857143,0.5275,1.2754
+Meghalaya,Other  Rabi Pulses,2005,0.775714286,1.4394,0.6637
+West Bengal,Sesamum,2000,0.736111111,0.3717,0.3644
+Karnataka,Potato,2011,8.90875,0.6339,8.2749
+Meghalaya,Soyabean,1998,0.881428571,0.2636,0.6179
+Karnataka,Cotton(Lint),2017,0.75,0.4299,0.3201
+Andhra Pradesh,Coriander,2009,0.695625,11.1902,10.4946
+Andhra Pradesh,Urad,2000,0.1615,2.0996,1.9381
+Maharashtra,Arhar/Tur,1998,0.6425,1.3528,0.7103
+Himachal Pradesh,Sesamum,2008,0.335555556,0.3717,0.0361
+Uttar Pradesh,Coriander,2013,0.55296875,3.9729,3.4199
+Karnataka,Ragi,2016,1.114285714,0.9926,0.1217
+Tripura,Arhar/Tur,2016,0.70875,0.8576,0.1489
+Karnataka,Cardamom,2007,0.0625,13.4025,13.34
+Chhattisgarh,Urad,2014,0.335555556,1.2454,0.9098
+Maharashtra,Sugarcane,2015,59.97133333,9.3802,50.5911
+Karnataka,Groundnut,2018,0.910869565,0.5236,0.3872
+West Bengal,Maize,2016,3.493333333,2.7733,0.72
+Meghalaya,Rapeseed &Mustard,2003,0.608571429,0.5512,0.0574
+Puducherry,Black Pepper,2019,1.36,0.6417,0.7183
+Assam,Rice,2007,1.36962963,0.5126,0.857
+Meghalaya,Mesta,1998,0.68,2.5197,1.8397
+West Bengal,Arhar/Tur,2013,1.383333333,1.1131,0.2703
+Maharashtra,Linseed,2012,0.243636364,0.6399,0.3963
+Bihar,Sesamum,2003,0.731785714,2.3089,1.5772
+Nagaland,Dry Chillies,2007,1.2675,0.329,0.9385
+Tamil Nadu,Masoor,2015,1.063928571,1.2395,0.1755
+Gujarat,Moong(Green Gram),2012,0.691818182,9085.0848,9084.393
+Uttarakhand,Other Cereals,2014,0.498333333,0.9078,0.4095
+Telangana,Sunflower,2018,1.98,0.6165,1.3635
+Assam,Rice,2012,1.968888889,1.0325,0.9364
+Maharashtra,Wheat,2016,1.73483871,18.1518,16.4169
+Uttarakhand,Rice,2004,1.592307692,0.3466,1.2457
+Haryana,Arhar/Tur,2005,0.7355,0.4576,0.2779
+Nagaland,Rapeseed &Mustard,2012,1.008181818,0.7293,0.2788
+Meghalaya,Rice,2013,2.396363636,0.7738,1.6226
+Arunachal Pradesh,Dry Chillies,1998,1.7575,0.6511,1.1064
+Karnataka,Arhar/Tur,2005,0.5968,1.0498,0.453
+Tripura,Mesta,2013,8.17625,0.2503,7.9259
+Sikkim,Wheat,2003,1.21,12525.8672,12524.6572
+Jammu And Kashmir,Cowpea(Lobia),2006,0.4,1.9042,1.5042
+Kerala,Tobacco,2018,1.6,0.5896,1.0104
+Maharashtra,Sesamum,2004,0.2746875,2.5739,2.2992
+Meghalaya,Tapioca,2009,6.02,58.1167,52.0967
+Madhya Pradesh,Sannhamp,2000,1.580666667,1.3169,0.2638
+Uttarakhand,Maize,2007,1.223846154,0.898,0.3259
+Odisha,Rice,2015,1.417666667,0.4885,0.9291
+Andhra Pradesh,Gram,2016,0.4,0.2514,0.1486
+Tripura,Jowar,2018,0.77875,1.0021,0.2233
+Andhra Pradesh,Jowar,2003,1.965,0.4202,1.5448
+Tripura,Groundnut,2016,1.59125,6.8444,5.2531
+Karnataka,Maize,1998,2.241904762,0.9482,1.2937
+Chhattisgarh,Bajra,2019,0.696,10.7298,10.0338
+Gujarat,Other  Rabi Pulses,2011,0.691176471,13.0377,12.3465
+Karnataka,Peas & Beans (Pulses),2001,6.209444444,2.8907,3.3187
+Andhra Pradesh,Cotton(Lint),2016,2.201428571,4.7094,2.508
+Puducherry,Coriander,2009,0.5,16.0052,15.5052
+Madhya Pradesh,Small Millets,2001,0.246052632,0.8362,0.5902
+Kerala,Maize,2018,4.508,3.8025,0.7055
+Uttar Pradesh,Rapeseed &Mustard,2018,1.237733333,4.0,2.7623
+Gujarat,Dry Chillies,2013,0.977333333,0.5838,0.3935
+Jammu And Kashmir,Barley,2015,0.35,0.643,0.293
+West Bengal,Rice,2002,2.221666667,0.1729,2.0488
+Bihar,Maize,2016,6.058181818,0.5143,5.5439
+Chhattisgarh,Mesta,2000,1.941333333,1.6447,0.2967
+Mizoram,Rapeseed &Mustard,2002,0.6575,1.9031,1.2456
+Manipur,Rice,2002,2.034444444,0.9657,1.0687
+West Bengal,Tobacco,2008,0.676666667,1.2716,0.5949
+Bihar,Masoor,2010,0.843947368,0.7513,0.0926
+Odisha,Groundnut,2016,1.491851852,1.3201,0.1718
+Maharashtra,Wheat,2013,1.462413793,0.7647,0.6977
+Odisha,Urad,2002,0.202333333,0.3849,0.1826
+Madhya Pradesh,Onion,2002,12.75155556,0.7524,11.9992
+Maharashtra,Jowar,2013,1.0888,6.308,5.2192
+Tamil Nadu,Sweet Potato,2014,17.51894737,0.3023,17.2167
+Andhra Pradesh,Dry Chillies,1998,2.289,0.8075,1.4815
+Uttar Pradesh,Urad,1999,0.520895522,0.5029,0.018
+Puducherry,Cotton(Lint),2010,1.0,1.4165,0.4165
+Kerala,Ragi,2015,1.405,2.8445,1.4395
+West Bengal,Mesta,2003,11.30461538,6.8715,4.4331
+Punjab,Masoor,1997,0.72625,0.8572,0.1309
+Uttar Pradesh,Sesamum,2019,0.174347826,1.5357,1.3613
+Himachal Pradesh,Turmeric,2012,0.515,4.375,3.86
+Odisha,Potato,2008,9.706896552,0.2309,9.476
+Tamil Nadu,Onion,2015,6.711071429,4.2272,2.4838
+Meghalaya,Sugarcane,2010,2.35,0.1952,2.1548
+Mizoram,Other Kharif Pulses,2008,0.8175,0.792,0.0255
+Haryana,Sunflower,2014,3.083333333,9.9157,6.8324
+Andhra Pradesh,Banana,2013,31.62769231,4.7034,26.9243
+Telangana,Moong(Green Gram),2015,1.04,1.0331,0.0069
+Uttar Pradesh,Moong(Green Gram),2002,0.559545455,0.8593,0.2997
+Andhra Pradesh,Maize,2006,6.363181818,9.6493,3.2861
+Maharashtra,Jowar,2014,0.717307692,0.8096,0.0923
+Chhattisgarh,Sugarcane,2019,17.92666667,0.6949,17.2318
+Gujarat,Castor Seed,2008,2.020434783,0.362,1.6584
+Nagaland,Groundnut,2003,1.51625,0.4356,1.0807
+Odisha,Maize,2012,1.860909091,0.2697,1.5912
+Tamil Nadu,Cowpea(Lobia),2019,0.6812,0.9036,0.2224
+Uttarakhand,Ragi,2008,1.525454545,0.8105,0.715
+Meghalaya,Masoor,2014,1.41,0.7537,0.6563
+West Bengal,Arhar/Tur,2017,1.64,1.0623,0.5777
+Himachal Pradesh,Tobacco,2002,1.58,1.5319,0.0481
+Tripura,Sesamum,2015,0.58375,1.9223,1.3386
+Mizoram,Rice,2001,1.825,1.8533,0.0283
+Meghalaya,Tobacco,2019,1.056666667,5.6015,4.5448
+Chhattisgarh,Urad,2003,0.3,9.6255,9.3255
+Meghalaya,Maize,2019,2.254545455,0.5351,1.7195
+Bihar,Sannhamp,2002,0.726666667,6.9026,6.176
+Uttarakhand,Turmeric,2008,2.056666667,0.4414,1.6152
+Odisha,Urad,2012,0.2775,7.6935,7.416
+Andhra Pradesh,Groundnut,2010,1.088095238,0.8062,0.2818
+Puducherry,Tapioca,2014,25.41,59.0042,33.5942
+Assam,Rice,2002,1.545652174,0.6093,0.9364
+Assam,Dry Chillies,2002,0.637826087,83.3907,82.7528
+Gujarat,Banana,2007,57.96166667,0.6242,57.3375
+Himachal Pradesh,Garlic,2015,1.164,0.4489,0.7151
+Karnataka,Arhar/Tur,2010,0.65037037,1.2387,0.5884
+Nagaland,Barley,2019,1.033636364,12.5917,11.5581
+Meghalaya,Potato,2016,6.522727273,2.1159,4.4068
+Kerala,Onion,2017,0.0,0.5595,0.5595
+Chhattisgarh,Wheat,2011,1.512,5.8871,4.3751
+Maharashtra,Sesamum,1999,0.317096774,8.5435,8.2264
+Uttarakhand,Groundnut,2002,0.755,0.3327,0.4223
+Uttarakhand,Garlic,2014,6.896086957,1.8979,4.9982
+Karnataka,Maize,2009,2.43962963,1.6761,0.7635
+Madhya Pradesh,Wheat,2013,2.538431373,1.542,0.9964
+Uttar Pradesh,Moong(Green Gram),2007,0.191636364,0.5784,0.3868
+Manipur,Cashewnut,2014,0.64,1.4394,0.7994
+Telangana,Maize,2015,4.658888889,1.4881,3.1708
+Karnataka,Groundnut,2004,1.042692308,0.2776,0.7651
+Bihar,Urad,2001,0.666333333,36.6177,35.9513
+Madhya Pradesh,Maize,1998,1.294035088,0.3211,0.973
+Uttarakhand,Other Oilseeds,2018,0.583333333,11.4039,10.8206
+Tripura,Jute,2018,9.015,5.303,3.712
+Himachal Pradesh,Arhar/Tur,2000,0.305714286,1.4383,1.1326
+Haryana,Sannhamp,2003,0.056,3.029,2.973
+Andhra Pradesh,Maize,2017,4.422307692,7.2686,2.8463
+Assam,Cotton(Lint),2005,0.4172,8.7285,8.3113
+Manipur,Masoor,2010,0.785555556,0.8894,0.1039
+Punjab,Rapeseed &Mustard,1999,1.083529412,1.0341,0.0495
+Bihar,Moong(Green Gram),2011,0.683888889,1.1528,0.4689
+Punjab,Cotton(Lint),2019,4.764444444,1.7167,3.0477
+Andhra Pradesh,Arhar/Tur,2002,0.337727273,0.481,0.1432
+Jharkhand,Arhar/Tur,2019,1.055416667,2.1976,1.1422
+Madhya Pradesh,Rice,2005,0.881041667,0.8269,0.0541
+Nagaland,Rice,2005,2.06,0.3942,1.6658
+Manipur,Dry Chillies,2010,7.55,0.804,6.746
+Nagaland,Arhar/Tur,2016,0.901818182,1.9736,1.0718
+Madhya Pradesh,Cotton(Lint),2014,0.912777778,-0.0004,0.9131
+Uttar Pradesh,Rice,2005,1.951714286,0.5057,1.446
+Meghalaya,Castor Seed,2004,0.693333333,1.1383,0.445
+Punjab,Sunflower,2019,1.872,1.8097,0.0623
+Bihar,Sesamum,1999,0.553103448,0.7703,0.2172
+Haryana,Arhar/Tur,2002,1.005,0.5327,0.4723
+West Bengal,Ragi,2000,0.926,1.0604,0.1344
+Maharashtra,Urad,2004,0.522121212,1.0314,0.5093
+Odisha,Groundnut,2012,1.015652174,2.2938,1.2782
+Uttar Pradesh,Moong(Green Gram),2001,0.270909091,1.6543,1.3833
+Karnataka,Onion,2015,4.536666667,0.3645,4.1722
+Jammu And Kashmir,Horse-Gram,2018,0.428333333,0.6126,0.1843
+Tripura,Small Millets,2017,0.78375,39.0858,38.302
+Karnataka,Garlic,1997,1.585,0.3634,1.2216
+Meghalaya,Sesamum,2016,1.035454545,4.0116,2.9761
+Odisha,Maize,2007,1.383043478,2.4848,1.1018
+West Bengal,Safflower,2008,0.83,0.2921,0.5379
+Madhya Pradesh,Garlic,1999,3.222413793,0.7515,2.4709
+Maharashtra,Other  Rabi Pulses,2018,0.4368,0.205,0.2318
+Gujarat,Other  Rabi Pulses,2000,0.385,1.6896,1.3046
+Puducherry,Onion,2003,8.75,2.8963,5.8537
+Kerala,Sugarcane,2008,73.525,3.4612,70.0638
+Telangana,Bajra,2014,0.848,1.9029,1.0549
+Himachal Pradesh,Ginger,2002,6.73,0.3235,6.4065
+Tamil Nadu,Sannhamp,1999,0.73375,0.707,0.0267
+Gujarat,Onion,2000,19.14875,2.4609,16.6879
+Tripura,Jute,2009,8.075,1.9028,6.1722
+Uttar Pradesh,Sunflower,1999,1.26969697,8.4841,7.2144
+Karnataka,Coriander,2005,0.125714286,1.9865,1.8608
+Bihar,Rice,2009,1.492083333,0.9543,0.5378
+Assam,Urad,2015,0.667777778,0.7902,0.1224
+Bihar,Tobacco,2012,1.896363636,0.9868,0.9096
+West Bengal,Moong(Green Gram),2008,0.681428571,7.6095,6.9281
+Chhattisgarh,Other  Rabi Pulses,2008,0.225625,1.2561,1.0305
+Gujarat,Jowar,1997,0.890769231,2.3203,1.4295
+Uttarakhand,Ragi,2017,1.492727273,0.7372,0.7556
+Uttarakhand,Wheat,2010,1.863846154,2.1192,0.2553
+Andhra Pradesh,Castor Seed,2015,0.81125,1.0186,0.2073
+Mizoram,Arhar/Tur,2017,1.17125,0.2144,0.9569
+Uttar Pradesh,Gram,2007,0.908695652,0.8503,0.0584
+Jharkhand,Wheat,2009,1.314166667,0.6692,0.645
+Tripura,Potato,2001,19.0,3.9854,15.0146
+Chhattisgarh,Wheat,2001,1.195,0.3739,0.8211
+Jammu And Kashmir,Linseed,2016,0.523333333,0.8913,0.3679
+Telangana,Bajra,2016,0.87875,0.4832,0.3956
+West Bengal,Khesari,2016,1.154761905,0.6146,0.5402
+Karnataka,Turmeric,2013,4.687,0.5109,4.1761
+Sikkim,Soyabean,2019,0.955,1.6901,0.7351
+Gujarat,Cotton(Lint),2003,2.818181818,8.5845,5.7663
+Telangana,Groundnut,2018,2.329,1.5789,0.7501
+Uttar Pradesh,Dry Chillies,2005,0.919402985,1.1619,0.2425
+Maharashtra,Cotton(Lint),2013,2.0644,0.7754,1.289
+Jharkhand,Onion,2016,7.856666667,3.4255,4.4312
+Delhi,Gram,2004,1.32,3.0762,1.7562
+Uttarakhand,Other  Rabi Pulses,2001,0.3875,2.1836,1.7961
+Bihar,Ragi,1998,0.8698,9954.3219,9953.4521
+Madhya Pradesh,Safflower,2019,0.54,85.4138,84.8738
+Karnataka,Cotton(Lint),2019,2.51,0.6812,1.8288
+Sikkim,Urad,2018,0.94,0.9149,0.0251
+Maharashtra,Moong(Green Gram),2009,0.4371875,0.6395,0.2023
+Andhra Pradesh,Gram,2001,1.092857143,4.6472,3.5544
+Jammu And Kashmir,Wheat,2012,1.328461538,0.5679,0.7605
+Tamil Nadu,Potato,2000,18.08,1.2433,16.8367
+Mizoram,Cowpea(Lobia),2013,1.0175,0.5139,0.5036
+West Bengal,Arhar/Tur,2011,0.43,0.7785,0.3485
+Punjab,Wheat,2003,4.166470588,1.9884,2.178
+Tripura,Gram,2007,0.7425,10.6256,9.8831
+Tamil Nadu,Cotton(Lint),2003,1.504615385,1.5449,0.0403
+West Bengal,Sesamum,2001,0.725555556,0.2793,0.4463
+West Bengal,Ragi,1999,0.898,0.1927,0.7053
+Chhattisgarh,Turmeric,2000,1.060666667,1.5701,0.5094
+West Bengal,Wheat,2001,2.109444444,1.3098,0.7997
+Puducherry,Turmeric,2008,1.67,5.8118,4.1418
+Bihar,Arhar/Tur,1998,1.447037037,2.3696,0.9225
+Assam,Sesamum,2004,0.503043478,0.4392,0.0638
+Tamil Nadu,Onion,2019,9.088148148,11.1818,2.0936
+Karnataka,Niger Seed,2009,0.33375,0.3594,0.0256
+Bihar,Tobacco,2004,1.137647059,15.419,14.2813
+Uttarakhand,Bajra,2003,1.0,4.3673,3.3673
+Goa,Groundnut,2014,2.03,0.6391,1.3909
+Haryana,Sunflower,2003,0.855555556,1.1185,0.263
+Gujarat,Maize,2015,2.067272727,2.3612,0.2939
+Mizoram,Soyabean,2010,1.6225,0.9733,0.6492
+Odisha,Jowar,2003,0.604,2.7738,2.1698
+Manipur,Ginger,1998,1.59,0.7339,0.8561
+Tripura,Arhar/Tur,2005,0.7125,0.475,0.2375
+Madhya Pradesh,Peas & Beans (Pulses),2012,0.6125,0.8497,0.2372
+Andhra Pradesh,Groundnut,2013,2.412307692,6.5221,4.1098
+Mizoram,Soyabean,2004,1.36125,1.5724,0.2112
+Meghalaya,Sweet Potato,2018,3.697272727,26.5601,22.8628
+Andhra Pradesh,Jowar,2008,2.484444444,0.6428,1.8416
+Gujarat,Moth,2004,0.413571429,2.5678,2.1542
+Chhattisgarh,Coriander,2011,0.277692308,0.6993,0.4216
+Puducherry,Sesamum,2008,0.635,0.7132,0.0782
+Tamil Nadu,Urad,2006,0.6425,2.1404,1.4979
+Telangana,Banana,2014,42.26375,1.0217,41.2421
+Karnataka,Rice,2013,2.792666667,9.8346,7.042
+Maharashtra,Maize,2006,2.1984,1.3454,0.853
+Manipur,Sesamum,2007,0.495,0.3651,0.1299
+Mizoram,Cowpea(Lobia),2014,0.868,0.4908,0.3772
+Karnataka,Black Pepper,1997,0.4375,0.6422,0.2047
+Nagaland,Arhar/Tur,1999,0.748571429,1.3775,0.6289
+Uttarakhand,Other Oilseeds,2015,0.723333333,0.8137,0.0904
+Tamil Nadu,Cardamom,2003,0.079,0.9339,0.8549
+Andhra Pradesh,Mesta,2014,6.83,12.6379,5.8079
+Chhattisgarh,Sesamum,2002,0.25375,0.779,0.5252
+Manipur,Masoor,2015,0.927777778,1.3367,0.4089
+West Bengal,Groundnut,2007,1.543888889,1.0319,0.512
+Assam,Black Pepper,2015,1.785925926,1.8387,0.0528
+Andhra Pradesh,Groundnut,2004,1.755454545,0.8076,0.9479
+Meghalaya,Tobacco,2016,1.053333333,-0.07,1.1233
+Himachal Pradesh,Linseed,2015,0.29,0.873,0.583
+Chhattisgarh,Rice,2018,1.521481481,0.6138,0.9077
+Puducherry,Bajra,2012,3.0,1.7373,1.2627
+Andhra Pradesh,Bajra,2006,0.7375,37.5207,36.7832
+West Bengal,Sesamum,2019,0.854,2.4564,1.6024
+Haryana,Sugarcane,2014,72.15153846,2.1566,69.9949
+Himachal Pradesh,Garlic,2010,1.33,0.8983,0.4317
+Tamil Nadu,Maize,1999,1.688,0.6262,1.0618
+Karnataka,Groundnut,2002,0.5808,1.1774,0.5966
+Sikkim,Barley,2006,1.0525,0.5931,0.4594
+Odisha,Rice,1998,1.582666667,0.3334,1.2493
+Bihar,Coriander,2017,0.896538462,48.3707,47.4742
+Karnataka,Castor Seed,2014,0.616363636,1.2614,0.645
+West Bengal,Sesamum,2009,0.56,1.2184,0.6584
+Jharkhand,Rice,2006,1.274545455,0.7363,0.5383
+Uttar Pradesh,Linseed,2017,0.669361702,1.264,0.5946
+Uttar Pradesh,Ginger,2017,4.802,0.8125,3.9895
+Andhra Pradesh,Urad,2018,0.754615385,0.3577,0.3969
+Karnataka,Ginger,2011,3.161666667,6.3087,3.147
+Andhra Pradesh,Castor Seed,2019,0.7625,0.745,0.0175
+Chhattisgarh,Niger Seed,2018,0.2,1.5575,1.3575
+Andhra Pradesh,Dry Chillies,2011,3.100909091,0.535,2.5659
+Assam,Castor Seed,2019,0.632272727,0.8957,0.2634
+Uttar Pradesh,Turmeric,2019,1.305,0.4572,0.8478
+West Bengal,Moong(Green Gram),2003,0.597692308,1.4947,0.897
+Punjab,Rice,1997,3.476470588,20.3888,16.9123
+Uttarakhand,Other Oilseeds,2020,0.69,0.4253,0.2647
+Manipur,Sugarcane,2017,54.38111111,0.3285,54.0526
+Uttar Pradesh,Maize,2018,2.061333333,11.9442,9.8828
+Maharashtra,Other Kharif Pulses,2008,0.323548387,0.3322,0.0086
+Assam,Sesamum,1997,0.487391304,0.1127,0.3747
+Karnataka,Wheat,2005,0.880714286,0.2452,0.6355
+Karnataka,Groundnut,2006,0.9432,0.2119,0.7313
+Andhra Pradesh,Castor Seed,1998,0.266,45.2479,44.9819
+Uttarakhand,Rapeseed &Mustard,2013,0.698461538,0.754,0.0555
+Uttarakhand,Sunflower,2013,0.992,2.0356,1.0436
+Meghalaya,Rice,2016,2.359090909,2.0582,0.3009
+Tamil Nadu,Sugarcane,1998,136.0751852,0.7566,135.3186
+Assam,Cotton(Lint),2017,0.602777778,2.5351,1.9323
+Haryana,Masoor,2001,0.811333333,12.0705,11.2592
+Chhattisgarh,Sannhamp,2019,0.405714286,1.5978,1.1921
+Karnataka,Soyabean,2017,1.406,0.4266,0.9794
+West Bengal,Peas & Beans (Pulses),2010,0.91375,0.9312,0.0175
+Madhya Pradesh,Horse-Gram,2006,0.283846154,1.7933,1.5095
+Chhattisgarh,Moong(Green Gram),2006,0.241111111,2.7011,2.46
+Jammu And Kashmir,Barley,2009,0.26,0.9468,0.6868
+Uttarakhand,Masoor,2002,0.436923077,15.4962,15.0593
+Manipur,Wheat,2013,2.495,1.0553,1.4397
+Chhattisgarh,Cotton(Lint),2003,1.832,0.7435,1.0885
+Tripura,Peas & Beans (Pulses),2018,0.84,0.9048,0.0648
+Tamil Nadu,Urad,2003,0.412962963,28.0878,27.6748
+Jharkhand,Rapeseed &Mustard,2017,0.734583333,0.8585,0.1239
+Gujarat,Garlic,2006,5.95,4.271,1.679
+Assam,Gram,1997,0.465454545,0.4794,0.0139
+Kerala,Jowar,2002,0.5025,0.3208,0.1817
+Assam,Urad,2007,0.531111111,0.9381,0.407
+Haryana,Rice,2004,2.832777778,10.4369,7.6041
+Manipur,Soyabean,2017,0.911111111,3.5088,2.5977
+Chhattisgarh,Groundnut,2019,1.49,0.7273,0.7627
+Andhra Pradesh,Sweet Potato,2001,14.05764706,55.6284,41.5707
+Tamil Nadu,Small Millets,2015,1.206956522,0.6004,0.6066
+Maharashtra,Groundnut,2019,1.765625,1.2465,0.5191
+Uttarakhand,Potato,2002,19.99538462,1.5463,18.449
+Nagaland,Maize,2019,1.983333333,0.142,1.8413
+Karnataka,Ragi,2013,1.977857143,1.7882,0.1897
+West Bengal,Rapeseed &Mustard,2016,0.867727273,1.2494,0.3816
+Karnataka,Moong(Green Gram),2005,0.242173913,6.7339,6.4918
+Puducherry,Sweet Potato,2017,8.0,0.769,7.231
+Puducherry,Arecanut,2009,1.26,0.4687,0.7913
+Chhattisgarh,Sannhamp,2011,2.016086957,2.7411,0.725
+Karnataka,Rice,2010,2.668333333,0.3469,2.3214
+Haryana,Cotton(Lint),1998,0.748421053,0.1429,0.6055
+Tamil Nadu,Tobacco,2013,1.284166667,4.7572,3.473
+Andhra Pradesh,Onion,2001,12.74411765,6.1376,6.6065
+Manipur,Dry Chillies,2016,7.546666667,0.7257,6.8209
+Andhra Pradesh,Rice,2011,2.909090909,0.601,2.3081
+Kerala,Jowar,2006,0.593333333,0.1973,0.396
+Punjab,Bajra,2017,0.65,0.7157,0.0657
+Gujarat,Sugarcane,2002,67.23714286,2.9294,64.3077
+Chhattisgarh,Safflower,2007,0.26,1.6042,1.3442
+Meghalaya,Rapeseed &Mustard,2019,0.890909091,0.6345,0.2564
+Kerala,Jowar,2009,0.6675,8.9976,8.3301
+Andhra Pradesh,Groundnut,2001,0.83,5883.6329,5882.8029
+Assam,Rice,2002,1.076521739,0.3048,0.7717
+Puducherry,Bajra,2012,3.0,2.2332,0.7668
+Chhattisgarh,Horse-Gram,2003,0.324375,9.6499,9.3256
+Punjab,Gram,1997,0.844615385,2.5058,1.6611
+Madhya Pradesh,Bajra,2012,1.560344828,0.9116,0.6488
+Bihar,Linseed,2015,0.873333333,1.1035,0.2302
+Gujarat,Dry Chillies,2008,0.96,9.8592,8.8992
+Bihar,Rice,2004,1.437407407,1.0613,0.3761
+Gujarat,Other Cereals,2017,0.774615385,24.3419,23.5673
+Punjab,Cotton(Lint),1999,1.794,0.9249,0.8691
+Chhattisgarh,Tobacco,2019,0.72,0.8697,0.1497
+Puducherry,Arecanut,2017,1.5,58.3206,56.8206
+Andhra Pradesh,Onion,2004,14.4,26.4957,12.0957
+Bihar,Sunflower,2000,1.407586207,1.4561,0.0485
+Bihar,Other  Rabi Pulses,2011,1.104705882,0.6935,0.4112
+Maharashtra,Jowar,2018,0.718846154,1.1235,0.4046
+Nagaland,Tapioca,2017,20.26272727,2.3295,17.9332
+Telangana,Tobacco,2013,3.106666667,0.3902,2.7165
+Karnataka,Rapeseed &Mustard,2003,0.223529412,49.4847,49.2611
+Uttarakhand,Gram,2004,0.737272727,5.1501,4.4128
+Tamil Nadu,Potato,2007,17.018,1.5922,15.4258
+Odisha,Onion,2001,8.714333333,0.9287,7.7856
+Gujarat,Ragi,1997,0.96,0.4903,0.4697
+Himachal Pradesh,Coriander,2001,1.35125,0.0259,1.3253
+Odisha,Jute,2001,8.092222222,1.5003,6.5919
+Uttarakhand,Urad,2012,0.6275,33.2464,32.6189
+Jammu And Kashmir,Garlic,2015,0.83375,-0.1323,0.966
+Bihar,Potato,2007,8.115,2.3801,5.7349
+Goa,Rice,1999,2.38,1.1118,1.2682
+Meghalaya,Wheat,2002,1.455,1.5022,0.0472
+Bihar,Sweet Potato,2002,12.524,1.0458,11.4782
+Tamil Nadu,Dry Chillies,2019,0.919285714,1.9046,0.9853
+Haryana,Jowar,2009,0.003571429,2.025,2.0214
+Mizoram,Tobacco,2011,0.9125,1.2688,0.3563
+Mizoram,Maize,1999,1.15,11.4801,10.3301
+Arunachal Pradesh,Small Millets,2014,1.029411765,1.8259,0.7965
+West Bengal,Coconut,2009,12313.48667,0.7819,12312.7047
+Delhi,Other Kharif Pulses,2003,1.41,1.8985,0.4885
+Chhattisgarh,Rapeseed &Mustard,2015,0.541111111,2.2254,1.6842
+Nagaland,Ragi,2011,0.962857143,94.2037,93.2409
+Haryana,Groundnut,2012,1.058,1.1146,0.0566
+Odisha,Ragi,2019,0.5725,0.9944,0.4219
+Mizoram,Tapioca,2005,6.346666667,1.0905,5.2561
+Meghalaya,Tapioca,2016,7.550909091,0.6898,6.8612
+Uttar Pradesh,Onion,2006,11.64536232,0.9798,10.6656
+Jammu And Kashmir,Moong(Green Gram),2017,0.478571429,0.5585,0.08
+Nagaland,Groundnut,2016,1.02,1.8586,0.8386
+Andhra Pradesh,Maize,1998,4.245,74.6768,70.4318
+West Bengal,Bajra,2001,0.855,1.4627,0.6077
+Kerala,Cashewnut,2017,0.33,0.4671,0.1371
+Karnataka,Bajra,2018,1.112,0.2201,0.8919
+Madhya Pradesh,Sannhamp,2013,2.371794872,0.7571,1.6147
+Bihar,Rice,2016,2.571052632,1.4932,1.0779
+West Bengal,Maize,2009,3.632727273,0.8381,2.7947
+Madhya Pradesh,Arhar/Tur,2007,0.565,0.7481,0.1831
+Puducherry,Sesamum,2015,0.8,0.4416,0.3584
+Madhya Pradesh,Horse-Gram,2018,0.216666667,0.5691,0.3524
+Assam,Small Millets,2019,0.5792,4.6813,4.1021
+Karnataka,Coconut,2002,4165.087778,1.5842,4163.5035
+Puducherry,Ragi,2019,2.5,0.8844,1.6156
+Himachal Pradesh,Ragi,2018,0.9075,0.9119,0.0044
+Uttarakhand,Other Oilseeds,2015,0.568,0.5176,0.0504
+Andhra Pradesh,Castor Seed,2018,0.374285714,3.4305,3.0562
+Tamil Nadu,Cotton(Lint),2014,3.09962963,1.6932,1.4065
+Tripura,Cotton(Lint),2011,1.4275,0.4111,1.0164
+Tripura,Moong(Green Gram),2015,0.53875,28.6977,28.159
+Manipur,Wheat,2015,2.503333333,1.7296,0.7737
+Andhra Pradesh,Rice,2016,3.727692308,7.3552,3.6275
+Karnataka,Dry Chillies,2016,2.288461538,1.1053,1.1832
+Tamil Nadu,Tapioca,2018,34.88068966,6.646,28.2347
+Telangana,Tobacco,2019,3.037777778,0.4825,2.5553
+Tamil Nadu,Sunflower,2012,1.1364,0.5996,0.5368
+Uttarakhand,Bajra,2009,1.0,0.9685,0.0315
+Haryana,Peas & Beans (Pulses),2014,1.666666667,1.9145,0.2479
+Himachal Pradesh,Sugarcane,2001,4.411428571,0.2023,4.2092
+Andhra Pradesh,Castor Seed,2004,0.484444444,6733.2065,6732.722
+Kerala,Turmeric,2011,2.467142857,0.27,2.1971
+Tripura,Khesari,2018,0.652,0.7744,0.1224
+Andhra Pradesh,Cowpea(Lobia),2012,0.4,2.7999,2.3999
+Tamil Nadu,Gram,2007,0.5575,0.9697,0.4122
+Tamil Nadu,Ragi,2016,3.050833333,14.7812,11.7304
+Gujarat,Urad,2006,0.510833333,1.3737,0.8629
+West Bengal,Potato,2019,27.68363636,8.3191,19.3646
+Bihar,Rice,1999,1.700666667,0.5199,1.1808
+Karnataka,Coconut,2007,5079.793793,0.8374,5078.9564
+Bihar,Rapeseed &Mustard,2012,1.306486486,84.0564,82.7499
+Odisha,Rice,2000,0.733666667,0.3672,0.3665
+Assam,Sweet Potato,2014,5.173333333,2.0267,3.1466
+Karnataka,Ragi,2018,1.386470588,0.657,0.7295
+Mizoram,Moong(Green Gram),2001,1.05,0.8117,0.2383
+Uttarakhand,Maize,2001,1.1,0.661,0.439
+Bihar,Horse-Gram,2018,0.912666667,2.2275,1.3148
+Chhattisgarh,Turmeric,2009,0.757333333,0.8854,0.128
+Meghalaya,Mesta,2008,4.563333333,3.0039,1.5594
+Himachal Pradesh,Moong(Green Gram),2017,0.725714286,3.7867,3.061
+Maharashtra,Sunflower,2008,1.05,0.2845,0.7655
+Assam,Rapeseed &Mustard,1997,0.554782609,0.4284,0.1264
+Maharashtra,Small Millets,2013,0.434074074,0.4512,0.0172
+Meghalaya,Sesamum,2006,0.58,1.4513,0.8713
+Mizoram,Maize,2013,1.4325,5.7678,4.3353
+Uttarakhand,Masoor,2020,0.751538462,1.007,0.2555
+West Bengal,Castor Seed,2016,0.63,1.5436,0.9136
+Delhi,Potato,2010,311.02,2.3241,308.6959
+Jharkhand,Sugarcane,2009,41.7825,2.9491,38.8334
+Karnataka,Bajra,2012,0.986190476,46.0537,45.0675
+Chhattisgarh,Sannhamp,2014,0.3145,1.0835,0.769
+Bihar,Wheat,2001,1.977567568,1.0903,0.8873
+Andhra Pradesh,Small Millets,2001,0.732,0.5428,0.1892
+Tripura,Peas & Beans (Pulses),2016,0.86875,0.4227,0.4461
+Haryana,Other Oilseeds,2016,1.066666667,3.2491,2.1824
+Tamil Nadu,Tapioca,2014,35.751,5.1365,30.6145
+Andhra Pradesh,Castor Seed,2017,0.856,36.3786,35.5226
+Kerala,Banana,2000,7.457857143,0.9316,6.5263
+Puducherry,Bajra,2018,3.0,9.8972,6.8972
+Sikkim,Barley,2009,0.93,3.5875,2.6575
+Goa,Rice,1998,3.04,2.9869,0.0531
+Madhya Pradesh,Urad,2007,0.179411765,1.4913,1.3119
+Himachal Pradesh,Moth,2007,0.276666667,1.3963,1.1196
+Tripura,Rice,2017,3.1475,1.5838,1.5637
+Odisha,Onion,2000,7.385666667,1.7967,5.589
+Sikkim,Wheat,2016,1.046666667,3.3755,2.3288
+Odisha,Arhar/Tur,1997,0.202777778,1.2655,1.0628
+Karnataka,Tobacco,2018,0.853076923,0.48,0.373
+Arunachal Pradesh,Moong(Green Gram),2019,1.121904762,0.1225,0.9994
+Manipur,Maize,2015,2.287777778,1.9389,0.3489
+Punjab,Wheat,2017,5.013181818,2.3863,2.6269
+Karnataka,Tobacco,2012,0.662727273,0.7409,0.0781
+Sikkim,Potato,2003,4.455,1.3098,3.1452
+Gujarat,Castor Seed,1997,2.29625,0.3975,1.8987
+Andhra Pradesh,Banana,2006,26.19809524,1.2977,24.9004
+Karnataka,Small Millets,2003,0.546315789,1.8919,1.3456
+Assam,Maize,2002,0.606086957,0.4699,0.1362
+Mizoram,Maize,2001,1.6025,2.1693,0.5668
+Uttar Pradesh,Gram,2002,0.888695652,0.6418,0.2469
+Jammu And Kashmir,Urad,2018,0.368333333,0.639,0.2707
+Madhya Pradesh,Onion,2007,12.21604167,0.9949,11.2211
+Haryana,Bajra,2009,1.601428571,3.9643,2.3628
+West Bengal,Groundnut,2001,1.16625,1.7779,0.6116
+Nagaland,Mesta,2014,1.105454545,0.582,0.5234
+Madhya Pradesh,Gram,2009,0.9506,1.1646,0.214
+Manipur,Soyabean,2016,0.845555556,3.5729,2.7274
+Karnataka,Cardamom,2004,0.0575,13.0945,13.037
+West Bengal,Moong(Green Gram),2015,0.767,0.8867,0.1197
+Chhattisgarh,Linseed,2003,0.312666667,2.406,2.0933
+Tamil Nadu,Small Millets,2018,1.340555556,1.2541,0.0864
+Andhra Pradesh,Sunflower,1997,0.495263158,9.9177,9.4225
+Gujarat,Garlic,2010,5.24125,1.6312,3.61
+Madhya Pradesh,Other Kharif Pulses,2012,0.210833333,1.9435,1.7327
+Andhra Pradesh,Moong(Green Gram),2001,0.351,0.2045,0.1465
+Maharashtra,Linseed,2005,0.366,0.8474,0.4814
+Karnataka,Groundnut,1999,1.194166667,0.854,0.3402
+Chhattisgarh,Jowar,2015,0.923181818,0.8739,0.0492
+Sikkim,Barley,2012,0.98,1.9322,0.9522
+Tripura,Groundnut,2019,1.345,1.4943,0.1493
+Assam,Rapeseed &Mustard,2001,0.479130435,0.2559,0.2232
+Andhra Pradesh,Coriander,2015,0.396666667,0.8556,0.4589
+Maharashtra,Wheat,2000,1.197,0.7473,0.4497
+Bihar,Maize,2000,2.568571429,0.9297,1.6389
+Bihar,Groundnut,2002,0.491428571,1.1977,0.7063
+Gujarat,Urad,2013,0.58,0.4884,0.0916
+Himachal Pradesh,Potato,2011,11.144,0.6221,10.5219
+Nagaland,Maize,2019,1.982727273,0.6751,1.3077
+Andhra Pradesh,Rapeseed &Mustard,2002,0.302857143,0.5541,0.2512
+Karnataka,Jowar,2004,1.296190476,0.2563,1.0399
+Madhya Pradesh,Khesari,2008,0.672413793,0.2858,0.3866
+Chhattisgarh,Small Millets,2006,1.076111111,3.4217,2.3455
+Andhra Pradesh,Sannhamp,2019,0.0,0.5845,0.5845
+Himachal Pradesh,Other Kharif Pulses,2018,0.925714286,0.9272,0.0015
+Odisha,Wheat,2005,1.2124,1.819,0.6066
+Maharashtra,Ragi,2001,1.223333333,0.6241,0.5992
+Karnataka,Maize,2005,3.341304348,26.1231,22.7818
+Chhattisgarh,Khesari,2012,0.466818182,0.9863,0.5194
+Meghalaya,Wheat,1997,1.385,0.1857,1.1993
+Bihar,Bajra,2010,0.995,0.7385,0.2565
+Maharashtra,Sunflower,2012,0.409473684,0.2033,0.2061
+Odisha,Groundnut,2014,1.472857143,1.3769,0.0959
+Tripura,Rapeseed &Mustard,2018,0.83125,1.2134,0.3821
+Chhattisgarh,Other  Rabi Pulses,2005,0.305,0.5957,0.2907
+Kerala,Cotton(Lint),2008,1.3,0.4725,0.8275
+Maharashtra,Sunflower,2002,0.545416667,1.6741,1.1287
+Arunachal Pradesh,Other Kharif Pulses,2016,0.8725,0.4982,0.3743
+Haryana,Urad,1998,0.151,2.5098,2.3588
+Uttar Pradesh,Moong(Green Gram),2002,0.382741935,1.2673,0.8845
+Bihar,Tobacco,1998,0.816111111,0.7921,0.024
+Karnataka,Coriander,1997,0.121333333,1.9247,1.8034
+Mizoram,Other  Rabi Pulses,1998,1.98,0.752,1.228
+Puducherry,Groundnut,2007,1.51,0.9825,0.5275
+Tamil Nadu,Rapeseed &Mustard,2017,0.08,5.8271,5.7471
+Andhra Pradesh,Moong(Green Gram),2001,0.408636364,0.2741,0.1346
+Bihar,Sugarcane,1999,36.62083333,4.2496,32.3712
+Gujarat,Wheat,2003,2.68875,2.2419,0.4469
+Karnataka,Tapioca,2014,9.176666667,0.4346,8.7421
+Maharashtra,Jowar,2007,1.378846154,0.9594,0.4195
+Tamil Nadu,Moong(Green Gram),2011,0.600344828,0.8442,0.2439
+Odisha,Moong(Green Gram),2018,0.405555556,0.8567,0.4512
+Gujarat,Tobacco,1997,1.6025,0.2711,1.3314
+Gujarat,Onion,2012,23.321,6.5612,16.7598
+Assam,Jute,2011,9.125555556,3.0262,6.0994
+Tamil Nadu,Sweet Potato,2016,9.951052632,0.5922,9.3589
+Himachal Pradesh,Dry Chillies,2019,0.484,1.8613,1.3773
+Maharashtra,Sunflower,2005,0.547391304,0.3739,0.1735
+Telangana,Masoor,2015,0.35,2.3114,1.9614
+Uttar Pradesh,Potato,2004,20.40014286,0.1566,20.2435
+Sikkim,Small Millets,2013,0.9975,1.7155,0.718
+Maharashtra,Ragi,2008,0.921666667,0.8609,0.0607
+West Bengal,Small Millets,2019,0.686666667,1.5158,0.8292
+Chhattisgarh,Moong(Green Gram),2009,0.204,0.555,0.351
+Odisha,Jute,2016,1.741666667,1.7115,0.0302
+Puducherry,Urad,2019,0.723333333,0.8975,0.1742
+West Bengal,Castor Seed,1997,0.07,0.7382,0.6682
+Nagaland,Peas & Beans (Pulses),2015,1.1,1.7588,0.6588
+Madhya Pradesh,Arhar/Tur,2010,0.3098,0.7374,0.4276
+Karnataka,Dry Chillies,2019,1.992352941,6.4913,4.499
+Manipur,Potato,2015,8.488888889,12.7139,4.225
+Madhya Pradesh,Wheat,2007,1.548958333,0.3009,1.2481
+Meghalaya,Arhar/Tur,2000,0.78,2.0432,1.2632
+Uttar Pradesh,Moong(Green Gram),2017,0.400655738,2.4308,2.0302
+Gujarat,Bajra,2008,1.25952381,0.3811,0.8785
+Uttar Pradesh,Other Kharif Pulses,2006,0.543857143,1.9044,1.3606
+Uttar Pradesh,Sannhamp,2009,0.1790625,10.487,10.308
+Bihar,Maize,2015,3.562972973,0.7795,2.7835
+Tamil Nadu,Sunflower,1998,1.02875,1.5484,0.5197
+Assam,Ginger,2008,6.942592593,0.5159,6.4267
+Arunachal Pradesh,Peas & Beans (Pulses),2019,1.056956522,2.1311,1.0741
+Kerala,Groundnut,2013,1.22,0.6727,0.5473
+Gujarat,Garlic,2000,4.431111111,0.5862,3.8449
+Maharashtra,Rapeseed &Mustard,2009,0.493,0.4629,0.0301
+Uttar Pradesh,Tobacco,2015,4.409473684,1.2968,3.1127
+Chhattisgarh,Bajra,2000,0.473333333,0.8901,0.4168
+Puducherry,Cotton(Lint),2001,5.23,0.877,4.353
+Assam,Sugarcane,1999,40.43478261,0.828,39.6067
+Uttarakhand,Onion,2007,5.836923077,8.8064,2.9695
+West Bengal,Groundnut,2001,1.385,0.9507,0.4343
+Chhattisgarh,Niger Seed,2005,0.163571429,1.7886,1.6251
+Punjab,Maize,2002,2.083333333,0.7725,1.3108
+Jammu And Kashmir,Bajra,2016,0.475,0.8674,0.3924
+Karnataka,Potato,2014,15.352,1.1899,14.1621
+Mizoram,Rice,2007,0.2625,7.5987,7.3362
+Assam,Small Millets,2003,0.506956522,0.2157,0.2912
+Gujarat,Jowar,2013,1.19,5.6982,4.5082
+Tripura,Rice,2012,2.78,0.487,2.293
+Manipur,Rapeseed &Mustard,2012,0.836666667,2.3652,1.5285
+Tamil Nadu,Castor Seed,1999,0.351666667,1.4935,1.1418
+Odisha,Rice,2010,2.1024,1.2743,0.8281
+Karnataka,Sunflower,2017,1.3175,0.6975,0.62
+Arunachal Pradesh,Dry Chillies,2007,2.26625,0.4378,1.8284
+Tamil Nadu,Cowpea(Lobia),2018,0.8475,10.9399,10.0924
+Kerala,Tobacco,2000,5.57,0.7714,4.7986
+Uttar Pradesh,Soyabean,2015,0.1775,1.0261,0.8486
+Karnataka,Sweet Potato,2014,16.24142857,0.5085,15.7329
+Assam,Rapeseed &Mustard,2016,0.623703704,0.254,0.3697
+Assam,Sugarcane,2007,36.67259259,16.7827,19.8899
+Jammu And Kashmir,Small Millets,2018,0.75,0.9343,0.1843
+Madhya Pradesh,Other  Rabi Pulses,2019,0.758636364,0.5958,0.1628
+Gujarat,Ragi,2007,0.9175,1.8962,0.9787
+Jharkhand,Castor Seed,2019,0.525,0.7293,0.2043
+Tamil Nadu,Dry Chillies,2014,0.811935484,0.624,0.188
+Telangana,Dry Chillies,2018,6.026666667,22.445,16.4183
+Assam,Other  Rabi Pulses,2005,0.533703704,0.4989,0.0348
+Maharashtra,Jowar,2006,1.118846154,1.1404,0.0216
+Karnataka,Onion,2012,5.5388,0.542,4.9968
+Mizoram,Cotton(Lint),1999,3.726666667,1.0245,2.7021
+Assam,Arecanut,2012,1.557037037,5.9142,4.3572
+Madhya Pradesh,Niger Seed,2004,0.227307692,5.5096,5.2823
+Uttar Pradesh,Sweet Potato,2019,11.75044118,0.2503,11.5001
+Karnataka,Groundnut,2011,0.968928571,0.6609,0.3081
+Delhi,Barley,2011,2.95,0.4463,2.5037
+Sikkim,Small Millets,2002,0.825,2.3457,1.5207
+Mizoram,Rapeseed &Mustard,1999,1.015,1.2493,0.2343
+Maharashtra,Linseed,2019,0.313333333,0.7816,0.4683
+Puducherry,Turmeric,2019,15.0,1.0032,13.9968
+Uttar Pradesh,Soyabean,2014,0.734615385,1.1535,0.4189
+Bihar,Urad,2016,0.904137931,11233.6698,11232.7657
+Delhi,Rice,2018,2.88,0.3309,2.5491
+Chhattisgarh,Bajra,2016,22.46304348,0.2864,22.1766
+Jammu And Kashmir,Other Oilseeds,2015,0.78,9.1154,8.3354
+Odisha,Moong(Green Gram),2017,0.444814815,1.0733,0.6285
+Haryana,Arhar/Tur,2018,1.104210526,6.9666,5.8624
+Maharashtra,Tobacco,2017,1.28,2.0458,0.7658
+Manipur,Onion,2004,2.094,2.8335,0.7395
+Andhra Pradesh,Banana,2008,26.21611111,0.1171,26.099
+Gujarat,Other Kharif Pulses,2017,0.641428571,1.8472,1.2057
+Tamil Nadu,Ragi,2009,2.344642857,5.0266,2.6819
+West Bengal,Maize,2007,2.845294118,0.586,2.2593
+Uttar Pradesh,Rice,2015,2.295,2.6049,0.3099
+Uttar Pradesh,Potato,1998,21.38225,0.7773,20.605
+Telangana,Soyabean,2015,1.055,1.3278,0.2728
+Uttar Pradesh,Turmeric,2014,2.855135135,2.6146,0.2406
+Uttar Pradesh,Coriander,2016,0.533283582,1.8915,1.3582
+Uttarakhand,Masoor,2012,0.713076923,0.6978,0.0152
+Mizoram,Cotton(Lint),2009,0.653333333,0.1764,0.4769
+Andhra Pradesh,Gram,1998,1.0,0.6462,0.3538
+Goa,Other  Rabi Pulses,1997,0.78,0.7573,0.0227
+Uttarakhand,Urad,2012,0.751538462,1.0652,0.3137
+West Bengal,Moong(Green Gram),2013,0.804705882,5.8931,5.0884
+Chhattisgarh,Cotton(Lint),2010,1.655,0.4537,1.2013
+Sikkim,Wheat,2018,1.04,10.5846,9.5446
+West Bengal,Barley,1999,0.776666667,1.1246,0.3479
+Arunachal Pradesh,Wheat,2009,1.59,2.7767,1.1867
+Tamil Nadu,Cotton(Lint),2011,3.036923077,0.2678,2.7691
+Mizoram,Rice,2014,2.063333333,14.9874,12.9241
+Puducherry,Moong(Green Gram),2009,0.5,7.0938,6.5938
+Assam,Arecanut,2018,0.727407407,0.8421,0.1147
+Jammu And Kashmir,Jowar,2005,0.483333333,2.1049,1.6216
+Gujarat,Ragi,2011,0.86,0.66,0.2
+Jharkhand,Rice,2002,1.062222222,1.5213,0.4591
+Karnataka,Castor Seed,2010,0.865652174,0.3361,0.5296
+West Bengal,Khesari,2004,0.838823529,3.5944,2.7556
+Odisha,Ragi,1997,0.488125,0.3127,0.1754
+Manipur,Soyabean,2011,0.891111111,1.0289,0.1378
+Arunachal Pradesh,Maize,2015,1.687,0.8798,0.8072
+Tripura,Groundnut,2014,1.0075,0.7068,0.3007
+Telangana,Potato,2017,7.94,1.8488,6.0912
+Madhya Pradesh,Rapeseed &Mustard,2015,0.935238095,0.68,0.2552
+Madhya Pradesh,Jowar,2017,2.2274,0.1315,2.0959
+Chhattisgarh,Ginger,2002,1.057333333,0.5448,0.5126
+Mizoram,Rice,2018,1.215,0.8094,0.4056
+Karnataka,Coconut,1998,4692.261111,1.3113,4690.9498
+Nagaland,Groundnut,2019,1.045454545,0.4678,0.5776
+Arunachal Pradesh,Ginger,2014,6.729411765,0.4093,6.3201
+Tripura,Urad,2006,0.565,1.8322,1.2672
+Andhra Pradesh,Ginger,2013,5.35,0.6905,4.6595
+Haryana,Sweet Potato,2009,13.7,2.7019,10.9981
+Himachal Pradesh,Horse-Gram,2010,0.554,0.6433,0.0893
+Bihar,Niger Seed,1998,0.6045,0.8155,0.211
+Andhra Pradesh,Coconut,2019,16935.05846,0.5832,16934.4752
+Chhattisgarh,Niger Seed,2004,0.161538462,1.7447,1.5831
+Nagaland,Castor Seed,2013,0.621111111,0.301,0.3201
+Punjab,Cotton(Lint),2008,4.371818182,3.4191,0.9527
+Meghalaya,Rice,2016,2.552727273,0.7579,1.7948
+Odisha,Bajra,2000,0.564,2.5211,1.9571
+Andhra Pradesh,Tapioca,2018,12.895,0.5643,12.3307
+West Bengal,Potato,2000,22.39388889,0.3062,22.0877
+Karnataka,Jowar,2005,0.714761905,1.5065,0.7917
+Bihar,Sesamum,2013,0.894137931,10.4654,9.5712
+Nagaland,Sunflower,2015,0.788333333,1.5491,0.7608
+Punjab,Urad,2007,0.486666667,2.1778,1.6911
+Tamil Nadu,Sunflower,2016,0.838947368,15.0599,14.2209
+Andhra Pradesh,Bajra,2012,1.4,1.852,0.452
+Kerala,Turmeric,2005,2.211428571,1.0056,1.2059
+Tamil Nadu,Gram,2009,0.523,1.9633,1.4403
+Karnataka,Ragi,2006,1.996153846,0.8516,1.1446
+Karnataka,Small Millets,2007,0.465238095,34.6485,34.1833
+Madhya Pradesh,Masoor,2017,1.008888889,0.3527,0.6562
+Nagaland,Sweet Potato,2015,8.504545455,1.8628,6.6417
+Uttar Pradesh,Sugarcane,1998,51.80960526,1.2948,50.5148
+Jammu And Kashmir,Onion,2012,0.94,1.252,0.312
+Nagaland,Other  Rabi Pulses,2006,1.2025,0.8852,0.3173
+Bihar,Barley,2012,1.464666667,0.8384,0.6263
+Madhya Pradesh,Barley,2013,2.11,1.4555,0.6545
+Meghalaya,Sesamum,2008,0.658333333,1.1953,0.5369
+Andhra Pradesh,Rice,2018,3.699230769,5702.0525,5698.3533
+Telangana,Bajra,2018,0.25,0.3508,0.1008
+West Bengal,Wheat,2012,2.555,1.7337,0.8213
+Maharashtra,Sunflower,1998,0.839047619,7.3893,6.5503
+Haryana,Maize,1999,0.812631579,0.2615,0.5512
+Bihar,Barley,2005,0.989473684,2.5323,1.5428
+Himachal Pradesh,Soyabean,2000,0.912857143,1.7131,0.8003
+Karnataka,Urad,2003,0.224444444,1.0945,0.87
+West Bengal,Horse-Gram,2009,0.555,0.9268,0.3718
+Bihar,Sannhamp,2004,0.832962963,0.7983,0.0346
+Assam,Peas & Beans (Pulses),2014,0.918888889,25.6416,24.7227
+Gujarat,Jowar,2005,0.98,0.7129,0.2671
+Andhra Pradesh,Rapeseed &Mustard,2018,0.25,0.5324,0.2824
+Assam,Arecanut,1998,0.784347826,1.5459,0.7616
+Nagaland,Arhar/Tur,2014,0.883636364,0.9865,0.1028
+Karnataka,Mesta,2013,1.33,3.4055,2.0755
+Bihar,Moong(Green Gram),2009,0.677058824,5.6371,4.96
+West Bengal,Arecanut,2000,1.84,12.6014,10.7614
+Gujarat,Sesamum,2018,0.5156,3.1537,2.6381
+Tamil Nadu,Coriander,2000,0.2365,0.6714,0.4349
+Odisha,Linseed,2019,0.519230769,2.5265,2.0073
+Chhattisgarh,Sannhamp,2002,0.2975,0.4893,0.1918
+Andhra Pradesh,Bajra,1998,0.988235294,813.2643,812.2761
+Nagaland,Linseed,2015,0.805454545,0.9449,0.1395
+Assam,Moong(Green Gram),2009,0.447037037,0.8812,0.4341
+Madhya Pradesh,Sunflower,1999,0.390857143,1.2784,0.8875
+Madhya Pradesh,Castor Seed,2002,0.338947368,1.6677,1.3288
+Madhya Pradesh,Bajra,2013,1.1265625,0.765,0.3615
+Odisha,Groundnut,1998,0.742608696,2.606,1.8634
+Andhra Pradesh,Urad,2003,0.408,0.586,0.178
+Assam,Onion,2014,3.382592593,2.1209,1.2617
+Assam,Turmeric,2019,1.284074074,0.9974,0.2867
+Uttarakhand,Other Kharif Pulses,2001,0.58,0.8615,0.2815
+Mizoram,Moong(Green Gram),2001,0.69,1.7835,1.0935
+Maharashtra,Gram,1998,0.615714286,0.7426,0.1269
+Jammu And Kashmir,Ginger,2012,1.315,0.81,0.505
+West Bengal,Moth,2015,0.88,1.5074,0.6274
+Karnataka,Horse-Gram,2000,0.63625,0.5078,0.1284
+Kerala,Ginger,2003,2.874285714,1.3775,1.4967
+Himachal Pradesh,Horse-Gram,2005,0.381,6.185,5.804
+Karnataka,Maize,1999,2.7368,0.7364,2.0004
+Sikkim,Wheat,2007,1.0,1.8804,0.8804
+Bihar,Rice,2003,1.456315789,7.2732,5.8169
+Gujarat,Sesamum,2019,0.507931034,1.1563,0.6483
+Karnataka,Urad,2006,0.164285714,1.4879,1.3236
+Andhra Pradesh,Cowpea(Lobia),2014,0.4125,1.3157,0.9032
+Andhra Pradesh,Wheat,2009,0.95,1.1387,0.1887
+Jammu And Kashmir,Gram,2010,0.55,0.4776,0.0724
+Manipur,Peas & Beans (Pulses),2009,0.82,1.3514,0.5314
+Maharashtra,Sesamum,2006,0.315151515,0.6261,0.311
+Arunachal Pradesh,Masoor,2017,0.581,2.512,1.931
+Nagaland,Sunflower,2005,0.73,0.4638,0.2662
+Uttar Pradesh,Wheat,2011,3.253333333,1.3732,1.8801
+Manipur,Banana,2005,12.8775,0.9751,11.9024
+Andhra Pradesh,Other  Rabi Pulses,2008,1.066666667,0.511,0.5557
+Odisha,Wheat,2008,1.3836,0.8337,0.5499
+Jammu And Kashmir,Other  Rabi Pulses,2003,0.5,1.077,0.577
+West Bengal,Moong(Green Gram),2013,0.733,1.9234,1.1904
+West Bengal,Rice,2017,2.45,1.2215,1.2285
+Tamil Nadu,Coconut,2005,11777.93172,0.8673,11777.0644
+Puducherry,Cotton(Lint),2013,0.87,0.938,0.068
+Manipur,Banana,1998,12.894,0.403,12.491
+Uttarakhand,Moong(Green Gram),2003,0.305,3.2022,2.8972
+Tamil Nadu,Garlic,2000,5.74,0.7029,5.0371
+Punjab,Guar Seed,2010,0.924,0.3406,0.5834
+Karnataka,Gram,2002,0.473181818,0.89,0.4168
+Uttar Pradesh,Maize,2012,1.849677419,1.4387,0.411
+Uttar Pradesh,Moong(Green Gram),2017,0.653220339,4.3243,3.6711
+Puducherry,Rice,2016,3.24,0.9942,2.2458
+Puducherry,Sesamum,2011,0.67,2.5339,1.8639
+Madhya Pradesh,Jowar,2005,1.114375,2.5319,1.4175
+Meghalaya,Banana,2016,10.72545455,1.2873,9.4381
+Gujarat,Potato,2002,20.24333333,0.5556,19.6878
+Meghalaya,Jute,2017,9.934,0.7176,9.2164
+Odisha,Sunflower,2001,0.568,0.8909,0.3229
+Gujarat,Garlic,2013,6.124285714,1.0401,5.0842
+Uttarakhand,Tobacco,2017,2.0,0.8078,1.1922
+Himachal Pradesh,Masoor,2006,0.696363636,1.1113,0.4149
+Himachal Pradesh,Rice,2006,1.750909091,0.6017,1.1492
+Andhra Pradesh,Jowar,2004,0.863636364,0.5351,0.3286
+Assam,Ginger,2016,8.37,0.4828,7.8872
+Karnataka,Cowpea(Lobia),2012,0.366956522,1.9188,1.5518
+Tripura,Gram,2008,1.02,0.8018,0.2182
+West Bengal,Rice,2019,2.771363636,0.3297,2.4416
+Karnataka,Horse-Gram,2002,0.426666667,1.091,0.6643
+Goa,Other Kharif Pulses,1997,0.33,0.5571,0.2271
+Andhra Pradesh,Wheat,2002,1.09,0.3515,0.7385
+Andhra Pradesh,Potato,2005,8.895,0.8587,8.0363
+Punjab,Bajra,2012,1.0,6.6364,5.6364
+Tamil Nadu,Maize,1998,1.606666667,0.6316,0.975
+Uttarakhand,Masoor,2017,0.657692308,23.8075,23.1498
+Telangana,Other  Rabi Pulses,2013,1.315,1.0971,0.2179
+Chhattisgarh,Khesari,2008,0.373125,0.9476,0.5745
+Telangana,Jowar,2016,1.1768,1.042,0.1348
+Jammu And Kashmir,Other Cereals,2010,0.503333333,1.2074,0.7041
+Madhya Pradesh,Small Millets,2013,0.487272727,1.0687,0.5814
+Tamil Nadu,Niger Seed,2005,0.0,0.909,0.909
+Andhra Pradesh,Small Millets,2004,0.502,0.6828,0.1808
+Karnataka,Arecanut,1997,1.293571429,0.7103,0.5832
+Kerala,Sesamum,2003,0.245555556,1.0472,0.8017
+Himachal Pradesh,Turmeric,2005,0.587142857,4.1288,3.5417
+Mizoram,Rice,2019,2.2025,0.8715,1.331
+Karnataka,Maize,2019,3.466785714,0.5755,2.8913
+Assam,Linseed,2000,0.505238095,4.9076,4.4023
+Bihar,Safflower,2007,0.832857143,1.7293,0.8964
+Andhra Pradesh,Sugarcane,2000,73.8955,0.4432,73.4523
+Jammu And Kashmir,Peas & Beans (Pulses),2003,0.6,2.0296,1.4296
+Mizoram,Urad,2001,1.02,1.1035,0.0835
+Uttar Pradesh,Tobacco,2013,3.04625,0.1609,2.8853
+Karnataka,Potato,2008,15.515,1.7702,13.7448
+Maharashtra,Moong(Green Gram),2010,0.68125,1.1965,0.5153
+Chhattisgarh,Onion,2012,3.120416667,5.18,2.0596
+Madhya Pradesh,Groundnut,2017,1.668461538,0.9917,0.6768
+Jharkhand,Gram,2014,0.883333333,0.4432,0.4401
+Manipur,Rice,2006,2.276666667,1.327,0.9497
+Uttarakhand,Other Oilseeds,2016,0.743333333,0.3511,0.3922
+Uttar Pradesh,Masoor,2010,0.771388889,1.1861,0.4147
+Chhattisgarh,Mesta,2002,1.867142857,5.9323,4.0651
+Mizoram,Other Kharif Pulses,1998,1.5825,3.8104,2.2279
+Chhattisgarh,Horse-Gram,2002,0.258333333,12.5384,12.28
+Tamil Nadu,Banana,2000,29.60107143,5.4439,24.1572
+Madhya Pradesh,Soyabean,2001,0.862222222,0.9484,0.0862
+Punjab,Moong(Green Gram),2002,0.703846154,1.0656,0.3617
+Andhra Pradesh,Moong(Green Gram),2014,0.807692308,0.4041,0.4036
+Karnataka,Rice,2016,2.529666667,1.6413,0.8884
+Jammu And Kashmir,Bajra,2002,0.605,0.8854,0.2804
+Assam,Mesta,2005,4.650434783,2.3912,2.2593
+Uttar Pradesh,Masoor,1998,0.7265,0.2498,0.4767
+Uttar Pradesh,Maize,2015,1.640133333,0.7502,0.89
+Mizoram,Maize,1998,1.74,1.0907,0.6493
+Andhra Pradesh,Coconut,2016,13934.1225,0.4465,13933.676
+Tamil Nadu,Maize,2006,4.483076923,0.9657,3.5174
+Himachal Pradesh,Sugarcane,2018,17.335,0.9164,16.4186
+Bihar,Groundnut,2008,0.495,2.3985,1.9035
+Karnataka,Potato,2014,6.655555556,0.3131,6.3424
+Odisha,Urad,2007,0.222916667,1.4013,1.1784
+Chhattisgarh,Small Millets,2000,0.146875,0.4607,0.3138
+Karnataka,Turmeric,2005,5.556363636,0.4935,5.0629
+Bihar,Tobacco,2010,1.802727273,1.0779,0.7248
+West Bengal,Tobacco,2003,0.718,0.3769,0.3411
+Manipur,Moong(Green Gram),2012,0.914444444,1.2413,0.3268
+Karnataka,Rapeseed &Mustard,2010,0.323888889,0.7398,0.4159
+Assam,Sugarcane,2013,36.24925926,2.2507,33.9985
+Punjab,Bajra,2002,0.9,0.9596,0.0596
+Delhi,Gram,2013,1.41,1.6482,0.2382
+Haryana,Sweet Potato,1998,14.696,1.7957,12.9003
+Kerala,Rice,2014,2.801428571,15.1478,12.3463
+Haryana,Cotton(Lint),2000,1.161052632,0.2307,0.9303
+West Bengal,Rapeseed &Mustard,2011,0.775555556,0.2426,0.5329
+Tripura,Urad,2005,0.62,0.9032,0.2832
+Punjab,Groundnut,2015,1.9,0.2103,1.6897
+West Bengal,Coconut,1998,12448.06222,1.643,12446.4192
+Kerala,Arhar/Tur,2013,1.512,1.8421,0.3301
+Telangana,Turmeric,2018,6.31,2.6012,3.7088
+Karnataka,Cashewnut,2014,0.836190476,0.587,0.2492
+Haryana,Horse-Gram,2005,0.121666667,6.5553,6.4337
+West Bengal,Niger Seed,2017,0.644285714,1.3097,0.6655
+Puducherry,Onion,2012,18.0,0.2817,17.7183
+Uttar Pradesh,Linseed,2013,0.397111111,2.0175,1.6204
+Karnataka,Bajra,2009,0.945,0.4772,0.4678
+Delhi,Bajra,2001,1.95,1.6876,0.2624
+Andhra Pradesh,Horse-Gram,2006,0.435,4.3941,3.9591
+Bihar,Ginger,2017,1.86375,0.5055,1.3583
+Andhra Pradesh,Jowar,2018,0.206363636,1.6751,1.4687
+Chhattisgarh,Gram,2012,1.114615385,1.1209,0.0062
+Odisha,Sesamum,2013,0.25,0.642,0.392
+Meghalaya,Gram,1997,0.613333333,1.5788,0.9654
+Tripura,Rice,2002,2.255,1.972,0.283
+Odisha,Gram,2001,0.514642857,1.1052,0.5906
+Haryana,Sannhamp,2012,0.3525,2.4459,2.0934
+Puducherry,Tapioca,2007,26.9,0.7161,26.1839
+Gujarat,Bajra,2001,1.341176471,0.8587,0.4825
+Meghalaya,Rice,2012,2.118571429,8.6728,6.5542
+West Bengal,Peas & Beans (Pulses),2008,0.695333333,0.6363,0.0591
+Karnataka,Black Pepper,2000,2.263636364,0.3443,1.9193
+Bihar,Masoor,2019,0.773421053,11.3913,10.6179
+Andhra Pradesh,Gram,2014,1.636153846,1.1928,0.4434
+Maharashtra,Ragi,2018,1.000833333,0.4267,0.5742
+Odisha,Rice,2013,1.2972,0.702,0.5952
+Chhattisgarh,Coriander,2008,0.580588235,1.5464,0.9658
+Uttar Pradesh,Garlic,2005,4.375833333,0.1056,4.2702
+Bihar,Arhar/Tur,2012,1.926216216,0.7014,1.2248
+Gujarat,Sesamum,2015,0.471818182,1.3004,0.8286
+Uttar Pradesh,Arhar/Tur,2000,1.098115942,10.0407,8.9426
+Assam,Dry Chillies,2016,0.803333333,0.6437,0.1596
+Telangana,Arhar/Tur,2015,0.5225,0.5775,0.055
+Bihar,Onion,2008,8.775714286,1.4599,7.3158
+Gujarat,Arhar/Tur,2018,1.250333333,1.0356,0.2148
+Kerala,Groundnut,2018,1.28,0.5717,0.7083
+Manipur,Other Kharif Pulses,2005,0.581428571,1.3664,0.785
+Himachal Pradesh,Horse-Gram,2018,0.549,34.8145,34.2655
+Assam,Rice,2016,1.405185185,0.5015,0.9037
+Gujarat,Jowar,2016,1.618333333,0.9136,0.7047
+Goa,Rice,2017,2.855,0.5946,2.2604
+Gujarat,Bajra,2006,0.868571429,0.1048,0.7637
+Nagaland,Peas & Beans (Pulses),2000,0.66,60.2971,59.6371
+Kerala,Coconut,1997,5376.054286,29.9025,5346.1518
+Punjab,Sesamum,2000,0.282142857,1.5477,1.2656
+Bihar,Potato,2008,7.518157895,0.3322,7.186
+Jharkhand,Maize,2017,2.102916667,0.5881,1.5149
+Tamil Nadu,Maize,2013,5.431724138,0.9493,4.4824
+Delhi,Sugarcane,2013,75.33,0.7552,74.5748
+Odisha,Ragi,2019,0.613333333,1.1588,0.5454
+Kerala,Arecanut,2019,0.674285714,0.9799,0.3057
+Assam,Sweet Potato,2002,3.405652174,52.1821,48.7765
+Gujarat,Onion,2014,26.506,0.5131,25.9929
+Uttarakhand,Potato,2016,11.89615385,0.3667,11.5294
+Himachal Pradesh,Arhar/Tur,2017,0.5,18.3616,17.8616
+Meghalaya,Linseed,2015,0.6,3.8877,3.2877
+Karnataka,Urad,2012,0.609090909,0.465,0.1441
+Karnataka,Sugarcane,2014,92.69038462,3.1051,89.5852
+Odisha,Ragi,2017,0.635,2.128,1.493
+Tamil Nadu,Banana,2019,42.7084375,2.4126,40.2958
+Chhattisgarh,Horse-Gram,2005,0.279166667,1.2797,1.0006
+Kerala,Rice,2003,1.960714286,1.4727,0.488
+Haryana,Ginger,2017,7.713333333,0.8197,6.8936
+Nagaland,Groundnut,2002,1.33875,1.0512,0.2875
+Mizoram,Soyabean,2015,1.43625,3.5712,2.135
+Andhra Pradesh,Urad,2014,1.113076923,2.1144,1.0013
+Madhya Pradesh,Peas & Beans (Pulses),2016,0.9696,3.1433,2.1737
+Mizoram,Other Oilseeds,2007,0.2225,0.6345,0.412
+Maharashtra,Maize,2008,1.381,0.3243,1.0567
+Puducherry,Rice,2019,3.883333333,1.3599,2.5234
+Punjab,Cotton(Lint),2004,3.638888889,2.6473,0.9916
+Uttar Pradesh,Potato,2005,22.26442857,0.9414,21.323
+West Bengal,Urad,2014,0.890909091,0.3404,0.5506
+Nagaland,Barley,2004,1.58125,0.4346,1.1467
+Uttarakhand,Moong(Green Gram),2001,0.3425,2.4645,2.122
+Bihar,Barley,2002,1.154285714,1.9088,0.7545
+Meghalaya,Banana,2012,10.55571429,0.4322,10.1236
+Assam,Mesta,2004,4.660952381,0.9485,3.7124
+West Bengal,Other  Rabi Pulses,2013,0.4775,1.6287,1.1512
+West Bengal,Niger Seed,1997,0.698888889,7.0413,6.3424
+Bihar,Urad,2013,0.918387097,29.4445,28.5262
+Andhra Pradesh,Sesamum,2002,0.128571429,2.1862,2.0577
+Gujarat,Maize,2012,1.715,1.3242,0.3908
+Odisha,Castor Seed,2004,0.461071429,0.9247,0.4636
+Karnataka,Small Millets,2009,0.4905,2.0283,1.5378
+Andhra Pradesh,Sweet Potato,2017,12.68571429,5.6236,7.0621
+Gujarat,Onion,2011,24.66956522,0.731,23.9385
+Uttarakhand,Peas & Beans (Pulses),2015,0.736923077,0.7826,0.0457
+Kerala,Garlic,2018,4.96,2.0314,2.9286
+Jammu And Kashmir,Turmeric,2012,1.0575,1.5319,0.4744
+Bihar,Maize,2018,2.154375,0.8527,1.3017
+Chhattisgarh,Linseed,2010,0.255,0.9555,0.7005
+Karnataka,Linseed,2003,0.067142857,0.8203,0.7531
+Meghalaya,Tobacco,2011,0.7575,-0.0196,0.7771
+Odisha,Maize,1997,0.9925,0.7496,0.2429
+Maharashtra,Rice,2006,2.176,1.2646,0.9114
+Karnataka,Sweet Potato,2007,6.37625,0.4904,5.8859
+Jammu And Kashmir,Turmeric,2017,1.006666667,0.8111,0.1956
+Punjab,Urad,1999,0.402,1.3274,0.9254
+Andhra Pradesh,Wheat,2016,2.155,0.2059,1.9491
+Maharashtra,Sunflower,2018,0.113571429,0.3755,0.2619
+Odisha,Urad,2004,0.230344828,0.615,0.3846
+Uttar Pradesh,Groundnut,2016,0.933898305,0.9406,0.0067
+Goa,Coconut,2002,4867.56,0.3467,4867.2133
+Tripura,Soyabean,2015,0.87625,0.4625,0.4137
+Karnataka,Urad,2009,0.153181818,0.573,0.4199
+Andhra Pradesh,Soyabean,2004,1.235555556,0.7741,0.4615
+Bihar,Masoor,2013,1.156578947,0.8419,0.3147
+Andhra Pradesh,Coconut,2013,13712.57308,3.0359,13709.5372
+Meghalaya,Jute,2018,9.938,0.5354,9.4026
+Gujarat,Garlic,2002,5.413076923,22.6276,17.2145
+Jharkhand,Arhar/Tur,2010,1.330833333,1.1086,0.2223
+Andhra Pradesh,Sunflower,2015,0.9525,0.1843,0.7682
+Uttar Pradesh,Rice,2019,2.823466667,0.8752,1.9483
+Andhra Pradesh,Coconut,2001,9057.671111,0.7234,9056.9477
+Chhattisgarh,Moong(Green Gram),2002,0.21125,0.2369,0.0257
+Andhra Pradesh,Cotton(Lint),2003,2.137619048,5.694,3.5564
+Assam,Turmeric,2004,0.722173913,1.1902,0.468
+West Bengal,Sesamum,2007,0.640769231,2.6527,2.012
+Gujarat,Potato,2009,18.8975,2.8163,16.0812
+Telangana,Groundnut,2013,1.25875,1.0514,0.2073
+Meghalaya,Banana,1997,11.20714286,21.9374,10.7303
+West Bengal,Niger Seed,1999,0.3875,21.8132,21.4257
+Jammu And Kashmir,Bajra,2017,0.25,1.8572,1.6072
+Jharkhand,Maize,2005,1.040909091,0.5694,0.4715
+Bihar,Horse-Gram,2003,0.743043478,1.6096,0.8666
+Meghalaya,Ginger,2001,5.837142857,2.0509,3.7863
+Uttar Pradesh,Potato,2008,18.97342857,4.3955,14.5779
+Goa,Rice,2011,2.495,0.9943,1.5007
+Himachal Pradesh,Potato,2006,10.05416667,0.9684,9.0858
+Meghalaya,Mesta,1997,4.68,2.0145,2.6655
+Madhya Pradesh,Jowar,2002,1.042727273,2.8807,1.838
+West Bengal,Horse-Gram,1998,0.422,0.2074,0.2146
+Andhra Pradesh,Arhar/Tur,1997,0.474,2.7756,2.3016
+West Bengal,Coconut,2007,12380.47722,0.9399,12379.5373
+Uttarakhand,Masoor,2010,0.732307692,2.6379,1.9056
+Puducherry,Moong(Green Gram),2017,0.513333333,0.2946,0.2187
+Maharashtra,Maize,1997,1.082083333,1.238,0.1559
+Karnataka,Rice,2003,2.133333333,1.5162,0.6172
+Meghalaya,Castor Seed,2015,1.004,2.2718,1.2678
+Andhra Pradesh,Tobacco,2013,4.162666667,0.4921,3.6706
+Chhattisgarh,Turmeric,2019,1.156923077,10.1522,8.9953
+Maharashtra,Ragi,2019,1.009411765,1.2105,0.2011
+Andhra Pradesh,Arhar/Tur,1998,0.56,7.7245,7.1645
+Uttarakhand,Small Millets,2006,1.161818182,2.4515,1.2897
+Odisha,Other  Rabi Pulses,2002,0.592962963,0.0696,0.5233
+Bihar,Gram,2003,0.918333333,7.8356,6.9173
+Maharashtra,Sesamum,1998,0.168421053,1.1976,1.0292
+Andhra Pradesh,Jowar,2018,1.477777778,0.5044,0.9733
+Tripura,Soyabean,2018,0.818,2.7515,1.9335
+Uttar Pradesh,Coriander,2008,0.610793651,0.8353,0.2245
+Tamil Nadu,Potato,2013,24.145,0.9303,23.2147
+Gujarat,Sesamum,2002,0.396470588,0.6594,0.2629
+West Bengal,Potato,2010,29.27833333,0.0974,29.1809
+Chhattisgarh,Sweet Potato,2004,5.37875,1.5157,3.8631
+West Bengal,Moth,2013,0.87,1.9238,1.0538
+Puducherry,Groundnut,2009,1.575,1.5491,0.0259
+Arunachal Pradesh,Turmeric,2000,4.847142857,2.873,1.9742
+Karnataka,Castor Seed,2013,0.906956522,0.4962,0.4108
+Chhattisgarh,Dry Chillies,2002,0.856875,0.5681,0.2888
+Jammu And Kashmir,Masoor,2003,0.465,0.9032,0.4382
+Karnataka,Gram,1998,0.573478261,0.5937,0.0202
+West Bengal,Jowar,2012,0.38,1.4161,1.0361
+Maharashtra,Safflower,2007,0.677142857,0.9917,0.3146
+Goa,Cashewnut,1998,0.28,6.7718,6.4918
+Madhya Pradesh,Rice,2000,0.613555556,1.491,0.8775
+Uttarakhand,Garlic,2010,4.863333333,0.3721,4.4913
+Madhya Pradesh,Wheat,2002,1.500666667,0.603,0.8977
+Kerala,Rice,2009,2.303076923,7.9821,5.679
+Uttar Pradesh,Small Millets,2012,1.018095238,0.1238,0.8943
+Goa,Rice,2009,1.895,28.9665,27.0715
+Madhya Pradesh,Bajra,2001,0.926764706,0.316,0.6108
+West Bengal,Safflower,2016,0.868571429,2.2861,1.4175
+Uttarakhand,Maize,2014,1.822307692,2.9513,1.129
+Jharkhand,Horse-Gram,2017,0.631,0.8009,0.1699
+Karnataka,Wheat,2002,0.572142857,35.9979,35.4257
+Madhya Pradesh,Wheat,2011,2.5908,0.2882,2.3026
+Karnataka,Cowpea(Lobia),2014,0.37,0.7688,0.3988
+Andhra Pradesh,Sunflower,1998,0.385,0.5189,0.1339
+Arunachal Pradesh,Urad,2019,1.089130435,1.114,0.0249
+Mizoram,Tapioca,2019,6.4525,0.1956,6.2569
+Himachal Pradesh,Onion,2009,5.744,0.745,4.999
+Tripura,Sugarcane,2014,52.65875,0.3146,52.3442
+Andhra Pradesh,Ragi,1999,1.038666667,7.6903,6.6516
+Andhra Pradesh,Ginger,2017,0.995,14.1821,13.1871
+Jammu And Kashmir,Urad,2002,0.485555556,0.2214,0.2642
+Karnataka,Cotton(Lint),2004,1.357142857,0.5368,0.8203
+Gujarat,Moth,2002,0.544666667,1.3607,0.8161
+Haryana,Sesamum,2012,0.364210526,1.0317,0.6674
+Gujarat,Other  Rabi Pulses,2003,0.665,15.7395,15.0745
+Andhra Pradesh,Jowar,2007,1.375384615,1.3872,0.0118
+Assam,Wheat,2010,1.196666667,0.4431,0.7535
